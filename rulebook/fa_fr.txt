@@ -1,0 +1,149 @@
+## Politika | flag | Mindig elérhető. Itt dől el, hogyan védekezik Franciaország.
+Népfront-választás | – | Egyszer +3 💰. | 5
+VAGY
+  Maginot-szemlélet | – | Megnyílik a „Maginot-szemlélet” ág. | 5
+  Kollektív biztonság | 4 💰 | Megnyílik a „Kollektív biztonság” ág. | 
+  Birodalmi Franciaország | 4 💰 | Megnyílik a „Birodalmi Franciaország” ág. | 
+  De Gaulle útja | 6 💰 | Megnyílik a „Modern hadsereg” ág. |
+  Népfront forradalma | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Francia forradalom” ág. |
+VÉGE
+
+## Maginot-szemlélet | swords | Csak a „Maginot-szemlélet” után. Ez történt a valóságban.
+Népfront-kormány | – | +2 💰 félévente. | 6
+Be nem avatkozás Spanyolországban | – | Egyszer +2 💰. | 8
+Antant Londonnal | – | Ha Nagy-Britannia háborúban van, te is. | 13
+München | – | Ha Németország terjeszkedik, nem teszel semmit. | 33
+Garancia Lengyelországnak | – | Ha valaki megtámadja Lengyelországot, hadat üzensz neki. | 39
+Hadüzenet | – | Háború Németországgal. | 45
+Furcsa háború | – | 1940 májusáig (53. kör) nem támadhatsz, de egyszer +2 💰-t kapsz. | 46
+Saar-offenzíva | – | Egyszer: a Ruhr ellen +1 támadás. | 45
+Norvégiai expedíció | – | 1 ingyen gyalogság Narvikba, ha Norvégiát megtámadják. | 52
+Dyle-terv | – | 2 gyalogságot ingyen áttehetsz Brüsszelbe, ha Belgiumot megtámadják. | 53
+Harc vagy fegyverszünet | – | Ha Párizs elesik: dobj, 1–4 esetén Vichy, 5–6 esetén a kormány Algírba menekül, és harcolsz tovább. | 54
+Szabad Franciaország | – | Ha Párizs elesik: a megmaradt francia egységeid a britek mellett harcolnak. | 54
+Algír felszabadítása | – | Algír és Tunisz újra a tiéd. 2 ingyen gyalogság Algírba. | 83
+Párizs felszabadítása | – | Ha Párizs mellett szövetséges egység áll: Párizs ellen +1 támadás. | 104
+Átkelés a Rajnán | – | A Ruhr ellen +1 támadás. | 111
+
+## Kollektív biztonság | shield | Csak a „Kollektív biztonság” után. Szövetségeket kötni, mielőtt késő.
+Francia–szovjet paktum | 4 💰 | A Szovjetunió a szövetségesed. | 
+Kisantant | 4 💰 | Csehszlovákia, Jugoszlávia és Románia a te csapatodhoz áll, ha megtámadják őket. | 
+Lengyel szövetség | 4 💰 | Lengyelország a te csapatodhoz áll, ha megtámadják. | 
+Belga szövetség | 4 💰 | Belgium már békeidőben a szövetségesed: ingyen átvonulhatsz rajta. | 
+VAGY
+  Megelőző csapás | 6 💰 | Már 1939 márciusától (39. kör) megtámadhatod Németországot. | 
+  Ausztria védelme | 6 💰 | 2 gyalogságot tehetsz Bécsbe. Az Anschluss csak harccal történhet meg. | 
+VÉGE
+Rajnai offenzíva | 6 💰 | A Ruhr ellen +1 támadás az első csatakörben. | 
+Közös hadvezetés | 6 💰 | A brit és szovjet egységekkel közös csatában mindenki támadása +1 az első körben. | 
+Európai béke | 8 💰 | Solo győzelem: ha a játék végén (1945. május) Párizs, London és Moszkva is szövetséges. | 
+
+## Birodalmi Franciaország | building-castle | Csak a „Birodalmi Franciaország” után. Ha Európa elveszne, a gyarmatokon folytatja.
+Gyarmati hadsereg | 4 💰 | 2 ingyen gyalogság Algírba. | 
+Afrikai erőd | 5 💰 | Ingyen erőd Tuniszba. | 
+Földközi uralom | 6 💰 | A hajóid a Mediterrán-tengereken +1 védekezést kapnak. | 
+Kormány Algírban | – | Ha Párizs elesik, nem adod meg magad: Algír lesz a fővárosod. | 
+VAGY
+  Szaharai út | 5 💰 | Algírból Tuniszba és Tripoliba a gyalogság 2-t léphet. | 
+  Atlanti kikötők | 5 💰 | Algír kikötő lesz, és itt gyár nélkül is építhetsz gyalogságot. | 
+VÉGE
+Afrikai gabona | 4 💰 | +2 💰 félévente. | 
+Afrikai hadsereg | 6 💰 | 3 ingyen gyalogság Algírba. | 
+Birodalmi béke | 6 💰 | Solo győzelem: ha a játék végén (1945. május) Algír, Tunisz és Marseille a tiéd. | 
+
+## Modern hadsereg | tank | Csak a „De Gaulle útja” után. Mi lett volna, ha meghallgatják az ifjú tisztet?
+A páncélos hadsereg terve | 6 💰 | 2 ingyen harckocsi Párizsba. | 
+Mozgó védelem | 5 💰 | A harckocsik 3-at léphetnek saját területen. | 
+Rádiók minden harckocsiba | 4 💰 | A harckocsik támadása 4 az első csatakörben. | 
+Légi támogatás | 5 💰 | 1 ingyen repülő Párizsba. | 
+VAGY
+  Ellentámadás-doktrína | 6 💰 | Ha a területedet elfoglalják, a következő körben ellene +1 a támadásod. | 
+  Mélységi védelem | 6 💰 | Párizsban és Lyonban a gyalogság védekezése 3. | 
+VÉGE
+Páncélos hadosztályok | 6 💰 | A harckocsi ára 3 💰 + 1 🛢️. | 
+Modern vezérkar | 4 💰 | Félévente 1 ingyen gyalogság Párizsba. | 
+Gyors győzelem | 8 💰 | Solo győzelem: ha Berlin 1944 végéig (108. kör) elesik. | 
+
+## Francia forradalom | flame | Csak a „Népfront forradalma” után. A kommunisták és az anarchisták hatalomra kerülnek Párizsban, a konzervatívok Lyonban szerveződnek.
+Sztrájkhullám | 4 💰 | A kormány (gép) elveszít 3 💰-t. |
+Fegyveres munkásőrség | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Párizsban. |
+VAGY
+  Kommunista Párizs | – | A felkelők kommunisták. ☭ Kommunizmus. |
+  Anarchista Köztársaság | – | A felkelők anarchisták (kommunizmusnak számít, de a gyalogság támadása is 2). ☭ Kommunizmus. |
+VÉGE
+Francia polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Párizs. A kormány (🗽 demokrata, gép) fővárosa: Lyon. |
+ÉS
+  Nemzetközi brigádok | 4 💰 | A Szovjetunió 3 gyalogságot küld Párizsba. |
+  Vasúti sztrájkok | 4 💰 | A kormány (gép) két körig nem mozgathat egységet Lyonból. |
+VÉGE
+Lyon ostroma | 5 💰 | Lyon ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Lyon a tiéd: vége a polgárháborúnak, minden terület a tiéd, Párizs marad a fővárosod. |
+Francia Tanácsköztársaság | 6 💰 | A gyalogság ára 1 💰. A Szovjetunió a szövetségesed. |
+Vörös Franciaország | 6 💰 | Solo győzelem: a játék végén Párizs és Lyon is a tiéd, és megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Népfront-reformok | 4 💰 | +2 💰 félévente. | 
+Lotaringiai vasérc | 5 💰 | +2 💰 félévente. | 
+ÉS
+  Renault-gyárak | 5 💰 | A harckocsi 1 💰-tal olcsóbb. | 
+  A repülőgépipar államosítása | 5 💰 | A repülő 1 💰-tal olcsóbb. | 
+VÉGE
+Államosítás | 6 💰 | Lyon gyár lesz. | 
+VAGY
+  Fegyverkezési terv | 6 💰 | Minden gyárad 5 egységet tud letenni. | 
+  Negyvenórás munkahét | 4 💰 | +3 💰 körönként, de a gyáraid csak 3 egységet tudnak letenni. | 
+VÉGE
+Fegyvergyártás | 6 💰 | Az erőd ára 2 💰. |
+Bresti hajógyárak | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Gyarmati nyersanyag | 5 💰 | +2 💰 félévente Algírból. |
+Nemzeti egység | – | +3 💰 félévente, amíg Párizs a tiéd. | 45
+
+## Hadsereg | tank | Mindig elérhető.
+Maginot-vonal | – | Lyonban és Párizsban erőd van (kezdéskor kész). | 1
+A Maginot-vonal meghosszabbítása | 6 💰 | Ingyen erőd Brüsszelbe (ha a tiéd vagy szövetségesé) vagy Brestbe. | 
+VAGY
+  Erődhadsereg | 5 💰 | Az erőd védekezése 4. | 
+  Páncélos tartalék | 6 💰 | 2 ingyen harckocsi Párizsba. | 
+VÉGE
+Char B1 nehézharckocsi | 6 💰 | A harckocsik védekezése 3. | 
+Somua S35 | 5 💰 | A harckocsik támadása 4, ha legalább 2 harckocsi támad együtt. | 
+Mozgósítás | 4 💰 | 4 ingyen gyalogság Párizsba. | 
+ÉS
+  Idegenlégió | 5 💰 | 2 ingyen gyalogság Algírba, támadásuk 2 (jelöld meg őket). | 
+  Alpesi vadászok | 4 💰 | Lyonban és Marseille-ben a gyalogság védekezése 3. | 
+VÉGE
+Szenegáli lövészek | 4 💰 | 2 ingyen gyalogság Marseille-be. | 
+Tüzérség | 5 💰 | A gyalogság támadása 2 az első csatakörben. | 
+Ellenállási mozgalom | 4 💰 | A megszállt francia területeken félévente dobj: 6-osra az ellenség veszít ott 1 egységet. | 
+
+## Légierő | plane | Mindig elérhető.
+Légierő-reform | 4 💰 | 1 ingyen repülő Párizsba. | 
+Dewoitine vadászok | 5 💰 | A repülők védekezése 3. | 
+VAGY
+  Amerikai gépek | 6 💰 | 2 ingyen repülő. | 
+  Bloch bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. | 
+VÉGE
+Párizs légvédelme | 4 💰 | Párizs ellen az ellenséges repülők támadása 2. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Francia flotta | 4 💰 | 1 ingyen romboló. | 
+VAGY
+  Dunkerque és Strasbourg | 8 💰 | 1 ingyen csatahajó a Nyugat-Mediterránra. | 
+  Tengeralattjárók | 5 💰 | A tengeralattjáró ára 3 💰. | 
+VÉGE
+Richelieu | 6 💰 | 1 ingyen csatahajó Brest mellé. | 
+Surcouf | 4 💰 | 1 ingyen tengeralattjáró. | 
+Földközi őrjárat | 4 💰 | A Nyugat-Mediterránon a hajóid védekezése +1. | 
+Atlanti őrjárat | 4 💰 | A Vizcayai-öbölben a konvojvadászat ellened és a britek ellen nem hat. | 
+Flotta Algírba | – | Ha Párizs elesik, a hajóid Algírba mennek, és nem süllyednek el. | 
+Flotta a britekhez | – | Ha Párizs elesik, a hajóid a brit flottához csatlakoznak. | 
+
+## Diplomácia | users | Mindig elérhető.
+Brit barátság | 4 💰 | Közös csatában a brit egységekkel +1 védekezés. | 
+Török szerződés | 4 💰 | Törökország sosem csatlakozik a Tengelyhez. | 
+ÉS
+  Lengyel emigráns kormány | – | Ha Varsó elesik: egyszer +3 💰. | 
+  Csehszlovák légió | – | Ha Prága elesik: 1 ingyen gyalogság Párizsba. | 
+VÉGE
+Amerikai segítség | – | +2 💰 félévente. | 63
+Teheráni konferencia | – | Egyszer +4 💰. | 95

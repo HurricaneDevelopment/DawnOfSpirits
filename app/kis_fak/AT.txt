@@ -1,0 +1,137 @@
+## Politika | flag | Mindig elérhető. Ausztria sorsa.
+Schuschnigg kancellár | – | Egyszer +2 💰. | 1
+VAGY
+  Anschluss elfogadása | – | Megnyílik az „Anschluss” ág. | 1
+  Független Ausztria | 4 💰 | Megnyílik a „Függetlenség” ág. |
+  Habsburg-restauráció | 6 💰 | Megnyílik a „Habsburg” ág. |
+  Schutzbund-felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Februári felkelés” ág. |
+VÉGE
+
+## Anschluss | swords | Csak az „Anschluss elfogadása” után. Ez történt a valóságban.
+Júliusi egyezmény | – | Egyszer +2 💰. | 7
+Osztrák nácik amnesztiája | – | Egyszer +1 💰. | 8
+Seyss-Inquart a kormányban | – | Egyszer +1 💰. | 26
+Berchtesgadeni találkozó | – | Nem erősítheted Bécset. | 26
+Népszavazás terve | – | Egyszer +1 💰. | 27
+Anschluss | – | Németországhoz kerülsz. | 27
+Osztrák hadosztályok | – | Az egységeid német egységekre cserélődnek, +1 ingyen gyalogság Bécsbe (német). | 28
+Bécsi ipar a Birodalomnak | – | Németország +2 💰-t kap félévente. | 29
+Ostmark | – | Bécs Németország területe lesz. | 30
+O5 ellenállás | 4 💰 | Ha Bécs német: félévente dobj, 6-osra Németország veszít 1 egységet Bécsben. |
+Moszkvai nyilatkozat | – | A Szövetségesek kimondják: Ausztria szabad lesz. | 94
+Bécs felszabadítása | – | Ha szövetséges egység áll Bécs mellett: Bécs újra független lehet. | 111
+
+## Függetlenség | shield | Csak a „Független Ausztria” után. Ellenállni.
+Hazai front | 4 💰 | 2 ingyen gyalogság Bécsbe. |
+Olasz védelem | 4 💰 | Ha Olaszország nem a Tengelyhez tartozik, megvéd. |
+Népszavazás | 6 💰 | Dobj: 4–6 esetén nincs Anschluss, Németországnak harcolnia kell. |
+VAGY
+  Brit garancia | 5 💰 | Ha Németország megtámad, a britek hadat üzennek neki. |
+  Francia barátság | 4 💰 | Franciaország a szövetségesed. |
+VÉGE
+Alpesi erőd | 6 💰 | Ingyen erőd Bécsbe. |
+Szövetségi mozgósítás | 4 💰 | 2 ingyen gyalogság. |
+Kisantant-közeledés | 5 💰 | Csehszlovákia a szövetségesed. |
+Osztrák béke | 6 💰 | Solo győzelem: a játék végén Bécs a tiéd. |
+
+## Habsburg | target | Csak a „Habsburg-restauráció” után. Visszatér a császár családja.
+Ottó főherceg | 6 💰 | +2 💰 félévente. |
+Magyar barátság | 4 💰 | Magyarország a szövetségesed. |
+Visszatérés Bécsbe | – | Egyszer +2 💰. |
+Dunai konföderáció | 6 💰 | Dobj Csehszlovákiáért: 5–6 esetén csatlakozik. |
+VAGY
+  Tiroli lojalisták | 4 💰 | 2 ingyen gyalogság. |
+  Monarchista legitimisták | 4 💰 | +1 💰 félévente. |
+VÉGE
+Császári hadsereg | 6 💰 | 3 ingyen gyalogság Bécsbe. |
+Schönbrunni udvar | 4 💰 | Egyszer +3 💰 (arisztokrata adományok). |
+Császári béke | 6 💰 | Solo győzelem: a játék végén Bécs és Budapest a tiéd. |
+
+## Februári felkelés | flame | Csak a „Schutzbund-felkelés” után. A szociáldemokrata munkások fellázadnak.
+Schutzbund újjászervezése | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Linzben. |
+Karl-Marx-Hof barikádjai | – | A kormány (gép) elveszít 3 💰-t. |
+Osztrák polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Linz. A kormány (⚡ austrofasiszta, gép) fővárosa: Bécs. 🗽 Demokrácia. |
+ÉS
+  Csehszlovák fegyverek | 4 💰 | 2 ingyen gyalogság Linzbe. |
+  Vasutas-sztrájk | 4 💰 | A kormány egységei nem léphetnek 2-t. |
+VÉGE
+Bécs felé | 5 💰 | Bécs ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Bécs a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Munkásőrség | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Vörös Bécs | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Stájer vasérc | 5 💰 | +2 💰 félévente. |
+Bécsi gyárak | 6 💰 | Bécs gyár lesz (kis gyár: 2 egység körönként). |
+Alpesi vízerőművek | 4 💰 | +1 💰 félévente. |
+ÉS
+  Steyr-művek | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+  Linzi acélmű | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+VÉGE
+Zistersdorfi olaj | 5 💰 | +1 🛢️ félévente. |
+VAGY
+  Hadigazdaság | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Alpesi turizmus | 4 💰 | +2 💰 félévente, amíg semleges vagy. |
+VÉGE
+Magnezit-bányák | 4 💰 | +1 💰 félévente. |
+Bécsi bankok | 4 💰 | Egyszer +3 💰. |
+Tiroli faipar | 4 💰 | +1 💰 félévente. |
+Wiener Neustadt repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Alpesi vasút | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Sóbányák | 4 💰 | +1 💰 félévente. |
+Böhler-acél | 5 💰 | Minden egység 1 💰-tal olcsóbb (legalább 1 💰). |
+Grazi gépgyár | 4 💰 | +1 💰 félévente. |
+Bécsi porcelán és üveg | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Szövetségi hadsereg | 4 💰 | 2 ingyen gyalogság. |
+Hegyi vadászok | 4 💰 | Bécsben a gyalogság védekezése 3. |
+VAGY
+  Páncélos iskola | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Heimwehr | 4 💰 | 2 ingyen gyalogság. |
+Alpesi határvédelem | 4 💰 | Ingyen erőd Bécsbe. |
+ÉS
+  Tiroli lövészek | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+  Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+VÉGE
+Páncéltörő egységek | 4 💰 | A harckocsik elleni védekezésed 3. |
+Theresianum katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Gyorshadosztály | 5 💰 | A harckocsik saját területen 3-at léphetnek. |
+Tartalékos zászlóaljak | 4 💰 | 2 ingyen gyalogság. |
+Sítalpas hegyivadászok | 4 💰 | Télen a gyalogság saját területen 2-t léphet. |
+Császárvadász-hagyomány | 4 💰 | Egyszer: egy csata első körében +1 a támadásod. |
+Bécsi helyőrség | 4 💰 | 2 ingyen gyalogság Bécsbe. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Fiat-vadászok | 5 💰 | A repülők védekezése 3. |
+  Bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | Bécs ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Alpesi felderítés | 4 💰 | A repülők 4-et léphetnek. |
+Hegyi repülőterek | 4 💰 | 1 ingyen repülő. |
+Vadászrepülő-iskola | 5 💰 | A repülők védekezése 2 Bécs felett. |
+
+## Folyami flotta | anchor | Mindig elérhető.
+Dunai flottilla | 4 💰 | 1 ingyen romboló a Dunára (csak folyón mozoghat). |
+Linzi hajógyár | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Dunai őrnaszádok | 4 💰 | Bécs védői +1 védekezést kapnak az első csatakörben. |
+
+## Diplomácia | users | Mindig elérhető.
+Római jegyzőkönyvek | 4 💰 | +2 💰 félévente (olasz kereskedelem). |
+Vatikáni konkordátum | 4 💰 | Egyszer +2 💰. |
+ÉS
+  Népszövetségi kölcsön | 4 💰 | Egyszer +3 💰. |
+  Svájci barátság | 4 💰 | +1 💰 félévente. |
+VÉGE
+Csehszlovák kereskedelem | 4 💰 | +1 💰 félévente. |
+Német–osztrák feszültség | – | Egyszer +1 💰. |
+Jugoszláv barátság | 4 💰 | Jugoszlávia sosem támad meg. |
+Amerikai osztrákok | 4 💰 | Egyszer +3 💰. |
+Brit kapcsolatok | 4 💰 | +1 💰 félévente. |
+Lengyel barátság | 4 💰 | Lengyelország sosem támad meg. |
+Emigráns kormány Londonban | 4 💰 | Ha Bécs elesik: 1 gyalogságod Londonba kerül (brit irányítás alatt). |

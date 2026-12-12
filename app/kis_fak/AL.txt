@@ -1,0 +1,147 @@
+## Politika | flag | Mindig elérhető. A kis királyság sorsa.
+Zogu király | – | Egyszer +1 💰. | 1
+VAGY
+  Olasz védelem | – | Megnyílik az „Olasz” ág. | 1
+  Hegyi ellenállás | 4 💰 | Megnyílik az „Ellenállás” ág. |
+  Balkáni barátság | 4 💰 | Megnyílik a „Balkán” ág. |
+  Partizánfelkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik az „Albán polgárháború” ág. |
+VÉGE
+
+## Olasz | swords | Csak az „Olasz védelem” után. Ez történt a valóságban.
+Olasz kölcsönök | – | +1 💰 félévente. | 1
+Tiranai paktum | – | Olaszország a szövetségesed. | 1
+Olasz tanácsadók | – | 1 ingyen gyalogság Albániába. | 10
+Zogu esküvője | – | Egyszer +1 💰. | 28
+Olasz megszállás | – | Olaszország elfoglal, harc nélkül. | 40
+Albán önkéntesek | – | Ha olasz vagy: 1 gyalogság Olaszországgal együtt támadhat. | 58
+VAGY
+  Koszovói egyesítés | 4 💰 | Ha Belgrád elesik: egyszer +2 💰. |
+  Csamériai igény | 4 💰 | Athén ellen +1 támadás. |
+VÉGE
+Balli Kombëtar | 4 💰 | Ha megszálltak: félévente dobj, 6-os esetén az ellenség veszít 1 egységet Albániában. |
+Felszabadulás | – | Ha Olaszország kapitulál: újra független leszel 1 gyalogsággal. | 93
+
+## Ellenállás | shield | Csak a „Hegyi ellenállás” után. Mi lett volna, ha harcolnak?
+Hegyi törzsek | 4 💰 | 2 ingyen gyalogság. |
+Hegyi védelem | 4 💰 | A gyalogságod védekezése 3. |
+Görög barátság | 4 💰 | Görögország a szövetségesed. |
+VAGY
+  Brit segítség | 5 💰 | Ha megtámadnak: 1 brit gyalogság érkezik Albániába. |
+  Jugoszláv segítség | 4 💰 | Jugoszlávia a szövetségesed. |
+VÉGE
+Kanun-hűség | 4 💰 | A gyalogság ára 1 💰. |
+Szurdokvédelem | 4 💰 | Az első csatakörben a védőid +1-et kapnak. |
+Szabad Albánia | 6 💰 | Solo győzelem: a játék végén Albánia a tiéd. |
+
+## Balkán | users | Csak a „Balkáni barátság” után.
+Balkáni antant | 4 💰 | Görögország és Jugoszlávia sosem támad meg. |
+Török kapcsolat | 4 💰 | Egyszer +2 💰. |
+Görög kikötők | 4 💰 | +1 💰 félévente. |
+Közös hegyi hadsereg | 6 💰 | 2 ingyen gyalogság. |
+Balkáni semlegesség | 6 💰 | 1942 elejéig senki sem üzenhet hadat neked. |
+Balkáni béke | 6 💰 | Solo győzelem: a játék végén Albánia a tiéd, és sosem estél el. |
+
+## Albán polgárháború | flame | Csak a „Partizánfelkelés” után. A hegyi partizánok fellázadnak a király ellen.
+Partizánbrigádok | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz a hegyekben. |
+Parasztlázadás | – | A kormány (gép) elveszít 2 💰-t. |
+Albán polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Gjirokastër. A kormány (👑 királyi, gép) fővárosa: Albánia (Tirana). ☭ Kommunizmus. |
+ÉS
+  Jugoszláv partizántámogatás | 4 💰 | Jugoszlávia 1 gyalogságot küld. |
+  Hegyi gerillák | 4 💰 | A gyalogság védekezése 3. |
+VÉGE
+Tirana felé | 5 💰 | Tirana ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Tirana a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Albán Népköztársaság | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Albániai olaj | 5 💰 | Albánia olajmező lesz (+1 🛢️). |
+Durrësi kikötő | 4 💰 | Albánia kikötő lesz. |
+ÉS
+  Krómbányák | 4 💰 | +1 💰 félévente. |
+  Bitumen-bánya | 4 💰 | +1 💰 félévente. |
+VÉGE
+Devoli olajmező | 5 💰 | +1 🛢️ félévente. |
+VAGY
+  Olajfinomító | 5 💰 | +2 💰 félévente. |
+  Földreform | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+VÉGE
+Rézbányák | 4 💰 | +1 💰 félévente. |
+Hegyi utak | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Tiranai műhelyek | 5 💰 | A fővárosod 1 egységgel többet tud letenni. |
+Dohánytermesztés | 4 💰 | +1 💰 félévente. |
+Vlorai kikötő | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Erdőgazdálkodás | 4 💰 | +1 💰 félévente. |
+Halászat | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Királyi gárda | 4 💰 | 2 ingyen gyalogság. |
+Hegyi lövészek | 4 💰 | A gyalogság védekezése 3 Albániában. |
+VAGY
+  Olasz harckocsik | 5 💰 | 1 ingyen harckocsi. |
+  Hegyi tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Csendőrség | 4 💰 | 2 ingyen gyalogság. |
+Törzsi milícia | 4 💰 | 2 ingyen gyalogság. |
+ÉS
+  Mesterlövészek | 4 💰 | Védekezéskor az első csatakörben dobj eggyel többel. |
+  Hegyi erődök | 5 💰 | Ingyen erőd Albániába. |
+VÉGE
+Páncéltörő puskák | 4 💰 | A harckocsik elleni védekezésed 3. |
+Katonai iskola | 4 💰 | 2 ingyen gyalogság. |
+Tartalékosok | 4 💰 | 2 ingyen gyalogság. |
+Gerilla-kiképzés | 4 💰 | Megszálláskor félévente dobj: 6-osra az ellenség veszít 1 egységet. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+Légvédelem | 4 💰 | Albánia ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Olasz repülőgép-licenc | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Partvédő naszádok | 4 💰 | 1 ingyen romboló. |
+Otrantói aknazár | 4 💰 | A Közép-Mediterránon az ellenséges hajók védekezése −1. |
+Partvédelmi ágyúk | 4 💰 | A fővárosod melletti tengeren a hajóid védekezése +1. |
+
+## Diplomácia | users | Mindig elérhető.
+Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+Amerikai albánok | 4 💰 | Egyszer +3 💰. |
+ÉS
+  Török barátság | 4 💰 | Törökország sosem támad meg. |
+  Görög határegyezmény | 4 💰 | Görögország sosem támad meg. |
+VÉGE
+Jugoszláv kereskedelem | 4 💰 | +1 💰 félévente. |
+Koszovói kérdés | – | Egyszer +1 💰. |
+Brit kölcsön | 4 💰 | Egyszer +3 💰. |
+Népszövetségi panasz | 4 💰 | Egyszer +2 💰. |
+
+## Belpolitika | building-bank | Mindig elérhető. Rend és összefogás otthon.
+Nemzeti egység | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Iskolareform | 4 💰 | +1 💰 félévente. |
+ÉS
+  Rádióadások | 4 💰 | Egyszer +2 💰. |
+  Népjóléti program | 4 💰 | +1 💰 félévente. |
+VÉGE
+Választási reform | 4 💰 | Egyszer +2 💰. |
+VAGY
+  Erős rendőrség | 4 💰 | A polgárháborús és felkelési dobások ellened −1-et kapnak. |
+  Sajtószabadság | 4 💰 | +1 💰 félévente. |
+VÉGE
+Polgári védelem | 4 💰 | Tirana ellen az ellenséges repülők támadása 2. |
+Hadikölcsön-kötvények | 4 💰 | Egyszer +3 💰. |
+Élelmiszerjegyek | 4 💰 | Ha háborúban állsz: +1 💰 félévente. |
+Nemzeti ünnep | – | Egyszer +1 💰. |
+Önkéntes mozgalom | 4 💰 | 1 ingyen gyalogság Albániába. |
+
+## Hírszerzés | radar | Mindig elérhető. Kémek, kódok és titkok.
+Albán titkosszolgálat | 4 💰 | Minden kör elején megnézheted egy szomszédod egységeit. |
+Rejtjelező iroda | 4 💰 | Egyszer: egy ellenséges támadás előtt megtudod, hova támad. |
+VAGY
+  Kémhálózat Berlinben | 5 💰 | Minden bevételkor megtudod, mennyi pénze van Németországnak. |
+  Kémhálózat Moszkvában | 5 💰 | Minden bevételkor megtudod, mennyi pénze van a Szovjetuniónak. |
+VÉGE
+Elhárítás | 4 💰 | Az ellenség kémfókuszai nem hatnak rád. |
+Brit kapcsolattartók | 4 💰 | Egyszer +2 💰 a britektől. |
+Szabotázsosztag | 5 💰 | Egyszer: egy szomszédos ellenséges gyár 2 💰-t veszít. |
+Rádiós ellenállás | 4 💰 | Megszálláskor a felkelési dobásaid +1-et kapnak. |
+Térképészeti szolgálat | 4 💰 | Az első csatakörben a védőid +1-et kapnak a fővárosodban. |
+Emigráns hálózat | 4 💰 | Ha Tirana elesik: egyszer +3 💰 a külföldi hívektől. |

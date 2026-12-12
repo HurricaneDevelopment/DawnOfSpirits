@@ -1,0 +1,152 @@
+## Politika | flag | Mindig elérhető. Svédország útja.
+Per Albin Hansson | – | Egyszer +2 💰. | 1
+VAGY
+  Rugalmas semlegesség | – | Megnyílik a „Vasérc” ág. | 1
+  Északi védelem | 4 💰 | Megnyílik az „Észak” ág. |
+  Szövetségesek felé | 6 💰 | Megnyílik a „Nyugat” ág. |
+  Ådaleni felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Svéd polgárháború” ág. |
+VÉGE
+
+## Vasérc | shield | Csak a „Rugalmas semlegesség” után. Ez történt a valóságban.
+Vasérc Németországnak | – | +2 💰 félévente. | 1
+Népotthon | – | +1 💰 félévente. | 2
+Fegyverkezési program | – | 1 ingyen gyalogság Svédországba. | 31
+Finn önkéntesek | – | Finnország 1 ingyen gyalogságot kap Helsinkibe. | 47
+Gyűjtőkormány | – | Egyszer +2 💰. | 48
+Német átvonulás | – | Német egységek harc nélkül átmehetnek rajtad Narvikba. | 55
+VAGY
+  Engelbrecht-hadosztály | – | Németország egyszer +2 💰-t fizet a vasútért. | 66
+  Titkos segítség Norvégiának | 4 💰 | Ha Oslo német: félévente dobj, 6-osra Németország veszít 1 egységet Oslóban. |
+VÉGE
+Golyóscsapágy-export | 4 💰 | +2 💰 félévente. |
+Menekültek befogadása | 4 💰 | Egyszer +2 💰 (dán és norvég menekültek munkája). |
+Fordulat | – | Abbahagyod a vasérc eladását Németországnak. | 92
+Rendőrcsapatok | – | Norvégia és Dánia felszabadításakor 1-1 ingyen gyalogság Oslóba és Koppenhágába. | 108
+Semleges béke | 6 💰 | Solo győzelem: a játék végén Svédország sosem háborúzott. |
+
+## Észak | users | Csak az „Északi védelem” után.
+Finn szövetség | 4 💰 | Finnország a szövetségesed. |
+Norvég szövetség | 4 💰 | Norvégia a szövetségesed. |
+Svéd hadsereg | 6 💰 | 3 ingyen gyalogság Svédországba. |
+VAGY
+  Dán szövetség | 4 💰 | Dánia a szövetségesed. |
+  Ålandi erődök | 5 💰 | Ingyen erőd Helsinkibe. |
+VÉGE
+Közös északi flotta | 5 💰 | 1 ingyen romboló a Balti-tengerre. |
+Északi béke | 6 💰 | Solo győzelem: a játék végén Svédország, Oslo és Helsinki nem német. |
+
+## Nyugat | users | Csak a „Szövetségesek felé” után. Mi lett volna, ha Svédország nem semleges?
+Vasércembargó | 6 💰 | Németország nem kap vasércet, félévente −1 💰. |
+Brit fegyverek | 4 💰 | 2 ingyen gyalogság. |
+Narviki front | 5 💰 | Narvik ellen +1 támadás. |
+Brit flotta Göteborgban | 4 💰 | Brit hajók állhatnak melletted. |
+Északi szabadság | 6 💰 | Solo győzelem: a játék végén Oslo és Koppenhága szövetséges. |
+
+## Svéd polgárháború | flame | Csak az „Ådaleni felkelés” után. A norrlandi munkások fellázadnak.
+Munkásgárdák | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Norrlandban. |
+Általános sztrájk | – | A kormány (gép) elveszít 3 💰-t. |
+Svéd polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Norrland (Kiruna). A kormány (👑 alkotmányos, gép) fővárosa: Svédország (Stockholm). ☭ Kommunizmus. |
+ÉS
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 2 gyalogságot küld. |
+  Bányász-milícia | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Stockholm felé | 5 💰 | Stockholm ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Stockholm a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Svéd Tanácsköztársaság | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Kirunai vasérc | 5 💰 | +2 💰 félévente. |
+Bofors-ágyúk | 5 💰 | +2 💰 félévente (fegyvereladás). |
+Saab-repülőgépek | 6 💰 | 1 ingyen repülő. |
+ÉS
+  SKF golyóscsapágy | 5 💰 | +2 💰 félévente. |
+  Volvo-gyár | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+VÉGE
+Göteborgi hajógyárak | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+VAGY
+  Hadigazdaság | 5 💰 | A fővárosod 1 egységgel többet tud letenni. |
+  Faipar és papír | 4 💰 | +2 💰 félévente. |
+VÉGE
+Husqvarna-fegyvergyár | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+Vízerőművek | 4 💰 | +1 💰 félévente. |
+Ércvasút | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Ericsson-telefonok | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Svéd hadsereg bővítése | 4 💰 | 2 ingyen gyalogság. |
+Norrlandi védelem | 4 💰 | A gyalogság védekezése 3. |
+VAGY
+  Stridsvagn harckocsik | 5 💰 | 1 ingyen harckocsi. |
+  Bofors-tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Hemvärnet (honvédség) | 4 💰 | 2 ingyen gyalogság. |
+Sítalpas vadászok | 4 💰 | Télen a gyalogság saját területen 2-t léphet. |
+ÉS
+  Páncéltörő ágyúk | 4 💰 | A harckocsik elleni védekezésed 3. |
+  Bodeni erőd | 5 💰 | Ingyen erőd Svédországba. |
+VÉGE
+Tartalékosok | 4 💰 | 2 ingyen gyalogság. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Gyorshadosztály | 5 💰 | A harckocsik saját területen 3-at léphetnek. |
+
+## Légierő | plane | Mindig elérhető.
+Flygvapnet | 4 💰 | 1 ingyen repülő. |
+VAGY
+  J 22 vadászok | 5 💰 | A repülők védekezése 3. |
+  Saab 17 bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | Svédország ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Svéd flotta | 4 💰 | 1 ingyen romboló a Balti-tengerre. |
+VAGY
+  Páncélos partvédő hajók | 6 💰 | 1 ingyen csatahajó a Balti-tengerre. |
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+VÉGE
+Karlskronai flottabázis | 4 💰 | A Balti-tengeren a hajóid védekezése +1. |
+Balti aknazár | 4 💰 | A Balti-tengeren az ellenséges hajók védekezése −1. |
+
+## Diplomácia | users | Mindig elérhető.
+Finn barátság | 4 💰 | Finnország sosem támad meg. |
+Brit kereskedelem | 4 💰 | +1 💰 félévente. |
+ÉS
+  Amerikai svédek | 4 💰 | Egyszer +3 💰. |
+  Wallenberg-diplomácia | 4 💰 | Egyszer +2 💰. |
+VÉGE
+Német nyomás | – | Egyszer +1 💰. |
+Szovjet kereskedelem | 4 💰 | +1 💰 félévente. |
+Nobel-alapítvány | 4 💰 | Egyszer +2 💰. |
+Népszövetségi tagság | 4 💰 | Egyszer +2 💰. |
+
+## Belpolitika | building-bank | Mindig elérhető. Rend és összefogás otthon.
+Nemzeti egység | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Iskolareform | 4 💰 | +1 💰 félévente. |
+ÉS
+  Rádióadások | 4 💰 | Egyszer +2 💰. |
+  Népjóléti program | 4 💰 | +1 💰 félévente. |
+VÉGE
+Választási reform | 4 💰 | Egyszer +2 💰. |
+VAGY
+  Erős rendőrség | 4 💰 | A polgárháborús és felkelési dobások ellened −1-et kapnak. |
+  Sajtószabadság | 4 💰 | +1 💰 félévente. |
+VÉGE
+Polgári védelem | 4 💰 | Stockholm ellen az ellenséges repülők támadása 2. |
+Hadikölcsön-kötvények | 4 💰 | Egyszer +3 💰. |
+Élelmiszerjegyek | 4 💰 | Ha háborúban állsz: +1 💰 félévente. |
+Nemzeti ünnep | – | Egyszer +1 💰. |
+Önkéntes mozgalom | 4 💰 | 1 ingyen gyalogság Svédországba. |
+
+## Hírszerzés | radar | Mindig elérhető. Kémek, kódok és titkok.
+Svéd titkosszolgálat | 4 💰 | Minden kör elején megnézheted egy szomszédod egységeit. |
+Rejtjelező iroda | 4 💰 | Egyszer: egy ellenséges támadás előtt megtudod, hova támad. |
+VAGY
+  Kémhálózat Berlinben | 5 💰 | Minden bevételkor megtudod, mennyi pénze van Németországnak. |
+  Kémhálózat Moszkvában | 5 💰 | Minden bevételkor megtudod, mennyi pénze van a Szovjetuniónak. |
+VÉGE
+Elhárítás | 4 💰 | Az ellenség kémfókuszai nem hatnak rád. |
+Brit kapcsolattartók | 4 💰 | Egyszer +2 💰 a britektől. |
+Szabotázsosztag | 5 💰 | Egyszer: egy szomszédos ellenséges gyár 2 💰-t veszít. |
+Rádiós ellenállás | 4 💰 | Megszálláskor a felkelési dobásaid +1-et kapnak. |
+Térképészeti szolgálat | 4 💰 | Az első csatakörben a védőid +1-et kapnak a fővárosodban. |
+Emigráns hálózat | 4 💰 | Ha Stockholm elesik: egyszer +3 💰 a külföldi hívektől. |

@@ -1,0 +1,146 @@
+## Politika | flag | Mindig elérhető. A három balti ország.
+Balti antant | – | Egyszer +2 💰. | 1
+VAGY
+  Két malom között | – | Megnyílik a „Sors” ág. | 1
+  Északi szövetség | 4 💰 | Megnyílik az „Észak” ág. |
+  Balti erőd | 6 💰 | Megnyílik a „Balti fal” ág. |
+  Vaps-felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Balti polgárháború” ág. |
+VÉGE
+
+## Sors | swords | Csak a „Két malom között” után. Ez történt a valóságban.
+Semlegesség | – | Egyszer +1 💰. | 1
+Päts és Ulmanis | – | +1 💰 félévente. | 2
+Német kivándorlás | – | Egyszer +1 💰. | 46
+Szovjet bázisok | – | Szovjet egységek állhatnak Rigában. | 46
+Szovjet annexió | – | A Szovjetunióhoz kerülsz. | 54
+Deportálások | – | Ha szovjet vagy: 1 ingyen gyalogság (erdei testvérek ellenállása). | 66
+Német bevonulás | – | Ha Németország elfoglalja Rigát: német terület leszel. | 67
+VAGY
+  Balti légiók | – | Ha német vagy: 1 gyalogság a németekkel harcol. | 80
+  Erdőbe vonulás | – | Ha német vagy: félévente dobj, 6-os esetén Németország veszít 1 egységet Rigában. | 80
+VÉGE
+Balti út | – | Egyszer +1 💰 (az emigránsok segélye). | 100
+Erdei testvérek | – | Ha a Szovjetunióhoz kerültél: félévente dobj, 6-os esetén ott 1 szovjet egység elpusztul. | 103
+
+## Észak | users | Csak az „Északi szövetség” után.
+Finn barátság | 4 💰 | Finnország a szövetségesed. |
+Lengyel barátság | 4 💰 | Lengyelország a szövetségesed. |
+Közös hadsereg | 6 💰 | 2 ingyen gyalogság Rigába. |
+VAGY
+  Svéd garancia | 5 💰 | Ha megtámadnak: Svédország 1 gyalogságot küld Rigába. |
+  Brit flottalátogatás | 4 💰 | Egyszer +2 💰, és a britek hajói állhatnak a Balti-tengeren. |
+VÉGE
+Finn-ugor rokonság | 4 💰 | +1 💰 félévente. |
+Északi kereskedelem | 4 💰 | +2 💰 félévente. |
+Balti béke | 6 💰 | Solo győzelem: a játék végén Riga a tiéd. |
+
+## Balti fal | shield | Csak a „Balti erőd” után. Mi lett volna, ha együtt védekeznek?
+Egyesített vezérkar | 4 💰 | 2 ingyen gyalogság Rigába. |
+Peipus-vonal | 6 💰 | Ingyen erőd Rigába. |
+Kaitseliit-milícia | 4 💰 | 2 ingyen gyalogság. |
+Mocsárvédelem | 4 💰 | A gyalogság védekezése 3 Rigában. |
+Totális védelem | 5 💰 | Félévente 1 ingyen gyalogság. |
+Balti szabadság | 6 💰 | Solo győzelem: a játék végén Riga a tiéd, és sosem estél el. |
+
+## Balti polgárháború | flame | Csak a „Vaps-felkelés” után. Az észt Vaps-mozgalom fellázad a kormány ellen.
+Vaps-veteránok | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Tallinnban. |
+Puccskísérlet | – | A kormány (gép) elveszít 2 💰-t. |
+Balti polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Tallinn. A kormány (🗽 demokrata, gép) fővárosa: Riga. ⚡ Fasizmus. |
+ÉS
+  Német önkéntesek | 4 💰 | Németország 1 gyalogságot küld. |
+  Szabadságharcos-szövetség | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Riga felé | 5 💰 | Riga ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Riga a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Balti Szövetségi Állam | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Rigai kikötő | 4 💰 | Riga kikötő lesz. |
+Lenvászon és fa | 4 💰 | +1 💰 félévente. |
+Balti erőd | 5 💰 | Ingyen erőd Rigába. |
+ÉS
+  Észt olajpala | 5 💰 | +1 🛢️ félévente. |
+  VEF-gyár | 5 💰 | A fővárosod 1 egységgel többet tud letenni. |
+VÉGE
+Litván gabona | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+VAGY
+  Vajexport | 4 💰 | +2 💰 félévente. |
+  Papírgyárak | 4 💰 | +1 💰 félévente. |
+VÉGE
+Tallinni hajógyár | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Balti vasút | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Borostyán-kereskedelem | 4 💰 | +1 💰 félévente. |
+Kaunasi gyárak | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Balti hadseregek | 4 💰 | 2 ingyen gyalogság. |
+Erdei harc | 4 💰 | A gyalogság védekezése 3 Rigában. |
+VAGY
+  Brit harckocsik | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Határőrség | 4 💰 | 2 ingyen gyalogság. |
+Lövészszövetség | 4 💰 | 2 ingyen gyalogság. |
+ÉS
+  Páncéltörő ágyúk | 4 💰 | A harckocsik elleni védekezésed 3. |
+  Sítalpas zászlóaljak | 4 💰 | Télen a gyalogság saját területen 2-t léphet. |
+VÉGE
+Tartalékosok | 4 💰 | 2 ingyen gyalogság. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Gerilla-kiképzés | 4 💰 | Megszálláskor félévente dobj: 6-osra az ellenség veszít 1 egységet. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+Légvédelem | 4 💰 | Riga ellen az ellenséges repülők támadása 2. |
+VEF-vadászgép | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Balti flottilla | 4 💰 | 1 ingyen romboló a Balti-tengerre. |
+Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+Rigai-öböl aknazár | 4 💰 | A Balti-tengeren az ellenséges hajók védekezése −1. |
+Partvédelmi ágyúk | 4 💰 | A fővárosod melletti tengeren a hajóid védekezése +1. |
+
+## Diplomácia | users | Mindig elérhető.
+Népszövetségi tagság | 4 💰 | Egyszer +2 💰. |
+Brit kereskedelem | 4 💰 | +1 💰 félévente. |
+ÉS
+  Szovjet megnemtámadási szerződés | 4 💰 | A Szovjetunió 1940 végéig nem támad meg. |
+  Német megnemtámadási szerződés | 4 💰 | Németország 1940 végéig nem támad meg. |
+VÉGE
+Vilniusi kérdés | – | Egyszer +1 💰. |
+Amerikai baltiak | 4 💰 | Egyszer +3 💰. |
+Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+Svéd kapcsolatok | 4 💰 | +1 💰 félévente. |
+
+## Belpolitika | building-bank | Mindig elérhető. Rend és összefogás otthon.
+Nemzeti egység | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Iskolareform | 4 💰 | +1 💰 félévente. |
+ÉS
+  Rádióadások | 4 💰 | Egyszer +2 💰. |
+  Népjóléti program | 4 💰 | +1 💰 félévente. |
+VÉGE
+Választási reform | 4 💰 | Egyszer +2 💰. |
+VAGY
+  Erős rendőrség | 4 💰 | A polgárháborús és felkelési dobások ellened −1-et kapnak. |
+  Sajtószabadság | 4 💰 | +1 💰 félévente. |
+VÉGE
+Polgári védelem | 4 💰 | Riga ellen az ellenséges repülők támadása 2. |
+Hadikölcsön-kötvények | 4 💰 | Egyszer +3 💰. |
+Élelmiszerjegyek | 4 💰 | Ha háborúban állsz: +1 💰 félévente. |
+Nemzeti ünnep | – | Egyszer +1 💰. |
+Önkéntes mozgalom | 4 💰 | 1 ingyen gyalogság Rigába. |
+
+## Hírszerzés | radar | Mindig elérhető. Kémek, kódok és titkok.
+Balti titkosszolgálat | 4 💰 | Minden kör elején megnézheted egy szomszédod egységeit. |
+Rejtjelező iroda | 4 💰 | Egyszer: egy ellenséges támadás előtt megtudod, hova támad. |
+VAGY
+  Kémhálózat Berlinben | 5 💰 | Minden bevételkor megtudod, mennyi pénze van Németországnak. |
+  Kémhálózat Moszkvában | 5 💰 | Minden bevételkor megtudod, mennyi pénze van a Szovjetuniónak. |
+VÉGE
+Elhárítás | 4 💰 | Az ellenség kémfókuszai nem hatnak rád. |
+Brit kapcsolattartók | 4 💰 | Egyszer +2 💰 a britektől. |
+Szabotázsosztag | 5 💰 | Egyszer: egy szomszédos ellenséges gyár 2 💰-t veszít. |
+Rádiós ellenállás | 4 💰 | Megszálláskor a felkelési dobásaid +1-et kapnak. |
+Térképészeti szolgálat | 4 💰 | Az első csatakörben a védőid +1-et kapnak a fővárosodban. |
+Emigráns hálózat | 4 💰 | Ha Riga elesik: egyszer +3 💰 a külföldi hívektől. |

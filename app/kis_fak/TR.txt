@@ -1,0 +1,143 @@
+## Politika | flag | Mindig elérhető. Törökország útja.
+İnönü elnök | – | Egyszer +2 💰. | 1
+VAGY
+  Az őr a szorosoknál | – | Megnyílik a „Szoros” ág. | 1
+  Brit szövetség | 4 💰 | Megnyílik a „Szövetség” ág. |
+  Pántürk álom | 6 💰 | Megnyílik a „Pántürk álom” ág. |
+  Kürd felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Dersimi felkelés” ág. |
+VÉGE
+
+## Szoros | shield | Csak „Az őr a szorosoknál” után. Ez történt a valóságban.
+Montreux-i egyezmény | – | Te döntöd el, mely hadihajók mehetnek át a szorosokon. | 7
+Krómérc-kereskedelem | – | +2 💰 félévente. | 1
+Hatay annektálása | – | Hatay harc nélkül a tiéd. | 41
+Brit–francia szerződés | – | Egyszer +2 💰. | 46
+Német barátsági szerződés | – | Egyszer +2 💰. | 66
+Aktív semlegesség | 4 💰 | +2 💰 félévente, amíg nem háborúzol. |
+VAGY
+  Szorosok lezárása | 5 💰 | Senki hadihajója nem mehet át a szorosokon, amíg te nem engeded. |
+  Kereskedelem mindkét oldallal | 4 💰 | +2 💰 félévente. |
+VÉGE
+Isztambuli erődítés | 5 💰 | Ingyen erőd Isztambulba. |
+Amerikai segélyprogram | 4 💰 | Egyszer +3 💰. |
+Hadüzenet Németországnak | – | A Szövetségesekhez csatlakozol (csak papíron). | 110
+Szövetséges légibázisok | – | A britek 1 ingyen repülőt küldenek Isztambulba. | 111
+Nemzetközi vasúti forgalom | 4 💰 | +1 💰 félévente. |
+Krómexport a Tengelynek | 4 💰 | Ha hadban nem állsz: +2 💰 félévente. |
+Semleges béke | 6 💰 | Solo győzelem: a játék végén (1945. május) minden kezdő területed a tiéd, és sosem harcoltál. |
+
+## Szövetség | users | Csak a „Brit szövetség” után.
+Brit fegyverek | 4 💰 | 2 ingyen gyalogság. |
+Balkáni antant | 4 💰 | Görögország és Jugoszlávia a szövetségesed. |
+Nyitott szorosok | 4 💰 | A brit hajók átmehetnek a Fekete-tengerre. |
+Balkáni front | 6 💰 | Szófia ellen +1 támadás. |
+VAGY
+  Szövetséges légierő-támogatás | 5 💰 | 1 ingyen repülő Isztambulba. |
+  Francia katonai tanácsadók | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Szovjet-ellenes front | 5 💰 | Ha hadban állsz a Szovjetunióval: a britek 2 gyalogságot küldenek. |
+Nyugati hitel | 4 💰 | Egyszer +3 💰. |
+Szövetséges béke | 6 💰 | Solo győzelem: a játék végén szövetséges vagy, és sosem estél el. |
+
+## Pántürk álom | target | Csak a „Pántürk álom” után. A türk népek egyesítése.
+Türk rokonság | 4 💰 | Azerbajdzsáni és közép-ázsiai türk néprokonokkal kapcsolat. |
+Bakui olajálom | 6 💰 | Ha hadban állsz a Szovjetunióval: Baku ellen +1 támadás. |
+Kaukázusi hadjárat | 6 💰 | 2 ingyen gyalogság a keleti frontra. |
+VAGY
+  Azerbajdzsáni légió | 5 💰 | 2 ingyen gyalogság (helyi önkéntesek). |
+  Krími tatár kapcsolatok | 4 💰 | Krím ellen +1 támadás. |
+VÉGE
+Türkesztáni propaganda | 4 💰 | +2 💰 félévente. |
+Nagy Törökország eszméje | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Pántürk légió | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Türk testvériség rádiója | 4 💰 | Egyszer +2 💰. |
+Pántürk szövetség | 6 💰 | Solo győzelem: a játék végén Baku vagy Krím a tiéd. |
+
+## Dersimi felkelés | flame | Csak a „Kürd felkelés” után. A keleti tartományok fellázadnak Ankara ellen.
+Dersimi mozgósítás | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Diyarbakırban. |
+Hegyi törzsi gyűlés | – | A kormány (gép) elveszít 3 💰-t. |
+Kürd polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Diyarbakır. A kormány (🗽 köztársaság, gép) fővárosa: Ankara. 🕊️ Semlegesség. |
+ÉS
+  Hegyi gerillák | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+  Törzsi önkéntesek | 4 💰 | 2 ingyen gyalogság. |
+VÉGE
+Ankara felé | 5 💰 | Ankara ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Ankara a tiéd: vége a polgárháborúnak, minden terület a tiéd, Diyarbakır marad a fővárosod. |
+Keleti autonómia | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Kromit-bányák | 5 💰 | +2 💰 félévente. |
+Ankarai gyár | 6 💰 | Törökország gyár lesz (kis gyár: 2 egység körönként). |
+Vasútépítés | 4 💰 | +1 💰 félévente. |
+Karabüki vasművek | 6 💰 | A harckocsi 1 💰-tal olcsóbb (brit-német közös beruházás). |
+ÉS
+  Zonguldaki szénbányák | 4 💰 | +1 💰 félévente. |
+  Anatóliai gyapottermelés | 4 💰 | +1 💰 félévente. |
+VÉGE
+İzmiri textilipar | 4 💰 | +1 💰 félévente. |
+VAGY
+  Sümerbank ipari terv | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Mezőgazdasági reform | 4 💰 | +1 💰 félévente minden farmod után. |
+VÉGE
+Isztambuli hajógyár | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Bakırköy gyártelep | 4 💰 | +2 💰 félévente. |
+Ereğli bányászat | 4 💰 | +1 💰 félévente. |
+Adanai gyapotfonoda | 4 💰 | +1 💰 félévente. |
+Trabzoni kikötő | 4 💰 | Trabzon kikötő lesz a Fekete-tengeren. |
+Ankarai repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+
+## Hadsereg | tank | Mindig elérhető.
+Hadsereg modernizálása | 4 💰 | 3 ingyen gyalogság. |
+Anatóliai hegyivadászok | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+VAGY
+  Páncélos iskola | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Jandarma-erők | 4 💰 | 2 ingyen gyalogság. |
+Oszmán katonai hagyomány | 4 💰 | A gyalogság ára 1 💰. |
+ÉS
+  Határvédelmi zászlóaljak | 4 💰 | 2 ingyen gyalogság. |
+  Isztambuli erődítés | 4 💰 | Ingyen erőd Isztambulba. |
+VÉGE
+Páncéltörő egységek | 4 💰 | A harckocsik elleni védekezésed 3. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Lovas hadosztályok | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+Tartalékos zászlóaljak | 4 💰 | 2 ingyen gyalogság. |
+Gyalogsági tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Brit vadászgép-licenc | 5 💰 | A repülők védekezése 3. |
+  Német bombázó-licenc | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | Isztambul és Ankara ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Eskişehiri repülőgépgyár | 4 💰 | A repülő 1 💰-tal olcsóbb. |
+Hosszú távú felderítés | 4 💰 | A repülők 4-et léphetnek. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Török flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+  Partvédő flotta | 5 💰 | A romboló ára 3 💰. |
+VÉGE
+Dardanellai erődök | 5 💰 | A szorosokban a hajóid védekezése +1. |
+Gölcük hajógyár | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Boszporuszi aknazár | 4 💰 | A szorosokban az ellenséges hajók védekezése −1. |
+İzmiti flottatámaszpont | 4 💰 | A Fekete-tengeren a hajóid védekezése +1. |
+
+## Diplomácia | users | Mindig elérhető.
+Balkán-egyezmény | 4 💰 | Görögország és Jugoszlávia sosem támad meg. |
+Saadabadi egyezmény | 4 💰 | Irán és Irak sosem támad meg. |
+ÉS
+  Szovjet-ellenes bizalmatlanság | – | Egyszer +1 💰 (nyugati segély). |
+  Brit kölcsön | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Arab kapcsolatok | 4 💰 | Egyszer +2 💰. |
+Amerikai Lend-Lease kérelem | 4 💰 | Egyszer +3 💰. |
+Görög-török barátság | 4 💰 | Görögország sosem támad meg. |
+Vatikáni közvetítés | 4 💰 | Egyszer +2 💰. |
+Bulgár-török szerződés | 4 💰 | Bulgária sosem támad meg. |
+Iráni olajkereskedelem | 4 💰 | +2 💰 félévente. |

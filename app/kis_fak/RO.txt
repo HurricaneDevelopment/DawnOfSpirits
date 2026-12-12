@@ -1,0 +1,145 @@
+## Politika | flag | Mindig elérhető. Kihez áll Románia?
+II. Károly király | – | Egyszer +2 💰. | 1
+VAGY
+  Antonescu útja | – | Megnyílik a „Tengely” ág. | 1
+  Királyi diktatúra | 4 💰 | Megnyílik a „Királyság” ág. |
+  Nyugati barátság | 4 💰 | Megnyílik a „Szövetségesek” ág. |
+  Vasgárda felkelése | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Vasgárda-lázadás” ág. |
+VÉGE
+
+## Tengely | swords | Csak az „Antonescu útja” után. Ez történt a valóságban.
+Besszarábia elvesztése | – | Egyszer +1 💰. | 54
+Második bécsi döntés | – | Egyszer +1 💰. | 56
+Antonescu hatalomra jut | – | 2 ingyen gyalogság Ploieștibe. | 57
+Nemzeti Légionárius Állam | – | A Vasgárda átmenetileg csatlakozik a kormányhoz. Egyszer +3 💰. | 58
+Háromhatalmi egyezmény | – | Csatlakozol a Tengelyhez. | 59
+Conducător-rendelet | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+VAGY
+  Hadsereg a Kárpátokban | 4 💰 | Ingyen erőd Ploieștibe. |
+  Olajfinomítók bővítése | 5 💰 | Ploiești +1 🛢️-t ad pluszban. |
+VÉGE
+Keleti hadjárat | – | Hadüzenet a Szovjetuniónak. | 66
+Odessza ostroma | – | Odessza ellen +1 támadás. | 68
+Krími hadjárat | 5 💰 | Szevasztopol ellen +1 támadás. |
+Sztálingrádi 3. hadsereg | – | 2 ingyen gyalogság a keleti frontra (ingyen szállítás). | 85
+Bombázások Ploiești ellen | – | Ploiești ellen az ellenséges repülők támadása 4. | 92
+Hegyi hadosztályok | 5 💰 | Ploieștiben a gyalogság védekezése 3. |
+Totális mozgósítás | 5 💰 | 3 ingyen gyalogság Ploieștibe. |
+Erdélyi front | 5 💰 | Budapest ellen +1 támadás (ha háborúban állsz Magyarországgal). |
+Átállás | – | Ha szovjet egység áll Ploiești mellett: átállsz a Szövetségesekhez. | 104
+Mihály király puccsa | – | A kormány ideológiája demokráciára vált, Antonescu bukik. | 105
+
+## Királyság | target | Csak a „Királyi diktatúra” után. Semlegesség a király alatt.
+Királyi hadsereg | 4 💰 | 2 ingyen gyalogság. |
+Olajeladás mindenkinek | 4 💰 | +3 💰 félévente, amíg semleges vagy. |
+Károly-vonal | 6 💰 | Ingyen erőd Ploieștibe. |
+VAGY
+  Lupescu-botrány túlélése | 4 💰 | Egyszer +2 💰. |
+  Udvari reform | 4 💰 | +2 💰 félévente. |
+VÉGE
+Rendőrállam | 5 💰 | A fővárosod védekezése +1. |
+Olajkereskedelem mindkét oldallal | 5 💰 | +2 💰 és +1 🛢️ félévente, amíg semleges vagy. |
+Hadsereg-modernizáció | 6 💰 | A harckocsi 1 💰-tal olcsóbb. |
+Semleges kereskedelem | 4 💰 | +1 💰 félévente, amíg semleges vagy. |
+Királyi gárda | 4 💰 | 2 ingyen gyalogság. |
+Királyi béke | 6 💰 | Solo győzelem: a játék végén Ploiești a tiéd, és sosem háborúztál. |
+
+## Szövetségesek | users | Csak a „Nyugati barátság” után.
+Brit garancia | 4 💰 | Nagy-Britannia hadat üzen annak, aki megtámad. |
+Kisantant | 4 💰 | Jugoszlávia és Csehszlovákia a szövetségesed. |
+Olaj Angliának | 4 💰 | A britek +1 🛢️-t kapnak félévente, te +2 💰-t. |
+Balkáni front | 6 💰 | Görögország és Jugoszlávia a szövetségesed. |
+VAGY
+  Francia katonai tanácsadók | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+  Lengyel–román barátság | 4 💰 | Lengyelország a szövetségesed. |
+VÉGE
+Olajembargó Németországra | 5 💰 | Ha hadban állsz Németországgal: az ő olaja −1 félévente. |
+Kárpáti erődvonal | 6 💰 | Ingyen erőd Ploieștibe. |
+Nemzeti ellenállás | 4 💰 | Ha megszállnak: félévente dobj, 6-osra az ellenség veszít 1 egységet. |
+Amerikai segélyszállítmányok | 4 💰 | +2 💰 félévente. |
+Nyugati repülőgépek | 5 💰 | 1 ingyen repülő. |
+Demokratikus béke | 6 💰 | Solo győzelem: a játék végén szövetséges vagy, és sosem estél el. |
+
+## Vasgárda-lázadás | flame | Csak a „Vasgárda felkelése” után. A légionáriusok fellázadnak a korona ellen.
+Vasas Gárda mozgósítása | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Ploieștiben. |
+Antiszemita pogromok | – | A kormány (gép) elveszít 3 💰-t (nemzetközi felháborodás). |
+Román polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Ploiești. A kormány (👑 monarchia, gép) fővárosa marad. ⚡ Fasizmus. |
+ÉS
+  Német fegyvertámogatás | 4 💰 | Németország 2 harckocsit küld Ploieștibe. |
+  Légionárius terror | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Győzelem a polgárháborúban | – | Ha a kormány fővárosa a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Fekete Légió | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Légionárius Románia | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút, és Ploiești a tiéd. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Ploiești finomítók | 5 💰 | Ploiești +1 🛢️-t ad pluszban. |
+Új olajkutak | 5 💰 | Ploiești +1 🛢️-t ad pluszban. |
+ÉS
+  Bánsági gabona | 4 💰 | +1 💰 félévente. |
+  Erdélyi faipar | 4 💰 | +1 💰 félévente. |
+VÉGE
+Resicai vasművek | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+VAGY
+  Hadigazdaság | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Földreform | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+VÉGE
+Constanțai kikötő | 4 💰 | A fővárosod kikötő lesz. |
+Petrolkémiai export | 5 💰 | +2 💰 félévente. |
+Bukaresti repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Craiovai gépgyár | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Textilipar | 4 💰 | +1 💰 félévente. |
+Bányászati reform | 4 💰 | +2 💰 félévente. |
+Moldvai gabona | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Hadsereg bővítése | 4 💰 | 2 ingyen gyalogság. |
+Hegyi vadászok | 4 💰 | Ploieștiben a gyalogság védekezése 3. |
+VAGY
+  Páncélos iskola | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Határőrség | 4 💰 | 2 ingyen gyalogság. |
+R-35 harckocsi | 5 💰 | A harckocsi ára 3 💰 + 1 🛢️. |
+Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+Gyorsfegyverzet | 5 💰 | Minden egység 1 💰-tal olcsóbb (legalább 1 💰). |
+ÉS
+  Lovashadosztály | 4 💰 | A gyalogság saját területen 2-t léphet. |
+  Erődítési program | 4 💰 | Ingyen erőd Ploieștibe. |
+VÉGE
+Páncélos hadosztály | 5 💰 | 1 ingyen harckocsi. |
+Tartalékos zászlóaljak | 4 💰 | 2 ingyen gyalogság. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Vadászgépek | 5 💰 | A repülők védekezése 3. |
+  Bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 5 💰 | Ploiești ellen az ellenséges repülők támadása 2. |
+Hosszú távú felderítés | 4 💰 | A repülők 4-et léphetnek. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+IAR-80 vadászgép | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Légi felderítő század | 4 💰 | 1 ingyen repülő. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Fekete-tengeri flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+  Partvédő flotta | 5 💰 | A romboló ára 3 💰. |
+VÉGE
+Constanțai flottatámaszpont | 4 💰 | A Fekete-tengeren a hajóid védekezése +1. |
+Dunai flottilla | 4 💰 | A Fekete-tengeren a konvojvadászat nem hat rád. |
+Monitorhajó-raj | 4 💰 | 1 ingyen romboló. |
+Tengerészgyalogság | 4 💰 | 2 ingyen gyalogság. |
+
+## Diplomácia | users | Mindig elérhető.
+Magyar–román feszültség | – | Egyszer +1 💰 (határmenti kereskedelem). |
+Bolgár barátság | 4 💰 | Bulgária sosem támad meg. |
+ÉS
+  Lengyel menekültek befogadása | 4 💰 | 1 ingyen gyalogság. |
+  Francia kölcsön | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Olajkoncessziók | 5 💰 | +2 💰 félévente. |
+Jugoszláv barátság | 4 💰 | Jugoszlávia sosem támad meg. |
+Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |

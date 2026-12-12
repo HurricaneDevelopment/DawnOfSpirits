@@ -1,0 +1,147 @@
+## Politika | flag | Mindig elérhető. Belgium útja.
+III. Lipót király | – | Egyszer +2 💰. | 1
+VAGY
+  Szigorú semlegesség | – | Megnyílik az „Erőd” ág. | 1
+  Francia–brit szövetség | 4 💰 | Megnyílik a „Szövetség” ág. |
+  Királyi diktatúra | 6 💰 | Megnyílik a „Király” ág. |
+  Rex-puccs | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Belga polgárháború” ág. |
+VÉGE
+
+## Erőd | swords | Csak a „Szigorú semlegesség” után. Ez történt a valóságban.
+Független politika | – | Egyszer +1 💰. | 10
+Eben-Emael | – | Ingyen erőd Brüsszelbe. | 1
+KW-vonal | – | Brüsszelben a gyalogság védekezése 3. | 40
+Mozgósítás | – | 2 ingyen gyalogság Brüsszelbe. | 45
+Ejtőernyős támadás | – | Az erőd csak 1-gyel véd, ha Németország támad. | 53
+Lys-i csata | – | Az első csatában a védőid +1-et kapnak. | 54
+VAGY
+  Lipót megadja magát | – | Ha Brüsszel elesik: azonnal kapitulálsz, egyszer +1 💰. | 54
+  Kormány Londonban | – | Ha Brüsszel elesik: 1 gyalogságod Londonba kerül (brit irányítás). | 54
+VÉGE
+Belga ellenállás | – | Ha Brüsszel elesik: félévente dobj, 6-os esetén ott 1 ellenséges egység elpusztul. | 55
+Kongói uránérc Amerikának | – | Ha Brüsszel elesett: a britek egyszer +3 💰-t kapnak. | 70
+Felszabadulás | – | Ha szövetséges egység áll Brüsszel mellett: Brüsszel ellen +1 támadás. | 105
+
+## Szövetség | users | Csak a „Francia–brit szövetség” után.
+Közös védelmi terv | 4 💰 | Francia és brit egységek már békeidőben állhatnak Brüsszelben. |
+Erős Eben-Emael | 6 💰 | Az erőd teljes erővel (3) véd, ejtőernyősök ellen is. |
+Kongói nyersanyag | 4 💰 | +2 💰 félévente (Kongóból). |
+VAGY
+  Brit expedíciós bázis | 5 💰 | 2 brit gyalogság érkezik Brüsszelbe, ha megtámadnak. |
+  Francia páncélosok | 5 💰 | Franciaország 1 harckocsit küld Brüsszelbe. |
+VÉGE
+Közös vezérkar | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+Belga béke | 6 💰 | Solo győzelem: a játék végén Brüsszel a tiéd. |
+
+## Király | crown | Csak a „Királyi diktatúra” után. Lipót félreteszi a parlamentet.
+Erős kormány | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Királyi hadsereg | 6 💰 | 3 ingyen gyalogság Brüsszelbe. |
+Ardenneki erődök | 6 💰 | Ingyen erőd Brüsszelbe. |
+Semleges korona | 5 💰 | 1941 elejéig senki sem üzenhet hadat neked. |
+Lipót béke | 6 💰 | Solo győzelem: a játék végén Brüsszel a tiéd, és sosem estél el. |
+
+## Belga polgárháború | flame | Csak a „Rex-puccs” után. Degrelle rexistái fegyvert fognak.
+Rexista gyűlések | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Liège-ben. |
+Flamand–vallon viszály | – | A kormány (gép) elveszít 3 💰-t. |
+Belga polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Liège. A kormány (👑 alkotmányos, gép) fővárosa: Brüsszel. ⚡ Fasizmus. |
+ÉS
+  Német fegyverek | 4 💰 | Németország 1 harckocsit küld Liège-be. |
+  Rexista milícia | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Brüsszel felé | 5 💰 | Brüsszel ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Brüsszel a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Rexista Belgium | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Antwerpeni kikötő | 4 💰 | Brüsszel kikötő lesz. |
+Vallon acél | 5 💰 | +2 💰 félévente. |
+Kongói uránérc | 6 💰 | +2 💰 félévente. |
+ÉS
+  FN Herstal fegyvergyár | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+  Cockerill-művek | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+VÉGE
+Limburgi szén | 4 💰 | +1 💰 félévente. |
+VAGY
+  Hadigazdaság | 5 💰 | A fővárosod 1 egységgel többet tud letenni. |
+  Kongói gumi | 4 💰 | +2 💰 félévente. |
+VÉGE
+Genti textilipar | 4 💰 | +1 💰 félévente. |
+Belga vasút | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Gyémántcsiszolás | 4 💰 | +1 💰 félévente. |
+Kongói réz | 4 💰 | +1 💰 félévente. |
+Liège-i gyárak | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Belga hadsereg | 4 💰 | 2 ingyen gyalogság. |
+Ardenneki vadászok | 4 💰 | A gyalogság védekezése 3 Brüsszelben. |
+VAGY
+  T-13 páncélvadászok | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Határvédelem | 4 💰 | 2 ingyen gyalogság. |
+Kerékpáros zászlóaljak | 4 💰 | A gyalogság saját területen 2-t léphet. |
+ÉS
+  Páncéltörő ágyúk | 4 💰 | A harckocsik elleni védekezésed 3. |
+  Erődtüzérség | 4 💰 | Az erőd védekezése 4. |
+VÉGE
+Tartalékosok | 4 💰 | 2 ingyen gyalogság. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Gyarmati hadsereg | 4 💰 | 2 ingyen gyalogság (kongói csapatok). |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Hurricane-licenc | 5 💰 | A repülők védekezése 3. |
+  Fairey bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | Brüsszel ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Partvédő flotta | 4 💰 | 1 ingyen romboló. |
+Antwerpeni hajógyár | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Schelde-aknazár | 4 💰 | A La Manche-on az ellenséges hajók védekezése −1. |
+
+## Diplomácia | users | Mindig elérhető.
+Holland kapcsolat | 4 💰 | Hollandia sosem támad meg. |
+Luxemburgi vámunió | 4 💰 | +1 💰 félévente. |
+ÉS
+  Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+  Amerikai kölcsön | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Flamand kérdés | – | Egyszer +1 💰. |
+Francia kereskedelem | 4 💰 | +1 💰 félévente. |
+Brit kereskedelem | 4 💰 | +1 💰 félévente. |
+Kongói közigazgatás | 4 💰 | +1 💰 félévente. |
+
+## Belpolitika | building-bank | Mindig elérhető. Rend és összefogás otthon.
+Nemzeti egység | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Iskolareform | 4 💰 | +1 💰 félévente. |
+ÉS
+  Rádióadások | 4 💰 | Egyszer +2 💰. |
+  Népjóléti program | 4 💰 | +1 💰 félévente. |
+VÉGE
+Választási reform | 4 💰 | Egyszer +2 💰. |
+VAGY
+  Erős rendőrség | 4 💰 | A polgárháborús és felkelési dobások ellened −1-et kapnak. |
+  Sajtószabadság | 4 💰 | +1 💰 félévente. |
+VÉGE
+Polgári védelem | 4 💰 | Brüsszel ellen az ellenséges repülők támadása 2. |
+Hadikölcsön-kötvények | 4 💰 | Egyszer +3 💰. |
+Élelmiszerjegyek | 4 💰 | Ha háborúban állsz: +1 💰 félévente. |
+Nemzeti ünnep | – | Egyszer +1 💰. |
+Önkéntes mozgalom | 4 💰 | 1 ingyen gyalogság Brüsszelbe. |
+
+## Hírszerzés | radar | Mindig elérhető. Kémek, kódok és titkok.
+Belga titkosszolgálat | 4 💰 | Minden kör elején megnézheted egy szomszédod egységeit. |
+Rejtjelező iroda | 4 💰 | Egyszer: egy ellenséges támadás előtt megtudod, hova támad. |
+VAGY
+  Kémhálózat Berlinben | 5 💰 | Minden bevételkor megtudod, mennyi pénze van Németországnak. |
+  Kémhálózat Moszkvában | 5 💰 | Minden bevételkor megtudod, mennyi pénze van a Szovjetuniónak. |
+VÉGE
+Elhárítás | 4 💰 | Az ellenség kémfókuszai nem hatnak rád. |
+Brit kapcsolattartók | 4 💰 | Egyszer +2 💰 a britektől. |
+Szabotázsosztag | 5 💰 | Egyszer: egy szomszédos ellenséges gyár 2 💰-t veszít. |
+Rádiós ellenállás | 4 💰 | Megszálláskor a felkelési dobásaid +1-et kapnak. |
+Térképészeti szolgálat | 4 💰 | Az első csatakörben a védőid +1-et kapnak a fővárosodban. |
+Emigráns hálózat | 4 💰 | Ha Brüsszel elesik: egyszer +3 💰 a külföldi hívektől. |

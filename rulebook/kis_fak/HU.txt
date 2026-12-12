@@ -1,0 +1,141 @@
+## Politika | flag | Mindig elérhető. Merre megy Magyarország?
+Horthy kormányzó | – | Egyszer +2 💰. | 1
+VAGY
+  Revízió Németországgal | – | Megnyílik a „Revízió” ág. | 1
+  Független Magyarország | 4 💰 | Megnyílik a „Függetlenség” ág. |
+  Habsburg-restauráció | 6 💰 | Megnyílik a „Királyság” ág. |
+  Nyilas puccs | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Nyilas polgárháború” ág. |
+VÉGE
+
+## Revízió | swords | Csak a „Revízió Németországgal” után. Ez történt a valóságban.
+Gömbös öröksége | – | Egyszer +1 💰. | 1
+Győri program | – | +2 💰 félévente (fegyverkezés). | 27
+Első bécsi döntés | – | Egyszer +3 💰 (Felvidék). | 35
+Kárpátalja | – | 1 ingyen gyalogság Budapestre. | 39
+Második bécsi döntés | – | Egyszer +3 💰 (Észak-Erdély). | 56
+Háromhatalmi egyezmény | – | Csatlakozol a Tengelyhez (német szövetséges). | 59
+Teleki tragédiája | – | Egyszer +1 💰. | 64
+Délvidék | – | Ha Belgrád elesik: egyszer +2 💰. | 64
+Hadüzenet a Szovjetuniónak | – | Háború a Szovjetunióval. | 66
+VAGY
+  Gyorshadtest | 5 💰 | 1 ingyen harckocsi a keleti frontra. |
+  Megszálló csoport | 4 💰 | 2 ingyen gyalogság a keleti frontra. |
+VÉGE
+Doni hadsereg | – | 2 gyalogságod a keleti frontra mehet (ingyen szállítás). | 79
+Doni katasztrófa | – | Ha a Szovjetunió nyer Sztálingrádnál: a keleti front hősei hazatérnek, 1 ingyen gyalogság Budapestre. | 85
+Kállay-kettős | 4 💰 | Titkos tárgyalás a britekkel: egyszer +2 💰, és a britek nem bombázzák Budapestet. |
+Árpád-vonal | 5 💰 | Ingyen erőd Budapestre. |
+Kiugrási kísérlet | – | Ha a szovjetek Ploieștiben vannak: dobj, 5–6 esetén kilépsz a háborúból. | 106
+
+## Függetlenség | shield | Csak a „Független Magyarország” után. Kimaradni a háborúból.
+Teleki-kormány | 4 💰 | +2 💰 félévente. |
+Fegyveres semlegesség | 4 💰 | 2 ingyen gyalogság Budapestre. |
+Lengyel menekültek befogadása | – | Ha Varsó elesik: 1 ingyen gyalogság Budapestre. |
+VAGY
+  Titkos tárgyalás Londonnal | 6 💰 | Ha Németország megtámad, a britek hadat üzennek neki. |
+  Olasz barátság | 4 💰 | Olaszország sosem támad meg. |
+VÉGE
+Kárpáti erődök | 6 💰 | Ingyen erőd Budapestre. |
+Semleges kereskedelem | 4 💰 | +2 💰 félévente, amíg semleges vagy. |
+Nemzeti egység | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Dunai semlegességi egyezmény | 5 💰 | Jugoszlávia és Románia sosem támad meg. |
+Semleges béke | 6 💰 | Solo győzelem: a játék végén Budapest a tiéd, és sosem háborúztál. |
+
+## Királyság | target | Csak a „Habsburg-restauráció” után. Mi lett volna, ha visszatér a király?
+Ottó király | 6 💰 | +2 💰 félévente. |
+Osztrák barátság | 4 💰 | Ausztria a szövetségesed: ha megtámadják, a te színed lesz. |
+Koronázás a Mátyás-templomban | – | Egyszer +2 💰. |
+Dunai konföderáció | 6 💰 | Dobj Csehszlovákiáért: 5–6 esetén csatlakozik. |
+VAGY
+  Horvát kapcsolatok | 4 💰 | Jugoszlávia sosem támad meg. |
+  Erdélyi kiegyezés | 4 💰 | Románia sosem támad meg. |
+VÉGE
+Királyi honvédség | 6 💰 | 3 ingyen gyalogság. |
+Szent Korona eszméje | 4 💰 | +1 💰 félévente. |
+Közép-európai béke | 6 💰 | Solo győzelem: a játék végén Budapest és Bécs a tiéd. |
+
+## Nyilas polgárháború | flame | Csak a „Nyilas puccs” után. A szélsőjobb fegyvert fog a kormány ellen.
+Nyilas mozgósítás | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Szegeden. |
+Utcai zavargások | – | A kormány (gép) elveszít 3 💰-t. |
+Magyar polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Szeged. A kormány (👑 kormányzóság, gép) fővárosa: Budapest. ⚡ Fasizmus. |
+ÉS
+  Német fegyverek | 4 💰 | Németország 1 harckocsit küld Szegedre. |
+  Pártszolgálat | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Budapest felé | 5 💰 | Budapest ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Budapest a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Nemzetvezetői rendelet | 5 💰 | 2 ingyen gyalogság. |
+Hungarista állam | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Alföldi gabona | 4 💰 | Budapest farmja +1 💰-t ad pluszban. |
+Weiss Manfréd-művek | 6 💰 | Budapest gyár lesz (kis gyár: 2 egység körönként). |
+Bauxit és olaj | 5 💰 | +1 🛢️ félévente (zalai olaj). |
+Csepeli hajógyár | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+ÉS
+  Ganz-művek | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Diósgyőri vasgyár | 4 💰 | +1 💰 félévente. |
+VÉGE
+Tatabányai szén | 4 💰 | +1 💰 félévente. |
+VAGY
+  Lispei olajmező | 5 💰 | +1 🛢️ félévente. |
+  Bauxit-export | 4 💰 | +2 💰 félévente. |
+VÉGE
+Rába-gyár Győrben | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+Tungsram-izzók | 4 💰 | +1 💰 félévente. |
+Mezőgazdasági gépesítés | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+MÁV-modernizáció | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Pécsi szénbányák | 4 💰 | +1 💰 félévente. |
+
+## Honvédség | tank | Mindig elérhető.
+Honvédség bővítése | 4 💰 | 2 ingyen gyalogság. |
+VAGY
+  Toldi harckocsik | 5 💰 | 1 ingyen harckocsi. |
+  Huszárok | 4 💰 | A gyalogságod saját területen 2-t léphet. |
+VÉGE
+Zrínyi rohamlöveg | 5 💰 | Ahol harckocsid is támad, ott a gyalogság támadása 2. |
+Kárpáti védelem | 5 💰 | Budapesten a gyalogság védekezése 3. |
+Turán harckocsi | 5 💰 | 1 ingyen harckocsi. |
+Ludovika Akadémia | 4 💰 | 2 ingyen gyalogság. |
+ÉS
+  Hegyi dandárok | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+  Határvadászok | 4 💰 | 2 ingyen gyalogság. |
+VÉGE
+Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+Páncéltörő ágyúk | 4 💰 | A harckocsik elleni védekezésed 3. |
+Tartalékos ezredek | 4 💰 | 2 ingyen gyalogság. |
+Ejtőernyős zászlóalj | 5 💰 | Egyszer: 1 gyalogságot letehetsz egy szomszédos ellenséges területre, és támadsz. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Héja vadászgép | 5 💰 | A repülők védekezése 3. |
+  Bombázószázad | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | Budapest ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Messerschmitt-licenc | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Puma vadászosztály | 4 💰 | 1 ingyen repülő. |
+Weiss Manfréd repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Hosszú távú felderítés | 4 💰 | A repülők 4-et léphetnek. |
+
+## Folyami flotta | anchor | Mindig elérhető.
+Dunai flottilla | 4 💰 | 1 ingyen romboló a Dunára (csak folyón mozoghat). |
+Folyami aknazár | 4 💰 | A Dunán az ellenséges hajók nem haladhatnak át Budapestnél. |
+Monitorhajók | 4 💰 | Budapest védői +1 védekezést kapnak az első csatakörben. |
+Csepeli folyami bázis | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Folyami utánpótlás | 4 💰 | A Duna mentén a gyalogság 2-t léphet saját területen. |
+
+## Diplomácia | users | Mindig elérhető.
+Római jegyzőkönyvek | 4 💰 | +2 💰 félévente (olasz kereskedelem). |
+Lengyel–magyar barátság | 4 💰 | Lengyelország sosem támad meg. |
+ÉS
+  Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+  Amerikai magyarok | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Örök barátság Jugoszláviával | 4 💰 | Jugoszlávia sosem támad meg. |
+Trianon-kérdés | – | Egyszer +1 💰 (a nemzeti egység erősödik). |
+Bolgár barátság | 4 💰 | Bulgária sosem támad meg. |
+Finn rokonság | 4 💰 | Egyszer +2 💰. |
+Török barátság | 4 💰 | Törökország sosem támad meg. |
+Észt rokonság | 4 💰 | +1 💰 félévente. |

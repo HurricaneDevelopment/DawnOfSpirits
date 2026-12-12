@@ -1,0 +1,194 @@
+## Politika | flag | Mindig elérhető. Itt dől el, merre megy Németország.
+A Rajnavidék | – | 2 ingyen gyalogság a Ruhrba. | 3
+VAGY
+  A Birodalom útja | – | ⚡ Fasizmus (marad). Megnyílik „A Birodalom terjeszkedése” ág. | 3
+  A tábornokok útja | 4 💰 | 🗽 Demokrácia, katonai átmenettel. Megnyílik „A tábornokok összeesküvése” ág. |
+  A császár útja | 6 💰 | 👑 Monarchia. Megnyílik „A császár visszatér” ág. |
+  A milíciák felkelése | 4 💰 | 🔥 Polgárháború lesz! Megnyílik „A milíciák háborúja” ág. |
+  Semleges Németország | 6 💰 | 🕊️ Semlegesség. Megnyílik a „Semleges Németország” ág. |
+VÉGE
+
+## A Birodalom terjeszkedése | swords | Csak „A Birodalom útja” után. Ez történt a valóságban.
+Tengely Rómával | – | Olaszország a szövetségesed lesz. | 10
+Antikomintern-paktum | – | Egyszer +4 💰. | 11
+Anschluss | – | Ausztria (Bécs) a tiéd harc nélkül, az egységei németté válnak. | 27
+Szudétavidék | – | Csehszlovákia elveszíti az erődjét. | 33
+Csehország megszállása | – | Prága a tiéd harc nélkül. 2 ingyen harckocsi Prágába. | 39
+Danzig követelése | – | 1 ingyen gyalogság Königsbergbe. | 39
+VAGY
+  Paktum Moszkvával | – | 1939 augusztusától 1941 júniusáig (44–66. kör) nincs háború a Szovjetunióval. | 44
+  Szövetség Varsóval | 6 💰 | Lengyelország csatlakozik hozzád. 1941 januárjától (61. kör) közös háború a Szovjetunió ellen. | 
+VÉGE
+Lengyelország lerohanása | – | Hadüzenet Lengyelországnak. Az első körben a harckocsik +1-et léphetnek. | 45
+Weserübung | – | Hadüzenet Dániának és Norvégiának. 1 ingyen szállítóhajó Hamburgba. | 52
+Sárga terv | – | Hadüzenet Hollandiának, Belgiumnak és Franciaországnak. Ebben a körben a harckocsik 3-at léphetnek. | 53
+Compiègne | – | Ha Párizs a tiéd: Vichy-rendezés, és egyszer +6 💰. | 54
+VAGY
+  Oroszlánfóka-terv | 6 💰 | 2 ingyen szállítóhajó a La Manche-ra. Partraszállás Angliában. | 
+  Afrika-hadtest | – | 2 ingyen harckocsi Tripoliba. | 62
+VÉGE
+Balkáni hadjárat | – | Hadüzenet Jugoszláviának és Görögországnak. | 64
+Barbarossa | – | Hadüzenet a Szovjetuniónak. Az első körben minden támadásod +1. | 66
+Kék terv | – | Majkop és Sztálingrád ellen +1 támadás. | 78
+Atlanti fal | – | Ingyen erőd Brestbe és Amszterdamba. | 75
+Margarethe | – | Magyarország megszállása: Budapest egységei a tieid. | 99
+
+## A tábornokok összeesküvése | users | Csak „A tábornokok útja” után. Mi lett volna, ha 1938-ban sikerül a puccs?
+Puccs Berlinben | 4 💰 | Nincs Anschluss, és 1939 szeptemberében (45. kör) sem üzensz hadat senkinek. Dobj: 1–2 esetén 🔥 polgárháború: a Birodalom hívei (⚡, gép) Münchenben fellázadnak. |
+Hadsereg a politika felett | 4 💰 | 3 ingyen gyalogság Berlinbe. | 
+VAGY
+  Weimari demokrácia | 4 💰 | +2 💰 félévente. | 
+  Katonai kormány | 4 💰 | A harckocsi ára 3 💰 + 1 🛢️. | 
+VÉGE
+Tárgyalás Béccsel | 4 💰 | Dobj: 4–6 esetén Ausztria önként csatlakozik. | 
+Szudéta-népszavazás | 4 💰 | Dobj: 5–6 esetén Prága harc nélkül a tiéd. | 
+Versailles felülvizsgálata | 6 💰 | +3 💰 félévente kereskedelemből. | 
+Nyugati barátság | 6 💰 | Nagy-Britannia és Franciaország sosem üzen hadat neked. | 
+Lengyel–német szövetség | 6 💰 | Lengyelország a szövetségesed. | 
+Keleti védőfal | 6 💰 | Ingyen erőd Königsbergbe és Varsóba. | 
+Európai front | 8 💰 | A Szövetségesekhez tartozol. Ha a Szovjetunió megtámad, Nagy-Britannia és Franciaország is hadat üzen neki. | 
+
+## A császár visszatér | target | Csak „A császár útja” után. Visszatér a monarchia.
+Monarchia | 6 💰 | 3 ingyen gyalogság Berlinbe. Dobj: 1–2 esetén 🔥 polgárháború: a Birodalom hívei (⚡, gép) Münchenben fellázadnak. |
+A Hohenzollern-trón | 4 💰 | +2 💰 félévente. | 
+Habsburg-barátság | 4 💰 | Ausztria harc nélkül csatlakozik hozzád. | 
+Dunai szövetség | 6 💰 | Magyarország harc nélkül csatlakozik hozzád. | 
+Mitteleuropa | 6 💰 | Dobj: 4–6 esetén Csehszlovákia is csatlakozik, különben háború. +3 💰 félévente. | 
+VAGY
+  Császári flotta | 8 💰 | 2 ingyen csatahajó az Északi-tengerre. | 
+  Császári hadsereg | 8 💰 | 4 ingyen gyalogság és 1 harckocsi Berlinbe. | 
+VÉGE
+Skandináv rokonság | 4 💰 | Dánia harc nélkül csatlakozik. | 
+Balkáni befolyás | 6 💰 | Dobj Bulgáriáért és Romániáért: 5–6 esetén csatlakozik. | 
+Út kelet felé | 6 💰 | Hadat üzenhetsz a Szovjetuniónak, és az első körben +1 a támadásod. | 
+Császári béke | 6 💰 | Solo győzelem: a játék végén (1945. május) Berlin, Bécs és Budapest a tiéd. | 
+
+## A milíciák háborúja | flame | Csak „A milíciák felkelése” után. A Reichsbanner és a Vörös Front fegyvert fog a kormány ellen.
+Titkos fegyverraktárak | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Hamburgban. |
+Sztrájk a Ruhr-vidéken | 4 💰 | A kormány (gép) elveszít 3 💰-t. |
+VAGY
+  Reichsbanner | – | A felkelők demokraták. 🗽 Demokrácia. |
+  Vörös Front | – | A felkelők kommunisták. ☭ Kommunizmus. |
+VÉGE
+Német polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Hamburg. A kormány (⚡ fasiszta, gép) fővárosa: Berlin. |
+ÉS
+  Külföldi önkéntesek | 4 💰 | Demokrataként: a britek 2 gyalogságot küldenek. Kommunistaként: a szovjetek 3 gyalogságot. |
+  Munkásőrség | 4 💰 | Minden gyárad mellé 1 ingyen gyalogság. |
+VÉGE
+Berlin ostroma | 5 💰 | Berlin ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Berlin a tiéd: vége a polgárháborúnak, minden terület a tiéd, Berlin újra a fővárosod. |
+VAGY
+  Demokratikus újjáépítés | 6 💰 | Csak Reichsbanner után. +3 💰 bevételkor. Nagy-Britannia és Franciaország a szövetségesed. |
+  Német Tanácsköztársaság | 6 💰 | Csak Vörös Front után. A Szovjetunió a szövetségesed, a gyalogság ára 1 💰. |
+VÉGE
+VAGY
+  Demokráciák szövetsége | 8 💰 | Csak demokrataként: a Szövetségesekhez tartozol, Lengyelország és Csehszlovákia is szövetséges. |
+  Európai forradalom | 8 💰 | Csak kommunistaként: hadat üzenhetsz bármelyik szomszédodnak. Elfoglalt fővárosokban 2 ingyen gyalogság. |
+VÉGE
+Új Németország | 6 💰 | Solo győzelem: a játék végén Berlin a tiéd, és megnyerted a polgárháborút. |
+
+## Semleges Németország | feather | Csak a „Semleges Németország” után. Kimaradni a háborúból, mint Svájc.
+Svájci minta | 4 💰 | 1940-ig senki sem üzenhet hadat neked. |
+Kereskedelmi birodalom | 6 💰 | +4 💰 bevételkor, amíg nem háborúzol. |
+ÉS
+  Nyugati erődök | 6 💰 | Ingyen erőd a Ruhrba és Münchenbe. |
+  Keleti erődök | 6 💰 | Ingyen erőd Königsbergbe. |
+VÉGE
+VAGY
+  Közép-európai közvetítő | 4 💰 | Egyszer: két háborúzó ország között 6 hónapos fegyverszünetet köthetsz. |
+  Fegyveres semlegesség | 6 💰 | 4 ingyen gyalogság. |
+VÉGE
+Elégedetlen tábornokok | – | Dobj: 1–2 esetén 🔥 polgárháború: a Birodalom hívei (⚡, gép) Münchenben fellázadnak. |
+Semleges béke | 6 💰 | Solo győzelem: a játék végén minden kezdő területed a tiéd, és nem háborúztál. |
+
+## Ipar · Négyéves terv | building-factory-2 | Mindig elérhető.
+Négyéves terv | 6 💰 | A Ruhr gyára +2 💰-t ad félévente. | 10
+Acélművek | 5 💰 | +2 💰 félévente. | 
+ÉS
+  Szintetikus olaj I | 6 💰 | +1 🛢️ félévente. | 
+  Autópályák | 4 💰 | Saját területen a harckocsik 3-at léphetnek. | 
+VÉGE
+Szintetikus olaj II | 6 💰 | +1 🛢️ félévente. | 
+Népautógyár | 4 💰 | +1 💰 félévente. | 
+VAGY
+  Hadigazdaság | 6 💰 | Minden gyárad 5 egységet tud letenni körönként. | 
+  Polgári gazdaság | 4 💰 | +3 💰 körönként, de a gyáraid csak 3 egységet tudnak letenni. | 
+VÉGE
+A Ruhr bővítése | 6 💰 | A Ruhr gyára még +2 💰-t ad. | 
+Sziléziai szén | 4 💰 | Ha Krakkó a tiéd, a bányája +2 💰-t ad pluszban. | 
+Svéd vasérc | 4 💰 | Ha Narvik a tiéd: +2 💰 félévente. | 
+Totális háború | – | +5 💰 félévente. Csak 1943 februárja (86. kör) után. | 
+Speer reformjai | 6 💰 | Minden egység 1 💰-tal olcsóbb (legalább 1 💰). | 
+Földalatti gyárak | 6 💰 | Az ellenséges bombázás nem vesz el tőled pénzt. | 
+Ploiești védelme | 4 💰 | Ingyen erőd Ploieștibe (ha a tiéd vagy szövetségesé). | 
+
+## Hadsereg | tank | Mindig elérhető.
+A hadsereg bővítése | 4 💰 | 3 ingyen gyalogság egy gyáradra. | 
+Páncélos iskola | 4 💰 | 1 ingyen harckocsi. | 
+VAGY
+  Villámháború | 6 💰 | A harckocsik támadása 4 minden csata első körében. | 
+  Tüzérség | 6 💰 | A gyalogság támadása 2 minden csata első körében. | 
+VÉGE
+Páncélos hadosztályok | 5 💰 | A harckocsi ára 3 💰 + 1 🛢️. | 
+Motorizált gyalogság | 4 💰 | A gyalogság saját területen 2-t léphet. | 
+ÉS
+  Ejtőernyősök | 5 💰 | Egyszer: 2 gyalogságot letehetsz egy gyárad 3 lépésen belüli ellenséges területére, és támadsz. | 
+  Hegyi vadászok | 4 💰 | Norvégiában, Görögországban, Jugoszláviában és a Kaukázusban a gyalogságod védekezése 3. | 
+VÉGE
+Téli felszerelés | 5 💰 | Rád nem vonatkozik a tél (nincs +1 a dobásodra). | 
+Tigris harckocsi | 6 💰 | A harckocsik védekezése 3. | 
+Párduc harckocsi | 6 💰 | A harckocsik támadása 4, ha legalább 2 harckocsi támad együtt. | 
+Rohamlövegek | 4 💰 | Ahol harckocsi is támad, ott a gyalogság támadása 2. | 
+Erődvonal keleten | 6 💰 | Ingyen erőd Varsóba és Königsbergbe. | 
+Népfelkelés | – | Ha Berlin mellett ellenség áll: 4 ingyen gyalogság Berlinbe. Csak 1944 októbere (106. kör) után. | 
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő Berlinbe. | 
+Zuhanóbombázók | 5 💰 | A repülők támadása 4 minden csata első körében. | 
+VAGY
+  Vadászgépek | 5 💰 | A repülők védekezése 3. | 
+  Bombázók | 5 💰 | Ha a repülőd a köröd végén ellenséges gyár mellett van, a gazdája 1 💰-t veszít. | 
+VÉGE
+Légi szállítás | 4 💰 | A repülők 4-et léphetnek. | 
+Légvédelem | 5 💰 | Berlin és a Ruhr ellen az ellenséges repülők támadása 2. | 
+Radar | 4 💰 | Saját területen a repülőid védekezése 3. | 
+Sugárhajtású gépek | 8 💰 | A repülők támadása 4, védekezése 2. Csak 1943 januárja (85. kör) után. | 
+V-1 repülő bomba | 6 💰 | Ha Brüsszel vagy Amszterdam a tiéd: a britek 2 💰-t veszítenek félévente. | 
+V-2 rakéta | 8 💰 | London lőhető: minden körben dobj, 6-os esetén egy brit egység Londonban elpusztul. | 
+
+## Haditengerészet | anchor | Mindig elérhető.
+Új flotta | 4 💰 | 1 ingyen romboló az Északi-tengerre. | 
+VAGY
+  Z-terv: nagy flotta | 6 💰 | A csatahajó ára 6 💰 + 1 🛢️. | 
+  Tengeralattjáró-háború | 6 💰 | A tengeralattjáró ára 3 💰. | 
+VÉGE
+Bismarck | 6 💰 | 1 ingyen csatahajó. | 
+Tirpitz | 6 💰 | 1 ingyen csatahajó Narvik mellé (ha Narvik a tiéd). | 
+Farkasfalka | 6 💰 | A konvojvadászat tengeralattjárónként 3 💰-t visz el. | 
+Norvég bázisok | 4 💰 | Narvik és Oslo kikötővé válik. | 
+Francia bázisok | 4 💰 | Ha Brest a tiéd: a tengeralattjáróid 3-at léphetnek. | 
+Légzőcső | 6 💰 | A tengeralattjáróid akkor is elbújhatnak, ha ott ellenséges romboló van. | 
+Repülőgép-hordozó | 8 💰 | 1 repülőd tengeren is landolhat egy saját hajó mellett. | 
+
+## Diplomácia | users | Mindig elérhető.
+Acélpaktum | – | Olaszország harcol melletted. | 41
+Magyar csatlakozás | – | Magyarország a tiéd lesz (a színed). | 59
+Román olaj | – | Románia a tiéd lesz, Ploiești olajával együtt. | 59
+Bolgár csatlakozás | – | Bulgária a tiéd lesz. | 63
+Finn fegyvertárs | – | Finnország melletted harcol a Szovjetunió ellen. | 66
+VAGY
+  Spanyolország megnyerése | 6 💰 | Dobj: 6-os esetén Spanyolország belép, és megtámadhatod Gibraltárt Spanyolországon át. | 
+  Törökország megnyerése | 6 💰 | Dobj: 6-os esetén a Fekete-tenger nyitva áll a hajóidnak. | 
+VÉGE
+Háromhatalmi egyezmény | – | Egyszer +6 💰. | 57
+
+## Moszkvai tengely | heart-handshake | Csak „A Birodalom útja” után. Mi lett volna, ha a Szovjetunió a Tengelyhez csatlakozik?
+Antidemokratikus szövetség | 4 💰 | Ajánlat Moszkvának. Dobj: 4–6 esetén a Szovjetunió a szövetségesed lesz a demokráciák ellen, és nincs Barbarossa. Ha nem sikerül, 6 kör múlva újra próbálhatod. |
+Közös hadgyakorlat | 4 💰 | A szovjet és a német egységek közös csatában +1 támadást kapnak az első csatakörben. |
+VAGY
+  Lengyelország felosztása | – | Közös hadüzenet Lengyelországnak. Varsó a tiéd lesz, Krakkó a szovjeteké (béke-konferencia nélkül). |
+  Szovjet olaj | 4 💰 | A Szovjetunió +2 🛢️-t ad neked minden bevételkor. |
+VÉGE
+Négyhatalmi paktum | 6 💰 | Olaszország és a Szovjetunió is szövetséges: közös csapat a „Tengely”. |
+Út Indiába | 6 💰 | A Közel-Kelet ellen +1 támadás a Kaukázusból (Bakuból) és Egyiptomból. |
+A demokráciák vége | 8 💰 | Solo győzelem: a játék végén London és Párizs a Tengelyé. |

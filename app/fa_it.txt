@@ -1,0 +1,145 @@
+## Politika | flag | Mindig elérhető. Itt dől el, merre tart Olaszország.
+A Nagy Tanács | – | Egyszer +3 💰. | 1
+VAGY
+  Acélpaktum | – | Megnyílik az „Acélpaktum” ág. | 41
+  Semleges Olaszország | 4 💰 | Megnyílik a „Semleges Olaszország” ág. | 
+  Vissza az antanthoz | 4 💰 | Megnyílik a „Vissza az antanthoz” ág. | 
+  A király útja | 6 💰 | Megnyílik a „Királyi Olaszország” ág. |
+  Vörös Olaszország | 6 💰 | 🔥 Polgárháború lesz! Megnyílik az „Olasz polgárháború” ág. |
+VÉGE
+
+## Acélpaktum | swords | Csak az „Acélpaktum” után. Ez történt a valóságban.
+Győzelem Etiópiában | – | +2 💰 félévente (gyarmati kincsek). | 5
+Spanyol önkéntesek | – | 1939 áprilisában (40. kör) 2 tapasztalt gyalogság tér haza Rómába. | 12
+Tengely Berlinnel | – | Németország a szövetségesed. | 10
+Ausztria feladása | – | Nem véded Ausztriát. Egyszer +2 💰. | 27
+Albánia megszállása | – | Albánia a tiéd harc nélkül. | 40
+Acélpaktum aláírása | – | Ha Németország háborúban van, segítheted: 2 egységed vele együtt támadhat. | 41
+Nem hadviselő fél | – | 1940 júniusáig (54. kör) még nem harcolsz, de egyszer +2 💰-t kapsz. | 45
+Belépés a háborúba | – | Hadüzenet Nagy-Britanniának és Franciaországnak. | 54
+Alpesi támadás | – | Marseille és Lyon ellen +1 támadás. | 54
+Egyiptom ellen | – | 2 ingyen gyalogság Bengáziba. Hadjárat Egyiptom felé. | 57
+Görögország ellen | – | Hadüzenet Görögországnak. | 58
+Német segítség Afrikában | – | Németország 2 harckocsit küld Tripoliba. | 62
+Kapituláció vagy kitartás | – | Ha a Szövetségesek Szicíliában vannak: dobj, 1–4 esetén Olaszország kapitulál. | 93
+
+## Semleges Olaszország | shield | Csak a „Semleges Olaszország” után. Kimaradni a háborúból.
+Kivárás | – | 1942 elejéig (73. kör) senki sem üzenhet hadat neked, és te sem. | 
+Kereskedelem mindenkivel | 4 💰 | +3 💰 félévente, amíg nem háborúzol. | 
+Fegyverek eladása | 4 💰 | +2 💰 félévente, amíg nem háborúzol. | 
+Alpesi erődök | 6 💰 | Ingyen erőd Milánóba. | 
+Balkáni befolyás | 6 💰 | Albánia a tiéd. Dobj: 5–6 esetén Jugoszlávia is csatlakozik. |
+VAGY
+  Duna-medencei kereskedelem | 4 💰 | +2 💰 félévente, ha Magyarország nem német. |
+  Földközi-tengeri semlegesség | 4 💰 | A Mediterrán-tengereken senki sem támadhat meg hajót, amíg semleges vagy. |
+VÉGE
+Erős béke | 6 💰 | Solo győzelem: a játék végén (1945. május) minden kezdő területed a tiéd. | 
+
+## Vissza az antanthoz | users | Csak a „Vissza az antanthoz” után. Az első világháborúban is az antant oldalán harcolt.
+Stresai front | 4 💰 | Szövetség Nagy-Britanniával és Franciaországgal. | 
+Ausztria védelme | 4 💰 | 2 gyalogságot tehetsz Bécsbe. Az Anschluss csak harccal történhet meg. | 
+Brenner-erőd | 6 💰 | Ingyen erőd Milánóba. München ellen +1 támadás. | 
+Jugoszláv barátság | 4 💰 | Jugoszlávia a te csapatodhoz áll, ha megtámadják. | 
+Görög barátság | 4 💰 | Görögország a te csapatodhoz áll, ha megtámadják. | 
+Szövetséges flotta | 6 💰 | A Szövetségesekhez tartozol. 1 ingyen romboló. | 
+Közös afrikai front | 4 💰 | Egyiptomban a brit és az olasz egységek együtt védekeznek, +1 védekezés. | 
+Alpesi front | 6 💰 | München ellen +1 támadás az első csatakörben. | 
+Szicília erőd | 4 💰 | Ingyen erőd Szicíliába. | 
+Római győzelem | 6 💰 | Solo győzelem: ha Berlin elesik, és Róma a tiéd. | 
+
+## Királyi Olaszország | target | Csak „A király útja” után. A király leváltja a diktátort.
+Mussolini menesztése | 6 💰 | Új kormány. Nincs Acélpaktum. | 
+Badoglio-kormány | 4 💰 | +2 💰 félévente. | 
+Királyi hadsereg | 6 💰 | 3 ingyen gyalogság Rómába. | 
+Alkotmányos monarchia | 4 💰 | +2 💰 félévente. | 
+VAGY
+  Semlegesség 1942-ig | – | 1942 elejéig (73. kör) senki sem üzenhet hadat neked. | 
+  Szövetséges 1940 nyarától | – | 1940 júliusától (55. kör) a Szövetségesekhez tartozol. | 
+VÉGE
+Savoyai flotta | 6 💰 | 1 ingyen csatahajó a Közép-Mediterránra. | 
+Balkáni rend | 6 💰 | Albánia a tiéd harc nélkül. | 
+Királyi béke | 6 💰 | Solo győzelem: a játék végén (1945. május) Róma, Milánó és Tripoli a tiéd. | 
+
+## Olasz polgárháború | flame | Csak „Vörös Olaszország” után. A gyári munkások és a partizánok fellázadnak Torinóban és Milánóban.
+Torinói gyári tanácsok | 4 💰 | A kormány (gép) elveszít 3 💰-t. |
+Munkásőrség | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Milánóban. |
+Olasz polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Milánó. A kormány (⚡ fasiszta, gép) fővárosa: Róma. ☭ Kommunizmus. |
+ÉS
+  Partizánok a hegyekben | 4 💰 | Félévente dobj: 6-osra a kormány veszít 1 egységet. |
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 2 gyalogságot küld Milánóba. |
+VÉGE
+Róma felé | 5 💰 | Róma ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Róma a tiéd: vége a polgárháborúnak, minden terület a tiéd, Milánó marad a fővárosod. |
+Olasz Tanácsköztársaság | 6 💰 | Solo győzelem: a játék végén Milánó és Róma is a tiéd, és megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Önellátás | 5 💰 | +2 💰 félévente. | 
+Gabonacsata | 4 💰 | Minden farmod +1 💰-t ad pluszban. | 
+ÉS
+  Mocsarak lecsapolása | 4 💰 | Róma farm lesz (+1 💰). | 
+  Vasútvillamosítás | 5 💰 | A gyalogság saját területen 2-t léphet. | 
+VÉGE
+Milánói gyárak | 6 💰 | Milánó gyára +2 💰-t ad félévente. | 
+Fiat-művek | 5 💰 | A harckocsi 1 💰-tal olcsóbb. | 
+Torinói iparvidék | 6 💰 | +2 💰 félévente. | 
+Ansaldo-hajógyárak | 5 💰 | Minden hajó 1 💰-tal olcsóbb. | 
+VAGY
+  Líbiai olaj | 6 💰 | Tripoli olajmező lesz (+1 🛢️). | 
+  Albániai olaj | 4 💰 | Ha Albánia a tiéd, olajmező lesz (+1 🛢️). | 
+VÉGE
+Román olajszerződés | 4 💰 | Ha Románia a Tengelyé: +1 🛢️ félévente. | 
+Afrikai gyarmatok | 5 💰 | +2 💰 félévente. | 
+Hadigazdaság | 6 💰 | Minden gyárad 5 egységet tud letenni. | 
+Nápolyi gyár | 6 💰 | Nápoly gyár lesz. | 
+
+## Hadsereg | tank | Mindig elérhető.
+A hadsereg bővítése | 4 💰 | 3 ingyen gyalogság. | 
+Hegyi vadászok | 4 💰 | Hegyekben (Milánó, Albánia, Athén, Belgrád) a gyalogság védekezése 3. | 
+Bersaglieri | 4 💰 | A gyalogság saját területen 2-t léphet. | 
+VAGY
+  Gépesített hadsereg | 6 💰 | 2 ingyen harckocsi. | 
+  Gyarmati hadsereg | 5 💰 | 3 ingyen gyalogság Tripoliba. | 
+VÉGE
+Sivatagi hadsereg | 6 💰 | Afrikában a harckocsik 3-at léphetnek. | 
+Ariete páncélos hadosztály | 5 💰 | A harckocsik támadása 4 az első csatakörben Afrikában. | 
+M13 harckocsi | 5 💰 | A harckocsi ára 3 💰 + 1 🛢️. | 
+Folgore ejtőernyősök | 5 💰 | Egyszer: 2 gyalogságot letehetsz egy ellenséges partra a Közép-Mediterrán mellett, és támadsz. | 
+Tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. | 
+Alpesi fal | 6 💰 | Ingyen erőd Milánóba. | 
+Szicíliai védelem | 5 💰 | Szicíliában és Nápolyban a gyalogság védekezése 3. | 
+
+## Királyi Légierő | plane | Mindig elérhető.
+A légierő bővítése | 4 💰 | 1 ingyen repülő Rómába. | 
+Savoia bombázók | 5 💰 | A repülők támadása 4 hajók ellen. | 
+VAGY
+  Macchi vadászok | 5 💰 | A repülők védekezése 3. | 
+  Torpedóbombázók | 5 💰 | A repülők támadása 4 csatahajók ellen, és 1 találat elég a csatahajóhoz. | 
+VÉGE
+Hosszú távú repülők | 4 💰 | A repülők 4-et léphetnek. | 
+Szicíliai légibázis | 4 💰 | Szicíliáról a repülőid a Közép-Mediterrán összes partjáig elérnek. | 
+Málta bombázása | 5 💰 | A Közép-Mediterránon az ellenséges hajók védekezése −1. | 
+Légvédelem | 5 💰 | Róma és Milánó ellen az ellenséges repülők támadása 2. | 
+
+## Királyi Haditengerészet | anchor | Mindig elérhető.
+Királyi flotta | 4 💰 | 1 ingyen romboló. | 
+VAGY
+  Littorio-csatahajók | 6 💰 | A csatahajó ára 6 💰 + 1 🛢️. | 
+  Gyors flotta | 5 💰 | A romboló ára 3 💰. | 
+VÉGE
+Vittorio Veneto | 6 💰 | 1 ingyen csatahajó. | 
+Roma csatahajó | 6 💰 | 1 ingyen csatahajó. | 
+Tengeralattjáró-flotta | 5 💰 | A tengeralattjáró ára 3 💰. | 
+Békaemberek | 5 💰 | Egyszer: a Kelet-Mediterránon 1 ellenséges hajó elsüllyed (te választod). | 
+Máltai blokád | 5 💰 | Ha a Közép-Mediterránon van hajód: a britek 1 💰-t veszítenek félévente. | 
+Tarantói védelem | 4 💰 | A brit „Tarantói támadás” fókusz nem hat rád. | 
+Konvojok Líbiába | 4 💰 | Tripoli és Bengázi egységei sosem szakadnak ki. | 
+Aquila repülőgép-hordozó | 8 💰 | 1 repülőd tengeren is landolhat egy saját hajó mellett. | 
+
+## Diplomácia | users | Mindig elérhető.
+Római jegyzőkönyvek | 4 💰 | +2 💰 félévente (kereskedelem Ausztriával és Magyarországgal). | 
+Magyar barátság | 4 💰 | Magyarország sosem támad meg. | 
+Ciano diplomáciája | 4 💰 | Egyszer +4 💰. | 
+ÉS
+  Spanyol barátság | 4 💰 | Spanyolország sosem támad meg. | 
+  Japán szövetség | – | Egyszer +3 💰. | 57
+VÉGE

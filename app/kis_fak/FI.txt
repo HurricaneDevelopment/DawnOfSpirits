@@ -1,0 +1,144 @@
+## Politika | flag | Mindig elérhető. Merre megy Finnország?
+Mannerheim marsall | – | Egyszer +2 💰. | 1
+VAGY
+  Kitartás | – | Megnyílik a „Téli Farkas” ág. | 1
+  Skandináv szövetség | 4 💰 | Megnyílik az „Észak” ág. |
+  Nagy-Finnország | 6 💰 | Megnyílik a „Nagy-Finnország” ág. |
+  Vörös Finnország | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Finn polgárháború” ág. |
+VÉGE
+
+## Téli Farkas | snowflake | Csak a „Kitartás” után. Ez történt a valóságban.
+Mannerheim-vonal | – | Ingyen erőd Helsinkibe. | 1
+Tárgyalás Moszkvával | – | Ha nem engedsz: a Szovjetunió megtámad. | 46
+Téli háború | – | Télen a gyalogságod védekezése 4. | 47
+Simo Häyhä legendája | – | Egyszer: egy csatában a Szovjetunió veszít 1 extra egységet. | 48
+Sissihadviselés | 4 💰 | A megszállt saját területeken félévente dobj: 6-osra az ellenség veszít 1 egységet. |
+Moszkvai béke | – | A háború véget ér, egyszer +1 💰 (újjáépítés). | 51
+Folytatólagos háború | – | Németország oldalán harcolsz a Szovjetunió ellen. | 66
+Leningrád ostroma | – | Leningrád ellen +1 támadás. | 69
+VAGY
+  Petsamo visszafoglalása | 4 💰 | Petsamo (nikkelbánya) harc nélkül a tiéd. |
+  Kelet-karjalai hadjárat | 5 💰 | Arhangelszk ellen +1 támadás. |
+VÉGE
+Amerikai finn önkéntesek | 4 💰 | Egyszer +3 💰. |
+Svéd önkéntes zászlóalj | 4 💰 | 2 ingyen gyalogság Helsinkibe. |
+Finn SS-önkéntesek | – | Németország 1 harckocsit küld Helsinkibe. | 70
+Különbéke | – | Dobj: 4–6 esetén kilépsz a háborúból, és minden területed megmarad. | 105
+Lappföldi háború | – | Kilépés után: hadat üzensz Németországnak, aki kivonul Lappföldről. | 106
+Háborús jóvátétel | – | Egyszer +2 💰 (svéd és amerikai segély). | 107
+
+## Észak | users | Csak a „Skandináv szövetség” után. Összefogás a szomszédokkal.
+Svéd barátság | 4 💰 | +2 💰 félévente kereskedelemből. |
+Közös északi védelem | 6 💰 | Svédország megvéd: ha megtámadnak, 2 svéd gyalogság érkezik Helsinkibe. |
+Norvég szövetség | 4 💰 | Norvégia a szövetségesed. |
+Dán barátság | 4 💰 | Dánia sosem támad meg. |
+VAGY
+  Izlandi kapcsolatok | 4 💰 | Egyszer +2 💰. |
+  Balti menekültek befogadása | 4 💰 | 1 ingyen gyalogság. |
+VÉGE
+Északi vasútépítés | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Skandináv valutaunió | 5 💰 | +2 💰 félévente. |
+Északi semlegesség | 6 💰 | 1942 elejéig senki sem üzenhet hadat neked. |
+Északi védelmi tanács | 5 💰 | Ingyen erőd Helsinkibe. |
+Északi béke | 6 💰 | Solo győzelem: a játék végén Helsinki a tiéd, és sosem estél el. |
+
+## Nagy-Finnország | target | Csak a „Nagy-Finnország” után. Karélia visszafoglalása.
+Karéliai álom | 4 💰 | Leningrád ellen +1 támadás. |
+Nagyhercegségi emlék | – | Egyszer +2 💰 (nemzeti büszkeség). |
+Német fegyverek | 6 💰 | 2 ingyen gyalogság és 1 harckocsi Helsinkibe. |
+Murmanszki vasút | 6 💰 | Arhangelszk ellen +1 támadás. |
+VAGY
+  Kelet-karjalai közigazgatás | 5 💰 | Ha megszállod Karéliát: +2 💰 félévente. |
+  Finn-ugor rokonság | 4 💰 | Észtország a szövetségesed. |
+VÉGE
+Olonyeci hadjárat | 5 💰 | 2 ingyen gyalogság a keleti frontra. |
+Jäger-hagyomány | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+Suomi-eszme | 4 💰 | +1 💰 félévente (nemzeti egység). |
+Nagy-Finnország | 8 💰 | Solo győzelem: a játék végén Helsinki és Leningrád a tiéd. |
+
+## Finn polgárháború | flame | Csak „Vörös Finnország” után. A Punakaarti ismét fegyvert fog.
+Punakaarti mozgósítása | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Tamperében. |
+Munkás-Finnország kiáltványa | – | A kormány (gép) elveszít 3 💰-t. |
+Finn polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Tampere. A kormány (🗽 demokrata, gép) fővárosa: Helsinki. ☭ Kommunizmus. |
+ÉS
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 2 gyalogságot küld Tamperébe. |
+  Gyári munkás-milícia | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Helsinki felé | 5 💰 | Helsinki ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Helsinki a tiéd: vége a polgárháborúnak, minden terület a tiéd, Tampere marad a fővárosod. |
+Vörös Gárda | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Finn Tanácsköztársaság | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Erdők és fa | 4 💰 | +1 💰 félévente. |
+Nikkel-bányák | 5 💰 | +2 💰 félévente. |
+Petsamói nikkel | 5 💰 | Petsamo bánya lesz (+2 💰 félévente). |
+Hajógyárak | 4 💰 | Helsinki kikötő lesz. |
+ÉS
+  Tamperei textilipar | 4 💰 | +1 💰 félévente. |
+  Papíripar | 4 💰 | +2 💰 félévente. |
+VÉGE
+Vízenergia | 5 💰 | Minden egység 1 💰-tal olcsóbb (legalább 1 💰). |
+VAGY
+  Vuoksa vízerőmű | 5 💰 | +2 💰 félévente. |
+  Imatra ipari központ | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+VÉGE
+Rézbányászat | 4 💰 | +1 💰 félévente. |
+Oulu cellulózipar | 4 💰 | +1 💰 félévente. |
+Finn vasútépítés | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Hadigazdasági terv | 5 💰 | Minden gyárad 1 egységgel többet tud letenni. |
+Kuopiói gépgyár | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+
+## Hadsereg | tank | Mindig elérhető.
+Síelő katonák | 5 💰 | Télen a gyalogságod saját területen 2-t léphet. |
+Mesterlövészek | 4 💰 | Védekezéskor az első csatakörben dobj eggyel többel. |
+VAGY
+  Motti-taktika | 5 💰 | Ha az ellenség körbezárt egységei a te területed mellett vannak, ellenük +1 támadás. |
+  Erődvédelem | 5 💰 | Helsinkiben a gyalogság védekezése 3. |
+VÉGE
+Molotov-koktél | 4 💰 | Harckocsik ellen a gyalogságod támadása 2. |
+Rezervisták mozgósítása | 4 💰 | 2 ingyen gyalogság. |
+Erdei harcászat | 4 💰 | A gyalogság védekezése 3 erdős területen. |
+ÉS
+  Lotta Svärd segélyszervezet | 4 💰 | Félévente 1 ingyen gyalogság. |
+  Határvédelmi zászlóaljak | 4 💰 | 2 ingyen gyalogság. |
+VÉGE
+Tüzérségi iskola | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+Páncéltörő egységek | 4 💰 | A harckocsik elleni védekezésed 3. |
+Hegyivadász-kiképzés | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Lappföldi helyőrség | 4 💰 | 2 ingyen gyalogság. |
+Sauna-gyógyászat | – | Egyszer +2 💰 (a sebesültek gyorsan felépülnek, spórolsz az ellátáson). |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Brewster Buffalo-licenc | 5 💰 | A repülők védekezése 3. |
+  Fokker-vadászgépek | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+VÉGE
+Légvédelem | 4 💰 | Helsinki ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Télikamuflázs-festés | 4 💰 | A repülők védekezése 2 télen. |
+Felderítő század | 4 💰 | A repülők 4-et léphetnek. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Finn flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Jéghajók | 5 💰 | A hajóid télen is mozognak a Finn-öbölben. |
+  Partvédő flotta | 5 💰 | A romboló ára 3 💰. |
+VÉGE
+Finn-öböli aknazár | 4 💰 | A Finn-öbölben az ellenséges hajók védekezése −1. |
+Vesihiisi tengeralattjáró | 5 💰 | 1 ingyen tengeralattjáró. |
+Helsinki flottabázis | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+
+## Diplomácia | users | Mindig elérhető.
+Svéd fegyvervásárlás | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+Amerikai humanitárius segély | 4 💰 | Egyszer +3 💰. |
+ÉS
+  Vatikáni közvetítés | 4 💰 | Egyszer +2 💰. |
+  Brit-finn kereskedelem | 4 💰 | +2 💰 félévente. |
+VÉGE
+Finn-észt rokonság | 4 💰 | Észtország sosem támad meg. |
+Semlegességi nyilatkozat | – | Egyszer +1 💰 (semleges kereskedelem). |
+Német fegyverkereskedelem | 4 💰 | A harckocsi 1 💰-tal olcsóbb, ha hadban állsz a Szovjetunióval. |
+Finn diaszpóra Amerikában | 4 💰 | Egyszer +3 💰. |

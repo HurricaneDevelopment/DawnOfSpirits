@@ -1,0 +1,80 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  linux-packages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build eszközök telepítése
+        run: |
+          sudo apt-get update && sudo apt-get install -y ruby ruby-dev build-essential rpm
+          sudo gem install --no-document fpm
+          pip install -r requirements.txt pyinstaller
+      - name: DEB + RPM csomagok építése
+        env:
+          VERSION: ${{ github.ref_name }}
+        run: |
+          export VERSION="${VERSION#v}"
+          bash packaging/linux/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-packages
+          path: |
+            packaging/dist/*.deb
+            packaging/dist/*.rpm
+
+  windows-installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: NSIS telepítése
+        run: choco install nsis -y
+      - name: Függőségek telepítése
+        run: pip install -r requirements.txt pyinstaller
+      - name: PyInstaller build
+        run: pyinstaller packaging/dawn_of_spirits.spec --distpath packaging/dist --workpath packaging/build --noconfirm
+      - name: Ikon generálása
+        run: python packaging/windows/make_icon.py
+      - name: NSIS telepítő építése
+        shell: cmd
+        run: |
+          set VERSION=${{ github.ref_name }}
+          "C:\Program Files (x86)\NSIS\makensis.exe" /DVERSION=%VERSION:v=% packaging\windows\installer.nsi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer
+          path: packaging/dist/DawnOfSpirits-Setup-*.exe
+
+  release:
+    needs: [linux-packages, windows-installer]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Release notes generálása
+        run: python3 .github/scripts/release_notes.py "${{ github.ref_name }}" > release_notes.md
+      - name: GitHub Release létrehozása
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "Dawn of Spirits ${{ github.ref_name }}"
+          body_path: release_notes.md
+          files: |
+            artifacts/linux-packages/*
+            artifacts/windows-installer/*

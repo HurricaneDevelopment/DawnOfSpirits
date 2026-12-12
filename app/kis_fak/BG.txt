@@ -1,0 +1,142 @@
+## Politika | flag | Mindig elérhető. Merre megy Bulgária?
+III. Borisz cár | – | Egyszer +2 💰. | 1
+VAGY
+  Óvatos csatlakozás | – | Megnyílik a „Tengely” ág. | 1
+  Szláv testvériség | 4 💰 | Megnyílik a „Szláv” ág. |
+  Szigorú semlegesség | 4 💰 | Megnyílik a „Semleges” ág. |
+  Szeptemberi felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Bolgár polgárháború” ág. |
+VÉGE
+
+## Tengely | swords | Csak az „Óvatos csatlakozás” után. Ez történt a valóságban.
+Szalonikii egyezmény | – | Újra fegyverkezhetsz: 1 ingyen gyalogság Szófiába. | 31
+Német hitelek | – | Egyszer +2 💰. | 40
+Dél-Dobrudzsa | – | Egyszer +2 💰. | 57
+Háromhatalmi egyezmény | – | Csatlakozol a Tengelyhez, de a Szovjetuniót sosem támadod. | 63
+Német csapatok átvonulása | – | Németország egységei átmehetnek Szófián. | 63
+Macedónia és Trákia | – | Ha Athén vagy Belgrád elesik: egyszer +2 💰. | 64
+VAGY
+  Megszálló hadtest | 4 💰 | 2 ingyen gyalogság Szófiába. |
+  Égei-tengeri kikötők | 5 💰 | Ha Athén elesett: Szófia kikötő lesz az Égei-tengerre is. |
+VÉGE
+Jelképes hadüzenet | – | Hadat üzensz Nagy-Britanniának (csak papíron). | 72
+Borisz cár halála | – | Egyszer +1 💰. | 92
+Szófia bombázása | – | Szófia ellen az ellenséges repülők támadása 4. | 97
+Kilépés | – | Ha szovjet egység áll Szófia mellett: kilépsz a háborúból. | 105
+Hazafias Front | – | A kormány ideológiája kommunizmusra vált, Németország ellen harcolsz. | 105
+
+## Szláv | users | Csak a „Szláv testvériség” után. Barátság Moszkvával.
+Orosz barátság | 4 💰 | A Szovjetunió a szövetségesed. |
+Fekete-tengeri kikötők | 4 💰 | A szovjet hajók megállhatnak Szófia mellett. |
+Balkáni szövetség | 6 💰 | Jugoszlávia a szövetségesed. |
+VAGY
+  Szovjet tanácsadók | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+  Szovjet fegyverek | 5 💰 | 1 ingyen harckocsi. |
+VÉGE
+Pánszláv kongresszus | 4 💰 | +2 💰 félévente. |
+Cirill testvériség | 4 💰 | Egyszer +2 💰. |
+Szláv béke | 6 💰 | Solo győzelem: a játék végén Szófia a tiéd. |
+
+## Semleges | shield | Csak a „Szigorú semlegesség” után.
+Fegyveres semlegesség | 4 💰 | 2 ingyen gyalogság Szófiába. |
+Kereskedelem | 4 💰 | +2 💰 félévente, amíg semleges vagy. |
+Hegyi erőd | 6 💰 | Ingyen erőd Szófiába. |
+VAGY
+  Török barátság | 4 💰 | Törökország sosem támad meg. |
+  Görög megbékélés | 4 💰 | Görögország sosem támad meg. |
+VÉGE
+Dohány mindenkinek | 4 💰 | +2 💰 félévente, amíg semleges vagy. |
+Balkáni béketárgyalás | 5 💰 | 1942 elejéig senki sem üzenhet hadat neked. |
+Semleges béke | 6 💰 | Solo győzelem: a játék végén Szófia a tiéd, és sosem háborúztál. |
+
+## Bolgár polgárháború | flame | Csak a „Szeptemberi felkelés” után. A földművesek és a kommunisták fellázadnak a cár ellen.
+Partizánosztagok | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Plovdivban. |
+Földművesszövetség | – | A kormány (gép) elveszít 3 💰-t. |
+Bolgár polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Plovdiv. A kormány (👑 cári, gép) fővárosa: Szófia. ☭ Kommunizmus. |
+ÉS
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 2 gyalogságot küld Plovdivba. |
+  Hegyi bázisok | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+VÉGE
+Szófia felé | 5 💰 | Szófia ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Szófia a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Népfelkelő brigád | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Bolgár Népköztársaság | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Rózsaolaj és dohány | 4 💰 | +2 💰 félévente. |
+Várnai kikötő | 4 💰 | Szófia kikötő lesz (a Fekete-tengerre). |
+Szófiai gyár | 6 💰 | Szófia gyár lesz (kis gyár: 2 egység körönként). |
+ÉS
+  Perniki szén | 4 💰 | +1 💰 félévente. |
+  Dobrudzsai gabona | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+VÉGE
+Kazanlaki fegyvergyár | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+VAGY
+  Hadigazdaság | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Dohányexport | 4 💰 | +2 💰 félévente. |
+VÉGE
+Burgaszi kikötő | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Rodopei ércbányák | 4 💰 | +1 💰 félévente. |
+Vasútépítés | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Plovdivi textilipar | 4 💰 | +1 💰 félévente. |
+Vízerőművek | 4 💰 | +1 💰 félévente. |
+Bolgár joghurt-export | 4 💰 | +1 💰 félévente. |
+Ruszei Duna-kikötő | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Cári hadsereg | 4 💰 | 2 ingyen gyalogság. |
+Balkán-hegység | 4 💰 | Szófiában a gyalogság védekezése 3. |
+VAGY
+  Páncélos dandár | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Határőrség | 4 💰 | 2 ingyen gyalogság. |
+Rodopei hegyivadászok | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+ÉS
+  Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+  Lovashadosztály | 4 💰 | A gyalogság saját területen 2-t léphet. |
+VÉGE
+Páncéltörő egységek | 4 💰 | A harckocsik elleni védekezésed 3. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Tartalékos ezredek | 4 💰 | 2 ingyen gyalogság. |
+Sipkai-szoros erődje | 5 💰 | Ingyen erőd Szófiába. |
+Macedón önkéntesek | 4 💰 | 2 ingyen gyalogság. |
+Gyalogsági tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+Gyorshadosztály | 5 💰 | A harckocsik saját területen 3-at léphetnek. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Vadászgépek | 5 💰 | A repülők védekezése 3. |
+  Bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | Szófia ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Bozsurishte repülőtér | 4 💰 | A repülő 1 💰-tal olcsóbb. |
+Hosszú távú felderítés | 4 💰 | A repülők 4-et léphetnek. |
+Német vadászgép-licenc | 5 💰 | 1 ingyen repülő. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Fekete-tengeri flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Torpedónaszádok | 4 💰 | A romboló ára 3 💰. |
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+VÉGE
+Várnai flottabázis | 4 💰 | A Fekete-tengeren a hajóid védekezése +1. |
+Partvédelmi tüzérség | 4 💰 | A fővárosod melletti tengeren a hajóid védekezése +1. |
+Fekete-tengeri aknazár | 4 💰 | A Fekete-tengeren az ellenséges hajók védekezése −1. |
+Dunai flottilla | 4 💰 | 1 ingyen romboló a Dunára (csak folyón mozoghat). |
+
+## Diplomácia | users | Mindig elérhető.
+Macedón kérdés | – | Egyszer +1 💰 (a nemzeti egység erősödik). |
+Olasz királyi házasság | 4 💰 | Olaszország sosem támad meg. |
+ÉS
+  Német kereskedelem | 4 💰 | +2 💰 félévente. |
+  Brit kölcsön | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Jugoszláv örök barátság | 4 💰 | Jugoszlávia sosem támad meg. |
+Magyar barátság | 4 💰 | Magyarország sosem támad meg. |
+Román határegyezmény | 4 💰 | Románia sosem támad meg. |
+Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+Török szerződés | 4 💰 | Törökország sosem támad meg. |
+Amerikai bolgárok | 4 💰 | Egyszer +3 💰. |
+Zsidó honfitársak védelme | – | Egyszer +2 💰 (nemzetközi elismerés). |

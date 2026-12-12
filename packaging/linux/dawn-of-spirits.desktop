@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Dawn of Spirits
+Comment=Gathering Storm – stratégiai játék, Európa 1936–1945
+Exec=/usr/bin/dawn-of-spirits
+Icon=dawn-of-spirits
+Terminal=false
+Categories=Game;StrategyGame;

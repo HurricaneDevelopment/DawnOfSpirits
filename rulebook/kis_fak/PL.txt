@@ -1,0 +1,148 @@
+## Politika | flag | Mindig elérhető. Hogyan védekezik Lengyelország?
+Piłsudski öröksége | – | Egyszer +2 💰. | 1
+VAGY
+  Szövetség Nyugattal | – | Megnyílik az „Egyedül nem” ág. | 1
+  Intermarium | 6 💰 | Megnyílik az „Intermarium” ág. |
+  Megegyezés Berlinnel | 4 💰 | Megnyílik a „Megegyezés” ág. |
+  Baloldali felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Lengyel forradalom” ág. |
+VÉGE
+
+## Egyedül nem | swords | Csak a „Szövetség Nyugattal” után. Ez történt a valóságban.
+Francia szövetség | – | Franciaország megvéd, ha megtámadnak. | 1
+Brit garancia | – | Nagy-Britannia hadat üzen annak, aki megtámad. | 39
+Mozgósítás | – | 3 ingyen gyalogság Varsóba. | 44
+Westerplatte | – | Az első csatában Varsó védői +1 védekezést kapnak. | 45
+Varsó ostroma | – | Varsóban a gyalogság védekezése 3. | 45
+Krakkói védelem | 4 💰 | Krakkóban a gyalogság védekezése 3. |
+VAGY
+  Harc a Visztulánál | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+  Lengyel lovasroham | 4 💰 | Egyszer: egy csata első körében +1 a támadásod. |
+VÉGE
+Emigráns kormány | – | Ha Varsó elesik: 2 gyalogságod Londonba kerül (brit irányítás alatt). | 46
+Lengyel Hadsereg Franciaországban | 4 💰 | Ha Varsó elesett: 2 ingyen gyalogság Párizsba (francia irányítás). |
+Armia Krajowa | 4 💰 | A megszállt lengyel területeken félévente dobj: 6-osra az ellenség veszít 1 egységet. |
+Varsói felkelés | – | Ha szovjet egység áll Varsó mellett: dobj, 4–6 esetén az ellenség elveszít 2 egységet Varsóban. | 104
+Hazai Hadsereg vezérkara | 4 💰 | Félévente 1 ingyen gyalogság. |
+Kibővített ellenállás | 4 💰 | A megszállt lengyel területeken a felkelés dobásod +1. |
+Lengyel béke | 6 💰 | Solo győzelem: a játék végén Varsó a tiéd, vagy felszabadult. |
+
+## Intermarium | target | Csak az „Intermarium” után. Szövetség a tengerek között.
+Balti barátság | 4 💰 | A Balti államok a szövetségeseid. |
+Román szövetség | 4 💰 | Románia a szövetségesed. |
+Magyar barátság | 4 💰 | Magyarország sosem támad meg. |
+Közös hadsereg | 6 💰 | 3 ingyen gyalogság Varsóba. |
+VAGY
+  Finn barátság | 4 💰 | Finnország a szövetségesed. |
+  Csehszlovák szövetség | 4 💰 | Csehszlovákia a szövetségesed. |
+VÉGE
+Intermarium-szerződés | 8 💰 | A szövetségeseid egységei a te színedre váltanak. |
+Közép-európai hadsereg | 6 💰 | 2 ingyen harckocsi Varsóba. |
+Balti flottaegyezmény | 4 💰 | 1 ingyen romboló a Balti-tengerre. |
+Intermarium gazdasága | 4 💰 | +2 💰 félévente. |
+Közép-európai béke | 6 💰 | Solo győzelem: a játék végén Varsó és Krakkó a tiéd. |
+
+## Megegyezés | users | Csak a „Megegyezés Berlinnel” után. Mi lett volna, ha engednek Danzigban?
+Danzig átadása | – | Németország nem támad meg 1941-ig. |
+Közös ellenség | 4 💰 | Németország szövetségese vagy a Szovjetunió ellen. |
+Keleti front | 6 💰 | 2 ingyen harckocsi Varsóba. |
+Kijev felé | 6 💰 | Kijev ellen +1 támadás. |
+VAGY
+  Minszk felé | 6 💰 | Minszk ellen +1 támadás. |
+  Közös zsákmány | 4 💰 | Ha a Szovjetunió elesik egy terület, 1 💰-t kapsz érte. |
+VÉGE
+Danzig-korridor vasút | 4 💰 | +1 💰 félévente. |
+Német fegyversegély | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+Nagy-Lengyelország | 6 💰 | Solo győzelem: a játék végén Varsó, Krakkó és Kijev a tiéd. |
+
+## Lengyel forradalom | flame | Csak a „Baloldali felkelés” után. A szocialisták és a munkások fellázadnak Krakkóban.
+Munkástanácsok Krakkóban | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Krakkóban. |
+Sztrájkhullám Sziléziában | – | A kormány (gép) elveszít 3 💰-t. |
+Lengyel polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Krakkó. A kormány (🗽 demokrata, gép) fővárosa: Varsó. ☭ Kommunizmus. |
+ÉS
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 2 gyalogságot küld Krakkóba. |
+  Bányász-milícia | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Varsó felé | 5 💰 | Varsó ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Varsó a tiéd: vége a polgárháborúnak, minden terület a tiéd, Krakkó marad a fővárosod. |
+Vörös Gárda | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Lengyel Tanácsköztársaság | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Központi Iparvidék | 6 💰 | Krakkó gyár lesz (kis gyár: 2 egység körönként). |
+Sziléziai szén | 4 💰 | Krakkó bányája +1 💰-t ad pluszban. |
+ÉS
+  Łódźi textilipar | 4 💰 | +1 💰 félévente. |
+  Lvivi olajmezők | 5 💰 | +1 🛢️ félévente. |
+VÉGE
+Gdyniai kikötő | 4 💰 | Varsó kikötő lesz (a Balti-tengerre). |
+VAGY
+  Hadigazdaság | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Mezőgazdasági reform | 4 💰 | +1 💰 félévente minden farmod után. |
+VÉGE
+Varsói fegyvergyár | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+Vasútépítés | 4 💰 | A gyalogság saját területen 2-t léphet. |
+ÉS
+  Poznańi gépgyár | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+  Krakkói textilipar | 4 💰 | +1 💰 félévente. |
+VÉGE
+Varsói repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Łódźi bővítés | 4 💰 | +1 💰 félévente. |
+Bányászati reform | 4 💰 | +2 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Lengyel lovasság | 4 💰 | A gyalogságod saját területen 2-t léphet. |
+VAGY
+  7TP harckocsik | 5 💰 | 1 ingyen harckocsi. |
+  Erődök a határon | 5 💰 | Ingyen erőd Krakkóba. |
+VÉGE
+Rejtjelfejtők | 4 💰 | Ha Varsó elesik, a britek ingyen megkapják az „Enigma feltörése” fókuszt. |
+Lengyel pilóták | 4 💰 | Ha Varsó elesik: 1 ingyen repülő Londonba (brit irányítás). |
+Tüzérségi ezredek | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+ÉS
+  Határvédelem | 4 💰 | 2 ingyen gyalogság. |
+  Varsói helyőrség | 4 💰 | Ingyen erőd Varsóba. |
+VÉGE
+Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+VAGY
+  10. lovashadosztály | 4 💰 | A gyalogság saját területen 2-t léphet. |
+  Páncéltörő ezredek | 4 💰 | A harckocsik elleni védekezésed 3. |
+VÉGE
+Gyalogsági tartalék | 4 💰 | 2 ingyen gyalogság. |
+Modernizált tüzérség | 5 💰 | A gyalogság támadása 2 az első csatakörben. |
+Bzurai manőver | 4 💰 | Egyszer: egy csata első körében +1 a támadásod. |
+Páncélos tartalék | 5 💰 | 1 ingyen harckocsi. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Vadászgépek | 5 💰 | A repülők védekezése 3. |
+  Bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | A fővárosod ellen az ellenséges repülők támadása 2. |
+Lengyel pilótaiskola | 4 💰 | 1 ingyen repülő. |
+Hosszú távú felderítés | 4 💰 | A repülők 4-et léphetnek. |
+PZL P.11 vadászgép | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Légiezred Angliában | 4 💰 | Ha Varsó elesett: 1 ingyen repülő Londonba (brit irányítás). |
+303. lengyel vadászraj | 5 💰 | A repülők védekezése 3. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Balti flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+  Partvédő flotta | 5 💰 | A romboló ára 3 💰. |
+VÉGE
+Gdyniai flottatámaszpont | 4 💰 | A Balti-tengeren a hajóid védekezése +1. |
+Flotta Angliába | – | Ha Varsó elesik, a hajóid a brit flottához csatlakoznak. |
+Gdyniai hajógyár | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+
+## Diplomácia | users | Mindig elérhető.
+Magyar–lengyel barátság | 4 💰 | Magyarország sosem támad meg. |
+Litván kapcsolatok | 4 💰 | Litvánia (Balti államok) sosem támad meg. |
+ÉS
+  Nyugati hitel | 4 💰 | Egyszer +3 💰. |
+  Amerikai lengyel diaszpóra | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Ukrán kérdés | – | Egyszer +1 💰 (megegyezés, nyugalom). |
+Román barátság | 4 💰 | Románia sosem támad meg. |
+Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+Amerikai Polonia | 4 💰 | Egyszer +3 💰. |

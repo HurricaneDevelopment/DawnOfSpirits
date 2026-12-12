@@ -1,0 +1,144 @@
+## Politika | flag | Mindig elérhető. A polgárháború után dől el, ki uralja Spanyolországot.
+Polgárháború | – | Spanyolország nem léphet háborúba, amíg tart. | 7
+VAGY
+  Franco útja | – | Megnyílik a „Megfáradt” ág. | 7
+  Köztársaság győzelme | 6 💰 | Megnyílik a „Köztársaság” ág. |
+  Tengely-barát Spanyolország | 6 💰 | Megnyílik a „Tengely” ág. |
+  Monarchista restauráció | 6 💰 | Megnyílik a „Monarchia” ág. |
+VÉGE
+
+## Megfáradt | shield | Csak a „Franco útja” után. Ez történt a valóságban.
+Polgárháború vége | – | Egyszer +2 💰. | 40
+Represszió és kibékülés | 4 💰 | +2 💰 félévente. |
+Falange egypártrendszer | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Hendaye-i találkozó | – | Nem lépsz háborúba, de egyszer +3 💰. | 58
+Volfrám Németországnak | 4 💰 | Németország +2 💰-t ad neked félévente a volfrámért. |
+Amerikai bázisok elutasítása | – | Egyszer +3 💰ral kárpótol a semlegesség. |
+Kék hadosztály | – | 1 gyalogság a németekkel harcol a keleti fronton. | 66
+ENSZ-bojkott túlélése | 6 💰 | +2 💰 félévente, amíg semleges vagy. |
+Olajembargó kezelése | 5 💰 | Egyszer +1 🛢️. |
+Turisztikai nyitás | 4 💰 | +1 💰 félévente. |
+Caudillo béke | 6 💰 | Solo győzelem: a játék végén semleges maradtál, és minden kezdő területed a tiéd. |
+Semlegesség | – | Végig semleges maradsz, tilos belépni hozzád. | 67
+
+## Köztársaság | users | Csak a „Köztársaság győzelme” után. Mi lett volna, ha a köztársaság nyer?
+Népfront Madridban | 4 💰 | +2 💰 félévente. |
+Nemzetközi Brigádok | 4 💰 | 2 ingyen gyalogság (önkéntesek sok országból). |
+Guernica emléke | – | Egyszer +2 💰 (nemzetközi együttérzés). |
+VAGY
+  Durruti-oszlop | 4 💰 | Anarchista önkéntesek: a gyalogság támadása 2 az első csatakörben. |
+  POUM-brigádok | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Barcelonai májusi napok | – | Belső feszültség a köztársaságiak közt: egyszer −1 💰, utána +2 💰 félévente (Negrín kormány rendet tesz). |
+Szovjet barátság | 4 💰 | A Szovjetunió a szövetségesed. |
+Francia barátság | 4 💰 | Franciaország a szövetségesed. |
+Köztársasági hadsereg | 6 💰 | 3 ingyen gyalogság Madridba. |
+Szövetségesek oldalán | 6 💰 | A Szövetségesekhez csatlakozol, és Gibraltáron át mehetsz Afrikába. |
+Köztársasági repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Mexikói fegyverszállítás | 4 💰 | Egyszer +3 💰. |
+Ibériai köztársaság | 6 💰 | Solo győzelem: a játék végén szövetséges vagy, és sosem estél el. |
+
+## Tengely | swords | Csak a „Tengely-barát Spanyolország” után.
+Hendaye: igen | 6 💰 | Csatlakozol a Tengelyhez. |
+Falangista mozgósítás | 4 💰 | 2 ingyen gyalogság. |
+VAGY
+  Gibraltár ostroma | 6 💰 | Gibraltár ellen +1 támadás. |
+  Afrikai álom | 6 💰 | Algír ellen +1 támadás. |
+VÉGE
+Marokkói hadsereg | 5 💰 | 2 ingyen gyalogság (gyarmati csapatok). |
+Német fegyverszállítás | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+Portugál barátság | 4 💰 | Portugália sosem támad meg. |
+Condor Légió emléke | 4 💰 | A repülők támadása 4 az első csatakörben. |
+Ifni-hadjárat | 4 💰 | 1 ingyen gyalogság Marokkóban. |
+Ibériai Tengely | 6 💰 | Portugália a szövetségesed lesz. |
+Spanyol birodalom | 8 💰 | Solo győzelem: a játék végén Gibraltár és Algír a tiéd. |
+
+## Monarchia | crown | Csak a „Monarchista restauráció” után. Juan de Borbón trónra lép.
+Királyi tanácsadók | 4 💰 | +2 💰 félévente. |
+Carlista önkéntesek | 4 💰 | 2 ingyen gyalogság. |
+VAGY
+  Brit barátság | 4 💰 | Nagy-Britannia sosem támad meg. |
+  Semleges korona | 4 💰 | 1942-ig senki sem üzenhet hadat neked. |
+VÉGE
+Királyi gárda | 5 💰 | A fővárosodban a védők +1 védekezést kapnak. |
+Alfonzista restauráció | 6 💰 | +2 💰 félévente. |
+Királyi haditengerészet | 5 💰 | 1 ingyen romboló. |
+Arisztokrata diplomácia | 4 💰 | Egyszer +3 💰. |
+Ibériai korona | 6 💰 | Solo győzelem: a játék végén a monarchia él, és sosem estél el. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Újjáépítés | 5 💰 | +2 💰 félévente. |
+Asztúriai szén | 4 💰 | +1 💰 félévente. |
+ÉS
+  Baszk acélipar | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+  Katalán textilipar | 4 💰 | +1 💰 félévente. |
+VÉGE
+Volfrám-eladás | 4 💰 | +2 💰 félévente, amíg semleges vagy. |
+VAGY
+  Hadigazdaság | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+  Mezőgazdasági reform | 4 💰 | +1 💰 félévente minden farmod után. |
+VÉGE
+Vigói kikötő | 4 💰 | A fővárosod kikötő lesz. |
+Rifi bányák | 5 💰 | +2 💰 félévente (marokkói nyersanyag). |
+Spanyol olajkutatás | 6 💰 | +1 🛢️ félévente. |
+Nemzeti vasút | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Öttusa-hadiipar | 5 💰 | Minden egység 1 💰-tal olcsóbb (legalább 1 💰). |
+Sevillai repülőgépgyár | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+Cádizi hajógyár | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Bilbaói nagyolvasztók | 5 💰 | +2 💰 félévente. |
+Andalúziai olajbogyó-export | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+A hadsereg bővítése | 4 💰 | 3 ingyen gyalogság. |
+Hegyi hadosztályok | 4 💰 | A gyalogság védekezése 3 a Pireneusokban. |
+VAGY
+  Légiós hadtest | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+  Páncélos iskola | 5 💰 | 1 ingyen harckocsi. |
+VÉGE
+Requeté-önkéntesek | 4 💰 | 2 ingyen gyalogság. |
+Tábori tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+ÉS
+  Pireneusi erődök | 5 💰 | Ingyen erőd a fővárosodba. |
+  Marokkói helyőrség | 4 💰 | 2 ingyen gyalogság. |
+VÉGE
+Verdugo harckocsi | 5 💰 | A harckocsi ára 3 💰 + 1 🛢️. |
+Hadosztály-reform | 6 💰 | Minden egység 1 💰-tal olcsóbb (legalább 1 💰). |
+Gyors hadtest | 4 💰 | A harckocsik 3-at léphetnek saját területen. |
+Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+Gránátos ezredek | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+Sierra-védelem | 4 💰 | A gyalogság védekezése 3 saját területen. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Vadászgépek | 5 💰 | A repülők védekezése 3. |
+  Bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | A fővárosod ellen az ellenséges repülők támadása 2. |
+Hosszú távú felderítés | 4 💰 | A repülők 4-et léphetnek. |
+Marokkói légibázis | 4 💰 | A repülőid elérik a Nyugat-Mediterrán partjait. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Sugárhajtású kísérletek | 6 💰 | A repülők támadása 4, védekezése 2. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Spanyol flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Partvédő flotta | 5 💰 | A romboló ára 3 💰. |
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+VÉGE
+Atlanti őrjárat | 4 💰 | A Dél-Atlantin a hajóid védekezése +1. |
+Mediterrán őrjárat | 4 💰 | A Nyugat-Mediterránon a hajóid védekezése +1. |
+Kanári-szigeteki bázis | 5 💰 | A Dél-Atlantin a konvojvadászat nem hat rád. |
+Cartagenai hajógyár | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Baleári flottatámaszpont | 4 💰 | A Nyugat-Mediterránon a konvojvadászat nem hat rád. |
+
+## Diplomácia | users | Mindig elérhető.
+Portugál szerződés | 4 💰 | Portugália sosem támad meg. |
+Vatikáni kapcsolatok | 4 💰 | Egyszer +3 💰. |
+ÉS
+  Dél-amerikai kereskedelem | 4 💰 | +2 💰 félévente. |
+  Marokkói protektorátus | 4 💰 | +1 💰 félévente. |
+VÉGE
+Francia–spanyol határegyezmény | 4 💰 | Franciaország sosem támad meg, amíg te sem őt. |
+Olasz barátság | 4 💰 | Olaszország sosem támad meg. |
+Latin-amerikai kapcsolatok | 4 💰 | Egyszer +4 💰. |

@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Dawn of Spirits – társasjáték</title>
+<style>
+@page { size: A4 portrait; margin: 0; }
+@page fekvo { size: A4 landscape; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; }
+body { font-family: "Noto Sans", "DejaVu Sans", sans-serif, "Noto Color Emoji"; color: #1d1d1b; font-size: 12.3px; line-height: 1.45; }
+.lap { width: 210mm; height: 297mm; padding: 12mm 13mm; overflow: hidden; break-after: page; position: relative; display: flex; flex-direction: column; }
+.lap.fekvo { page: fekvo; width: 297mm; height: 210mm; padding: 7mm; flex-direction: row; gap: 5mm; }
+h1 { font-size: 50px; line-height: 1; margin: 0; letter-spacing: 1px; }
+h2 { font-size: 22px; margin: 0 0 8px; padding-bottom: 4px; border-bottom: 3px solid #1d1d1b; display: flex; align-items: center; gap: 8px; }
+h3 { font-size: 15px; margin: 0 0 4px; display: flex; align-items: center; gap: 6px; }
+h4 { font-size: 12.5px; margin: 4px 0 2px; display: flex; align-items: center; gap: 5px; }
+p { margin: 4px 0; }
+ul, ol { margin: 4px 0; padding-left: 20px; }
+li { margin-bottom: 3px; }
+.ik { width: 18px; height: 18px; vertical-align: -3px; }
+h2 .ik { width: 28px; height: 28px; }
+h4 .ik { width: 15px; height: 15px; }
+.fej { font-size: 10px; letter-spacing: 2px; color: #777; text-transform: uppercase; margin-bottom: 6px; display: flex; justify-content: space-between; }
+.tech td, .tech th { font-size: 10.5px; padding: 2px 5px; }
+.tech td.sav { background: #f3efe4; text-align: center; }
+.koveto td, .koveto th { font-size: 10px; padding: 1.5px 4px; text-align: center; }
+.koveto td:first-child { text-align: left; }
+.pipa { display: inline-block; width: 11px; height: 11px; border: 1.3px solid #555; border-radius: 2px; }
+.fej .fel { margin-left: auto; margin-right: 10px; color: #2f63b0; text-decoration: none; font-weight: bold; }
+a.pglink { color: #2f63b0; text-decoration: underline; }
+ul.tj { list-style: none; padding: 0; margin: 2px 0 8px; font-size: 11.5px; }
+ul.tj li { display: flex; align-items: baseline; gap: 4px; padding: 1.5px 0; }
+ul.tj li a { color: #222; text-decoration: none; }
+ul.tj .pont { flex: 1; border: 0 !important; border-bottom: 1px dotted #aaa !important; border-radius: 0 !important; background: none !important; height: 0; padding: 0 !important; margin: 0 3px !important; box-shadow: none !important; }
+.doboz { border: 1.5px solid #1d1d1b; border-radius: 8px; padding: 8px 11px; margin: 6px 0; background: #faf8f2; }
+.tipp { border-left: 5px solid #b8862f; background: #fbf4e6; padding: 7px 11px; margin: 6px 0; border-radius: 0 8px 8px 0; }
+.ket { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.harom { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 9px; }
+.foto { width: 100%; object-fit: cover; border-radius: 8px; display: block; }
+.felirat { font-size: 10px; color: #666; margin-top: 2px; }
+.nyujt { flex: 1; min-height: 0; }
+.nyujt .foto { height: 100%; }
+.pont { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--c); border: 1.5px solid #1d1d1b; flex: none; }
+
+/* borító */
+.borito { padding: 0; }
+.borito .kep { flex: 1; min-height: 0; position: relative; }
+.borito .kep img { width: 100%; height: 100%; object-fit: cover; display: block; filter: sepia(.25) contrast(1.05); }
+.borito .cim { position: absolute; left: 0; right: 0; bottom: 0; padding: 30mm 14mm 10mm; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); }
+.borito .cim p { font-size: 17px; margin-top: 8px; max-width: 160mm; }
+.borito .also { padding: 9mm 14mm 10mm; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.adat { border: 1.5px solid #1d1d1b; border-radius: 10px; padding: 10px; text-align: center; }
+.adat .ik { width: 34px; height: 34px; display: block; margin: 0 auto 4px; }
+.adat b { display: block; font-size: 18px; }
+
+/* módok */
+.mod { border: 2px solid #1d1d1b; border-radius: 12px; padding: 9px 12px; margin: 5px 0; }
+.mod.fo { background: #fbf4e6; border-color: #b8862f; }
+.mod h3 { font-size: 17px; }
+.cimke { background: #b8862f; color: #fff; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 20px; margin-left: 6px; }
+
+/* lépések */
+.lepes { display: grid; grid-template-columns: 42px 1fr; gap: 10px; align-items: start; border-bottom: 1px solid #ddd; padding: 6px 0; }
+.lepes .sz { width: 42px; height: 42px; border-radius: 50%; background: #1d1d1b; display: flex; align-items: center; justify-content: center; }
+.lepes .sz img { width: 24px; height: 24px; filter: invert(1); }
+
+/* egységkártyák */
+.ek { display: grid; grid-template-columns: 62mm 1fr; border: 1.5px solid #1d1d1b; border-radius: 10px; overflow: hidden; flex: 1; min-height: 0; }
+.ekfoto { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ekb { padding: 8px 11px; display: flex; flex-direction: column; justify-content: center; }
+.ekb h3 { font-size: 19px; }
+.ikm { width: 24px; height: 24px; }
+.ert { display: flex; gap: 6px; margin: 4px 0; }
+.ert span { border: 1px solid #1d1d1b; border-radius: 7px; padding: 3px 8px; text-align: center; font-size: 10px; color: #555; min-width: 62px; }
+.ert b { display: block; font-size: 18px; color: #1d1d1b; }
+.ert .ar b { font-size: 14px; padding: 2px 0; }
+.egysegek { display: flex; flex-direction: column; gap: 7px; flex: 1; min-height: 0; }
+
+/* térkép */
+.terkep { height: 196mm; width: auto; border: 1.5px solid #1d1d1b; border-radius: 6px; flex: none; }
+.ef { stroke: #3b2f22; stroke-width: 3.2; stroke-linecap: round; }
+.et { stroke: #1d5ea8; stroke-width: 2.6; stroke-dasharray: 7 6; }
+.sea rect { fill: #e6f1fb; stroke: #1d5ea8; stroke-width: 2; }
+.sea text { font-size: 14px; font-style: italic; fill: #13457c; text-anchor: middle; font-weight: 700; }
+circle.t { stroke: #1d1d1b; stroke-width: 2.5; }
+circle.cap { stroke-width: 4.5; }
+.ikh { fill: #fff; stroke: #1d1d1b; stroke-width: 1.4; }
+.tn { font-size: 15px; font-weight: 700; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.tk { font-size: 11.5px; font-style: italic; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 3.5px; fill: #5a4a2a; }
+.tilos { font-size: 17px; text-anchor: middle; fill: #999; font-weight: 700; }
+.jelmagy { flex: 1; display: flex; flex-direction: column; gap: 5px; font-size: 11.5px; }
+.jelmagy h2 { font-size: 19px; }
+.jm { display: flex; align-items: center; gap: 7px; }
+.jm .pont { width: 16px; height: 16px; }
+.jm svg { flex: none; }
+.lap.fekvo.poszter { padding: 6mm; gap: 3mm; flex-direction: column; }
+.pterkep { width: 285mm; height: 179mm; border: 0.6px solid #000; flex: none; display: block; }
+.pjel rect { fill: #1d1d1b; } .pjel text { fill: #fff; font-size: 22px; font-weight: 700; text-anchor: middle; }
+.pinfo { flex: 1; display: flex; flex-direction: row; align-items: center; gap: 12px; font-size: 12px; color: #444; }
+.pinfo b { font-size: 26px; color: #1d1d1b; }
+.mini { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; width: 40px; }
+.mini div { border: 1px solid #999; font-size: 8px; text-align: center; }
+.mini .akt { background: #1d1d1b; color: #fff; }
+
+/* országlapok */
+.orszag { border: 2.5px solid var(--c); border-radius: 12px; padding: 7px 10px; flex: 1 1 auto; font-size: 11.3px; line-height: 1.38; display: flex; flex-direction: column; min-height: 0; background: color-mix(in srgb, var(--c) 5%, white); }
+.orszagok { display: flex; flex-direction: column; gap: 8px; flex: 1; min-height: 0; }
+.ofej { display: flex; align-items: center; gap: 10px; border-bottom: 2px solid var(--c); padding-bottom: 5px; }
+.ofik { width: 36px; height: 36px; background: var(--c); border-radius: 50%; padding: 6px; filter: none; }
+.ofej h3 { font-size: 20px; color: var(--c); margin: 0; }
+.ofej span { font-size: 10.5px; color: #555; }
+.szemely { margin-left: auto; text-align: right; font-size: 10px; color: #555; text-transform: uppercase; letter-spacing: 1px; }
+.szemely b { display: block; font-size: 17px; color: var(--c); text-transform: none; letter-spacing: 0; }
+.leir { font-style: italic; margin: 3px 0; }
+.okt { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.orszag table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.orszag td { padding: 1px 3px; border-bottom: 1px solid #ddd; vertical-align: top; }
+.orszag td:first-child { font-weight: 700; width: 45%; }
+.ut { list-style: none; padding: 0; margin: 2px 0; font-size: 11px; }
+.ut li { margin-bottom: 2px; }
+.kor { display: inline-block; min-width: 22px; background: #1d1d1b; color: #fff; text-align: center; border-radius: 4px; font-size: 10px; margin-right: 3px; }
+.ev { color: #777; font-size: 10px; margin-right: 3px; }
+.fok, .gy { list-style: none; padding: 0; font-size: 11px; margin: 2px 0; }
+.pipa { display: inline-block; width: 11px; height: 11px; border: 1.5px solid #1d1d1b; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.kicsik { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 7px; flex: 1; min-height: 0; }
+.kicsi { border: 2px solid #b5a98a; background: #f6f2e6; border-radius: 10px; padding: 9px 12px; font-size: 13px; line-height: 1.5; overflow: hidden; }
+.kicsi.tilosk { background: #fff; border-style: dashed; }
+.kicsi h3 { font-size: 18px; flex-wrap: wrap; }
+.kicsi .ut { font-size: 12.5px; }
+.kicsi .ut li { margin-bottom: 4px; }
+.kicsi .szem { font-size: 12px; background: #1d1d1b; color: #fff; padding: 1px 7px; border-radius: 20px; font-weight: 400; }
+.kicsi .egy { font-weight: 700; }
+.kicsi p { margin: 2px 0; }
+
+/* idővonal */
+.idov { width: 100%; border-collapse: collapse; font-size: 10.6px; flex: 1; }
+.idov td { border-bottom: 1px solid #ccc; padding: 3px 5px; vertical-align: middle; }
+.idov td:first-child { width: 70px; font-size: 10px; line-height: 1.2; }
+.idov tr.beke td:first-child { background: #e8f1e4; }
+.idov tr.hab td:first-child { background: #f6e3e1; }
+.ie { display: inline-block; border-left: 4px solid var(--c); background: color-mix(in srgb, var(--c) 10%, white); padding: 1px 5px; margin: 1px 3px 1px 0; border-radius: 0 4px 4px 0; }
+.ie.kis { --c: #b5a98a; }
+
+/* bábuk */
+.babuk { display: grid; grid-template-columns: repeat(11, 16mm); grid-auto-rows: 16mm; justify-content: center; align-content: start; }
+.bb { border: 1px dashed #aaa; background: var(--c); display: flex; align-items: center; justify-content: center; }
+.bb .bbik { width: 10mm; height: 10mm; filter: invert(1); }
+.bb.zz { background: color-mix(in srgb, var(--c) 35%, white); }
+.bb.zz .bbik { filter: none; }
+.bb.sem { background: #e9e4d4; }
+.bb.sem .bbik, .bb.kisz .bbik { filter: none; }
+.bb.kisz { background: #fff3c4; }
+
+/* kincstár */
+.kincstar { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; flex: 1; min-height: 0; }
+.ks { border: 2px solid var(--c); border-radius: 10px; padding: 5px 6px; display: flex; flex-direction: column; }
+.ks h3 { color: var(--c); font-size: 13px; }
+.ks table { width: 100%; border-collapse: collapse; font-size: 9.5px; flex: 1; }
+.ks th, .ks td { border: 1px solid #bbb; padding: 1px 3px; }
+.ks td:first-child { width: 58px; font-weight: 700; text-align: left; white-space: nowrap; }
+.forras { font-size: 9px; color: #555; column-count: 2; column-gap: 14px; margin: 4px 0 0; padding-left: 14px; }
+.forras li { margin: 0; }
+.haboru { border-collapse: collapse; font-size: 11px; width: 100%; }
+.haboru td, .haboru th { border: 1px solid #999; padding: 3px; text-align: center; }
+.lepesek { counter-reset: l; list-style: none; padding: 0; }
+.lepesek > li { counter-increment: l; position: relative; padding-left: 34px; margin-bottom: 7px; }
+.lepesek > li::before { content: counter(l); position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; background: #1d1d1b; color: #fff; font-weight: 700; text-align: center; line-height: 24px; }
+
+/* rajzolható ikonok */
+.ikonok { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: 7px; flex: 1; min-height: 0; }
+.ikon { border: 1.5px solid #1d1d1b; border-radius: 10px; padding: 7px 10px; display: grid; grid-template-columns: 62px 1fr; gap: 4px 10px; align-items: center; }
+.ikon.uj { background: #fbf4e6; border-color: #b8862f; }
+.ikon .nagy { width: 62px; height: 62px; grid-row: 1 / 3; }
+.ikon h3 { margin: 0; font-size: 16px; }
+.ikon h3 small { background: #b8862f; color: #fff; font-size: 10px; padding: 1px 7px; border-radius: 20px; }
+.ikon p { margin: 0; font-size: 11.5px; }
+.lepesk { grid-column: 1 / 3; display: flex; gap: 6px; }
+.lepesk div { flex: 1; border: 1px dashed #aaa; border-radius: 6px; text-align: center; font-size: 10px; color: #555; padding: 3px; background: #fff; }
+.lepesk svg { width: 44px; height: 44px; display: block; margin: 0 auto; }
+
+/* fókuszfa */
+.fafa { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr 3.25fr; gap: 8px; }
+.fo { display: flex; flex-direction: column; min-height: 0; }
+.fo .fd { flex: 1; }
+.foc { background: #1d1d1b; color: #fff; border-radius: 8px; padding: 5px 7px; font-weight: 700; font-size: 14px; display: flex; flex-direction: column; justify-content: center; min-height: 38px; }
+.foc .ik { filter: invert(1); width: 15px; height: 15px; }
+.foc small { font-weight: 400; font-size: 10.5px; opacity: .85; line-height: 1.25; }
+.ut .foc { background: #6b6b6b; } .ut.tort .foc { background: var(--c); }
+.nyil { text-align: center; font-size: 10px; line-height: 12px; color: #555; }
+.fd { border: 1.5px solid #1d1d1b; border-radius: 8px; padding: 5px 7px; background: #fff; font-size: 12px; line-height: 1.38; display: flex; flex-direction: column; margin-top: 2px; }
+.fd.tortf { border-color: var(--c); background: color-mix(in srgb, var(--c) 9%, white); border-width: 2px; }
+.fdf { font-size: 13.5px; display: flex; align-items: flex-start; gap: 0; }
+.fdc { display: flex; gap: 4px; margin: 3px 0; }
+.far, .fkor { font-size: 11px; border-radius: 10px; padding: 0 6px; border: 1px solid #1d1d1b; }
+.fkor { background: #1d1d1b; color: #fff; }
+.fd p { margin: 0; }
+.pol { display: flex; flex-direction: column; min-height: 0; }
+.gyoker { border: 2.5px solid var(--c); border-radius: 10px; padding: 6px 10px; text-align: center; background: color-mix(in srgb, var(--c) 12%, white); }
+.gyoker > b { display: block; font-size: 17px; }
+.gyoker span { font-size: 10.5px; }
+.villa { display: grid; grid-template-columns: 1fr 1fr 1fr; height: 14px; border-top: 2px solid #1d1d1b; margin: 6px 16.6% 0; }
+.villa span { border-left: 2px solid #1d1d1b; } .villa span:first-child { border-left: 0; }
+.villa { position: relative; }
+.villa::before, .villa::after { content: ""; position: absolute; top: -2px; height: 14px; border-left: 2px solid #1d1d1b; }
+.villa::before { left: 0; } .villa::after { right: 0; }
+.villa { grid-template-columns: 1fr; } .villa span { display: none; } .villa span:nth-child(2) { display: block; position: absolute; left: 50%; top: -8px; height: 22px; }
+.utak { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+/* áttekintő oldal */
+.nagyfa { border-left: 5px solid var(--c); background: color-mix(in srgb, var(--c) 8%, white); padding: 7px 11px; margin-bottom: 8px; border-radius: 0 8px 8px 0; font-size: 13px; }
+.utsor { display: flex; gap: 8px; margin: 8px 0; }
+.utk { flex: 1; border: 2px solid #6b6b6b; border-radius: 10px; padding: 7px 9px; text-align: center; }
+.utk.tort { border-color: var(--c); background: color-mix(in srgb, var(--c) 10%, white); }
+.utk b { display: block; font-size: 13.5px; } .utk span { font-size: 11px; color: #555; }
+.agkk { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(min-content, 1fr); gap: 6px; }
+.agk { border: 1.5px solid #1d1d1b; border-radius: 10px; padding: 5px 9px; font-size: 10.3px; line-height: 1.35; }
+.agk h3 { font-size: 13.5px; margin-bottom: 2px; } .agk h3 span { margin-left: auto; font-size: 10.5px; background: #1d1d1b; color: #fff; border-radius: 10px; padding: 0 7px; font-weight: 400; }
+.agk .felt { color: #666; font-style: italic; font-size: 9.5px; margin: 0 0 2px; }
+
+/* hosszú fókuszfa: folyamatos, több oldalas */
+@page hosszu { size: A4 portrait; margin: 11mm 11mm; }
+.hosszu { page: hosszu; break-before: page; }
+.hosszu h2 .db { margin-left: auto; font-size: 12px; background: var(--c); color: #fff; padding: 2px 10px; border-radius: 20px; }
+.hf { column-count: 3; column-gap: 7px; column-fill: balance; }
+.ag { margin-bottom: 8px; }
+.agf { break-inside: avoid; break-after: avoid; background: var(--c); color: #fff; border-radius: 8px; padding: 5px 8px; display: flex; gap: 6px; align-items: flex-start; font-size: 13px; }
+.agf .ik { filter: invert(1); width: 18px; height: 18px; flex: none; }
+.agf small { display: block; font-size: 9.5px; opacity: .9; line-height: 1.25; }
+.hf .fd { break-inside: avoid; font-size: 10.5px; line-height: 1.33; padding: 4px 6px; }
+.hf .fdf { font-size: 11.8px; }
+.hf .far, .hf .fkor { font-size: 9.5px; }
+.hf .nyil { break-after: avoid; font-size: 8px; line-height: 9px; }
+.csop { break-inside: avoid; border: 1.5px dashed #1d1d1b; border-radius: 9px; padding: 3px 4px 4px; background: #f4f4f1; }
+.csop.vagy { border-color: #c0392b; background: #fbeeec; }
+.csopc { font-size: 9px; font-weight: 700; letter-spacing: .5px; text-align: center; color: #555; }
+.csop.vagy .csopc { color: #c0392b; }
+.vagyj { text-align: center; font-size: 9px; font-weight: 700; color: #c0392b; text-transform: uppercase; line-height: 12px; }
+
+.terv { break-inside: avoid; margin-top: 8px; border: 2px solid var(--c); border-radius: 10px; padding: 6px 8px; }
+.terv table { width: 100%; border-collapse: collapse; font-size: 10px; }
+.terv th, .terv td { border: 1px solid #bbb; padding: 0 4px; height: var(--sor); }
+.terv td:first-child { width: 80px; font-weight: 700; } .terv small { font-weight: 400; color: #777; }
+
+/* automatikus oldalszám és láthatatlan jelölők */
+body { counter-reset: lap; }
+.lap { counter-increment: lap; }
+.pszam::after { content: counter(lap); }
+.jel { font-size: 1px; color: #fff; font-style: normal; text-transform: none; letter-spacing: 0; }
+/* naptár */
+.lap.fekvo.naptarlap { flex-direction: column; gap: 2px; padding: 8mm 9mm; }
+.nbev { font-size: 10.5px; margin: 0 0 3px; }
+.nj { padding: 0 6px; border-radius: 4px; font-size: 10px; }
+.nj.beke { background: #e8f1e4; } .nj.hab { background: #f6e3e1; } .nj.tel { border: 2px solid #4a7fc1; }
+.naptar { width: 100%; border-collapse: collapse; table-layout: fixed; flex: 1; }
+.naptar th { font-size: 10px; padding: 1px; background: #1d1d1b; color: #fff; }
+.naptar th.ev { width: 40px; font-size: 13px; }
+.naptar td { border: 1px solid #bbb; vertical-align: top; padding: 2px 3px; font-size: 8.6px; line-height: 1.22; overflow: hidden; }
+.naptar td.beke { background: #f1f7ee; } .naptar td.hab { background: #fbefed; }
+.naptar td.tel { box-shadow: inset 0 0 0 2px #4a7fc1; }
+.naptar td.ures { color: #999; text-align: center; vertical-align: middle; font-size: 9px; }
+.ksz { display: block; font-weight: 700; font-size: 10px; color: #555; }
+.ne { display: block; border-left: 3px solid var(--c); padding-left: 2px; margin-bottom: 1px; }
+.ne.kis { --c: #b5a98a; }
+.kfa { font-size: 11px; color: #555; border-top: 1px dashed #b5a98a; padding-top: 2px; }
+.kisek .kisfa { margin-bottom: 8px; }
+.kish2 { font-size: 18px; margin-top: 6px; break-after: avoid; }
+.kisek .agf { background: #8a7a55; }
+
+.ideok { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.ideo { border: 2px solid var(--c); border-radius: 10px; padding: 6px 8px; background: color-mix(in srgb, var(--c) 8%, white); font-size: 11px; display: flex; flex-direction: column; }
+.ideo h3 { color: var(--c); font-size: 14px; }
+.ideo .hat { flex: 1; } .ideo .kezd { font-size: 9.5px; color: #555; font-style: italic; }
+.bb.laz { background: #3a2a1a; }
+
+.beke { width: 100%; border-collapse: collapse; font-size: 11px; margin: 4px 0 6px; }
+.beke th { background: #1d1d1b; color: #fff; padding: 3px 6px; text-align: left; }
+.beke td { border-bottom: 1px solid #ccc; padding: 3px 6px; vertical-align: top; }
+.beke td:first-child { width: 165px; } .beke td:nth-child(2) { width: 70px; font-weight: 700; white-space: nowrap; }
+.beke small { font-weight: 400; color: #666; }
+ul.kis { font-size: 11px; padding-left: 16px; } ul.kis li { margin-bottom: 1px; }
+.bb.bab { background: #fff; } .bb.bab .bbik { filter: none; }
+</style>
+</head>
+<body>
+
+<!-- 1. BORÍTÓ -->
+<section class="lap borito">
+  <div class="kep">{{F:borito}}
+    <div class="cim">
+      <div style="font-size:13px;letter-spacing:3px;opacity:.85">STRATÉGIAI TÁBLAJÁTÉK · EURÓPA 1936–1945</div>
+      <h1>DAWN OF SPIRITS</h1>
+      <p>Vezess egy nemzetet a történelem legnagyobb háborújában! Építs gyárakat, szerezz olajat, küldd a frontra a harckocsikat és a csatahajókat. Akár egyedül is játszhatsz: a többi országot a „gép” irányítja, mindegyiket a saját személyisége szerint.</p>
+    </div>
+  </div>
+  <div class="also">
+    <div class="adat">{{I:user}}<b>1–5</b>játékos (solo is)</div>
+    <div class="adat">{{I:clock}}<b>2–3 óra</b>egy teljes játék</div>
+    <div class="adat">{{I:dice-5}}<b>6–8 kocka</b>hagyományos, hatoldalú</div>
+    <div class="adat">{{I:history}}<b>Historical</b>a fő játékmód</div>
+  </div>
+</section>
+
+{{TARTALOM}}
+{{PUSKA}}
+
+<!-- 2. JÁTÉKMÓDOK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:modok}}</span><span class="pszam"></span></div>
+  <h2>{{I:history}} Játékmódok</h2>
+  <div class="mod fo"><h3>{{I:history}} Historical <span class="cimke">FŐ MÓD</span></h3>
+    1936 januárjában kezdesz, és a játék 1945 májusáig, <b>113 körig</b> tart. <b>Egy kör egy hónap.</b> Minden országnak van egy <b>történelmi útja</b>, vagyis azoknak az eseményeknek a listája, amelyek a valóságban történtek. Például: <i>„27. kör (1938. március): Németország anschlussolja Ausztriát.”</i> A gép által irányított országok követik ezt az utat. <b>Te viszont eltérhetsz tőle!</b> Ha másképp döntesz, a történelem is megváltozik.</div>
+  <div class="mod"><h3>{{I:user}} SOLO (egyedül)</h3>
+    Kiválasztasz <b>egy nagyhatalmat</b>, a többi országot a <b>gép</b> irányítja: a személyiségük és a történelmi útjuk alapján te mozgatod őket egy egyszerű szabálylista szerint ({{PG:solo}}. oldal). Az a cél, hogy jobban teljesíts, mint az ország a valóságban (lásd a „Solo győzelem” részt az országlapokon).</div>
+  <div class="mod"><h3>{{I:users}} Többjátékos (2–5 fő)</h3>
+    Mindenki egy nagyhatalmat irányít, a megmaradt országokat pedig a gép, ugyanúgy, mint a solo módban. 2 játékosnál az egyik a Tengely, a másik a Szövetségesek.</div>
+
+  <h2 style="margin-top:10px">{{I:trophy}} Kik harcolnak?</h2>
+  <div class="ket">
+    <div>
+      <p><b>Tengely:</b> Németország és Olaszország. Később csatlakozik hozzájuk Magyarország, Románia, Bulgária és Finnország.</p>
+      <p><b>Szövetségesek:</b> Nagy-Britannia, Franciaország és a Szovjetunió (ő csak 1941-től).</p>
+      <p>A <b>kis országoknak</b> is van személyiségük és történelmi útjuk ({{PG:kicsi1}}–{{PG:kicsi2}}. oldal). Ha a gép irányítja őket, nem vásárolnak. De <b>te is játszhatsz egy kis országgal</b>: saját fókuszfád lesz ({{PG:kisfa}}. oldaltól).</p>
+      <p>A térképen <b>9 győzelmi város ⭐</b> van. Ha az egyik csapat elfoglalja az ellenfél mindkét fővárosát (Berlin és Róma, vagy London és Moszkva), azonnal nyer.</p>
+    </div>
+    <div>{{F:gyalogsag}}<div class="felirat">Partraszállás Normandiában, 1944. június (102. kör).</div></div>
+  </div>
+  <h3 style="margin-top:8px">{{I:checklist}} Mi kell a játékhoz?</h3>
+  <div class="harom">
+    <div class="doboz">{{I:map-2}} <b>Térkép</b>: lásd a {{PG:terkepkeszites}}. oldalt, hogyan készítsd el</div>
+    <div class="doboz">{{I:scissors}} <b>Bábuk</b> ({{PG:babu1}}–{{PG:babu3}}. oldal), olló, karton, ragasztó</div>
+    <div class="doboz">{{I:dice-5}} <b>6–8 dobókocka</b>, ceruza és radír</div>
+  </div>
+  <div class="nyujt">{{F:gyar}}</div>
+  <div class="felirat">A háborút a gyárak is eldöntötték. Repülőgépszárny készül egy amerikai üzemben, 1942.</div>
+</section>
+
+<!-- 3. TÉRKÉP ELKÉSZÍTÉSE -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Elkészítés{{J:terkepkeszites}}</span><span class="pszam"></span></div>
+  <h2>{{I:tool}} Így készítsd el a térképet</h2>
+  <p>A térkép <b>két változatban</b> van ebben a füzetben. A kicsi ({{PG:terkep}}. oldal) arra jó, hogy átlásd. Játszani a <b>nagy poszterrel</b> érdemes ({{PG:poszterA1}}–{{PG:poszterC2}}. oldal), mert arra kényelmesen ráférnek a bábuk.</p>
+  <div class="ket">
+    <div>
+      <h3>{{I:map-2}} A nagy poszter (kb. 57 × 53 cm)</h3>
+      <ol class="lepesek">
+        <li><b>Nyomtasd ki</b> a {{PG:poszterA1}}–{{PG:poszterC2}}. oldalt. Fekvő lap, „tényleges méret” (ne „oldalhoz igazítás”).</li>
+        <li><b>Vágd le a fehér szélt</b> mindegyik lapon a vékony fekete keretvonal mentén. A jobb oldali kis sávot (a betűvel) is vágd le.</li>
+        <li><b>Rakd ki az asztalra</b> a betűk szerint:<br><b>A1 A2</b> · <b>B1 B2</b> · <b>C1 C2</b><br>Az „A” sor van felül (Skandinávia), a „C” alul (Afrika).</li>
+        <li><b>Ragaszd össze hátulról</b> átlátszó ragasztószalaggal. Figyelj, hogy a vonalak és a partok pontosan folytatódjanak!</li>
+        <li><b>Ragaszd kartonra</b> (például egy nagy doboz oldalára) ragasztóstifttel, vagy laminálasd. Így nem gyűrődik, és sokáig kitart.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>{{I:ruler-2}} Ha nincs nyomtatód: rajzold meg!</h3>
+      <ol class="lepesek">
+        <li>Vegyél egy nagy csomagolópapírt (legalább 60 × 55 cm).</li>
+        <li><b>Rácsmódszer:</b> a {{PG:terkep}}. oldali kis térképre rajzolj ceruzával 6 × 6-os rácsot, a nagy papírra is. Négyzetről négyzetre másold át a partokat.</li>
+        <li>Rajzold be a <b>köröket</b> (területek) és a <b>tengereket</b> (kék oválisok).</li>
+        <li>Húzd meg a <b>vonalakat</b>: barnával a szárazföldi, kékkel szaggatva a tengeri utakat.</li>
+        <li>Színezd ki a köröket az országok színével, és rajzold rá az ikonokat ({{PG:ikonok}}. oldal).</li>
+      </ol>
+      <div class="tipp"><b>Tipp:</b> a rácsmódszert a festők is használják, ha egy kis képet nagyra akarnak átmásolni.</div>
+    </div>
+  </div>
+  <h3 style="margin-top:6px">{{I:scissors}} A bábuk</h3>
+  <div class="ket">
+    <div>
+      <ul>
+        <li>Nyomtasd ki a {{PG:babu1}}–{{PG:babu3}}. oldalt, ragaszd <b>vékony kartonra</b> (például egy gabonapelyhes doboz oldalára), és vágd ki a négyzeteket.</li>
+        <li>A <b>zászlókkal</b> jelöld, ha egy terület gazdát cserél. A <b>homokórák</b> jelzik a „kiszakadt” egységeket.</li>
+        <li>Ha elfogynak a bábuk: tegyél egy <b>pénzérmét</b> a bábu alá, és akkor 3 egységet jelent.</li>
+      </ul>
+    </div>
+    <div class="doboz">{{I:bulb}} <b>Más ötletek:</b> használhatsz LEGO-kockákat vagy műanyag kupakokat is (minden országnak más színűt). A lényeg, hogy lásd, kié az egység, és milyen fajta.</div>
+  </div>
+  <div class="nyujt">{{F:szallito}}</div>
+  <div class="felirat">Harckocsiszállító hajó (LST). A partraszállásokhoz ilyen hajók kellettek.</div>
+</section>
+
+<!-- 4. RAJZOLHATÓ IKONOK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Elkészítés{{J:ikonok}}</span><span class="pszam"></span></div>
+  <h2>{{I:ruler-2}} Rajzolható ikonok</h2>
+  <p>Ezek a jelek vannak a térképen. Mindegyiket meg tudod rajzolni <b>3 egyszerű lépésben</b>, csak egyenes vonalak, körök és ívek kellenek hozzá. A <span style="color:#c0392b;font-weight:700">piros</span> rész az, amit az adott lépésben rajzolsz. A <b>★ ÚJ</b> jelűek új mezők a térképen.</p>
+  <div class="ikonok">{{IKONOK}}</div>
+  <div class="tipp"><b>Tipp:</b> a térképen az ikonokat egy kis fehér körbe rajzold a terület köre fölé. Fekete filctollal a legszebb. Ha egy területen több jel is van, rajzold őket egymás mellé.</div>
+</section>
+
+<!-- 5. KÖR MENETE -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:kor}}</span><span class="pszam"></span></div>
+  <h2>{{I:hourglass}} Egy kör menete</h2>
+  <p>A sorrend minden körben ugyanaz: <b>Németország → Szovjetunió → Olaszország → Nagy-Britannia → Franciaország</b>. Utána jön a naptár ({{PG:idovonal}}–{{PG:idovonal2}}. oldal): a kör eseményei közül megcsinálod azokat, amelyek a gép országaira vonatkoznak.</p>
+  <div class="lepes"><div class="sz">{{I:coin}}</div><div><h3>1. Bevétel</h3>
+    Bevétel <b>csak januárban és júliusban</b> (félévente) van, de mozogni, harcolni és fókuszt felvenni minden hónapban lehet. Minden <b>saját területed</b> után <b>1 💰</b>, minden <b>gyár</b> után <b>+3 💰</b>, minden <b>bánya</b> után <b>+2 💰</b>, minden <b>farm</b> után <b>+1 💰</b>. Minden <b>olajmező</b> és a <b>fővárosod</b> után <b>1 🛢️</b>. Írd be a kincstárba ({{PG:kincstar}}. oldal).</div></div>
+  <div class="lepes"><div class="sz">{{I:bulb}}</div><div><h3>2. Fókusz</h3>
+    Körönként (havonta) <b>1 fókuszt</b> pipálhatsz ki a fókuszfádon ({{PG:fa_DE}}–{{PG:fa_SU}}. oldal), ha kifizeted az árát. Csak olyat választhatsz, ami fölött az előző lépés már ki van pipálva (egy „VAGY” vagy „ÉS” dobozból elég egy). A hatás rögtön érvényes.</div></div>
+  <div class="lepes"><div class="sz">{{I:building-factory-2}}</div><div><h3>3. Gyártás</h3>
+    Amit az előző körben vettél, azt most leteszed egy gyáradra (hajót a gyár melletti tengerre). Aztán újat vehetsz, de az csak a <b>következő körben</b> érkezik meg. Egy gyár körönként legfeljebb 4 egységet tud letenni.</div></div>
+  <div class="lepes"><div class="sz">{{I:route}}</div><div><h3>4. Mozgás és csata</h3>
+    Az egységeidet a vonalak mentén mozgatod. Ha olyan ország területére lépsz, amellyel <b>háborúban állsz</b>, ott megállsz, és csata lesz ({{PG:csata}}. oldal). Ha nyersz, tegyél zászlót a területre.</div></div>
+  <div class="lepes"><div class="sz">{{I:truck}}</div><div><h3>5. Utánpótlás</h3>
+    A repülők visszatérnek saját területre. Az ellenség által körbezárt egységekre homokóra kerül ({{PG:csata}}. oldal).</div></div>
+  <div class="ket" style="margin-top:8px">
+    <div class="doboz" style="background:#e8f1e4"><h3>{{I:shield}} Békeidő: 1–44. kör (1936. jan. – 1939. aug.)</h3>
+      Még nincs háború. <b>Senki sem támadhat</b>, csak azok történnek meg, amik az idővonalon vannak (például az Anschluss). Ez a felkészülés ideje: gyűjts pénzt, építs hadsereget, és pipáld ki a fókuszaidat! Ha nem gép irányítja, akkor neked kell eldöntened, hogy megcsinálod-e a saját országod eseményét.</div>
+    <div class="doboz" style="background:#f6e3e1"><h3>{{I:swords}} Háború: a 45. körtől (1939. szeptember)</h3>
+      A háború Lengyelország megtámadásával kezdődik. Csak azt támadhatod meg, akivel <b>háborúban állsz</b>. A háborúkat a {{PG:babu3}}. oldali táblázatba jelöld be. Ha egy semleges országot támadsz meg, attól a pillanattól háborúban álltok, és az ő barátai is hadat üzenhetnek neked.</div>
+  </div>
+  <div class="nyujt">{{F:olaj}}</div>
+  <div class="felirat">A Ploiești olajfinomító bombázása, 1943. Harckocsihoz, repülőhöz és csatahajóhoz olaj kell!</div>
+</section>
+
+<!-- 5. EGYSÉGEK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:egysegek}}</span><span class="pszam"></span></div>
+  <h2>{{I:tank}} Szárazföldi és légi egységek</h2>
+  <p>A <b>támadás</b> és a <b>védekezés</b> szám azt mutatja, mekkorát kell dobnod a találathoz: <b>ha a dobott szám kisebb vagy egyenlő</b>, eltaláltad az ellenfelet. A <b>mozgás</b> azt mutatja, hány vonalon mehet át az egység egy körben.</p>
+  <div class="egysegek">{{EGYSEGEK}}</div>
+  <div class="tipp"><b>Tipp:</b> a gyalogság védekezése 2, a támadása csak 1. Védekezni gyalogsággal, támadni harckocsival és repülővel érdemes!</div>
+</section>
+
+<!-- 6. HAJÓK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:hajok}}</span><span class="pszam"></span></div>
+  <h2>{{I:ship}} Hajók és tengeri harc</h2>
+  <div class="egysegek">{{HAJOK}}</div>
+  <div class="ket" style="margin-top:7px">
+    <div class="doboz"><h3>{{I:anchor}} Hajók építése és mozgása</h3>
+      <ul><li>Hajót csak olyan tengerre tehetsz le, amely egy <b>tengerparti gyárad</b> vagy <b>kikötőd</b> mellett van.</li>
+      <li>A hajók a kék vonalak mentén mozognak.</li>
+      <li>Ha ellenséges hajóhoz érsz, megállsz, és tengeri csata lesz.</li></ul></div>
+    <div class="doboz"><h3>{{I:sailboat}} Partraszállás</h3>
+      <ol><li>A szállítóhajó felvesz 2 egységet egy saját parti területről.</li>
+      <li>Elhajózik az ellenséges part melletti tengerre.</li>
+      <li>A csatahajók egyszer <b>rálőnek a partra</b>.</li>
+      <li>Az egységek kiszállnak és támadnak.</li></ol></div>
+  </div>
+  <div class="doboz"><h3>{{I:radar}} Konvojvadászat</h3>
+    <b>Bevételkor</b> (januárban és júliusban), ha a tengeralattjáród az <b>Észak-Atlanti</b>, a <b>La Manche</b> vagy az <b>Északi-tenger</b> zónában van, és ott nincs brit romboló, a britek <b>tengeralattjárónként 2 💰-t veszítenek</b>. A konvojok hozták az élelmet és a fegyvereket Amerikából.</div>
+</section>
+
+<!-- 7. CSATA ÉS KÜLÖNLEGES SZABÁLYOK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:csata}}</span><span class="pszam"></span></div>
+  <h2>{{I:swords}} Így zajlik egy csata</h2>
+  <div class="ket">
+    <div>
+      <ol>
+        <li><b>A támadó dob</b> minden egységével egyet. Ha a szám ≤ az egység támadása, az <b>találat</b>.</li>
+        <li><b>A védő dob</b> minden egységével egyet. Ha a szám ≤ a védekezése, az találat.</li>
+        <li><b>Veszteségek:</b> mindkét fél annyi egységet vesz le, ahány találatot kapott. <b>Mindenki maga választja ki</b>, melyik egységét veszíti el (a gép mindig a legolcsóbbat).</li>
+        <li><b>Folytatás:</b> addig ismétlitek, amíg az egyik oldal el nem fogy, vagy a támadó vissza nem vonul.</li>
+      </ol>
+      <div class="doboz"><h3>{{I:dice-5}} Példa</h3>
+        2 német harckocsi támad 2 szovjet gyalogságot. A németek dobnak: <b>2</b> és <b>5</b>. A 2 ≤ 3, ez találat. A szovjetek dobnak: <b>1</b> és <b>4</b>. Az 1 ≤ 2, ez is találat. Mindkét fél elveszít egy egységet, és jön a következő csatakör.</div>
+    </div>
+    <div>{{F:harckocsi}}<div class="felirat">Szovjet T-34-es harckocsik Tula mellett, 1941.</div></div>
+  </div>
+  <h2 style="margin-top:10px">{{I:star}} Különleges szabályok</h2>
+  <div class="ket">
+    <div class="doboz"><h3>{{I:truck}} Utánpótlás</h3>
+      Ha egy szárazföldi egységedtől <b>nem vezet út saját vagy szövetséges területeken át</b> egy saját gyáradig, akkor ki van szakadva: tegyél rá homokórát. Ha a következő köröd végén is ki van szakadva, <b>leveszed</b>.</div>
+    <div class="doboz"><h3>{{I:snowflake}} Az orosz tél</h3>
+      <b>Novembertől februárig</b> tél van (a naptárban kék). Aki ilyenkor <b>szovjet vagy finn</b> területet támad, minden dobásához <b>+1-et ad</b>, így nehezebben talál.</div>
+    <div class="doboz"><h3>{{I:flag}} Semleges és kis országok</h3>
+      A kis országok bézs színűek. Az egységeik csak védekeznek. Ha egy kis ország csatlakozik valakihez, a területei és az egységei <b>annak a nagyhatalomnak a színére váltanak</b>. A <b>Svédországba, Törökországba, Portugáliába és Svájcba</b> (fehér, szaggatott kör) tilos belépni. <b>Spanyolországba</b> (4 terület) is tilos, kivéve a polgárháború alatt az önkénteseket (lásd: Újdonságok).</div>
+    <div class="doboz"><h3>{{I:history}} Ha megváltozik a történelem</h3>
+      Ha egy esemény már nem lehetséges (például Párizs nem esett el), akkor <b>kimarad</b>. Ha egy gép-ország nem tudja megtenni, amit az útja mond, akkor a személyisége szerint játszik tovább ({{PG:solo}}. oldal).</div>
+    <div class="doboz"><h3>{{I:building-castle}} Franciaország bukása</h3>
+      Ha a Tengely elfoglalja Párizst, Franciaország megadja magát. A francia egységeket leveszed, a meg nem szállt francia területek semlegesek lesznek (<b>Vichy</b>). 1942 novemberében (83. kör) Algír és Tunisz a Szövetségesekhez áll.</div>
+    <div class="doboz"><h3>{{I:coin}} Amerika</h3>
+      Az USA nincs a térképen, de segít: 1941 márciusától (63. kör) a britek +4 💰-t, 1941 októberétől (70. kör) a szovjetek +3 💰-t és +1 🛢️-t kapnak minden bevételkor (kölcsönbérlet).</div>
+  </div>
+</section>
+
+<!-- ÚJDONSÁGOK (2026. nov.) -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:ujdonsag}}</span><span class="pszam"></span></div>
+  <h2 style="margin-top:8px">{{I:star}} Újdonságok a 11. játék után</h2>
+  <div class="ket">
+    <div class="doboz"><h3>⭐ Tapasztalat (Kezdő → Jó → Elit)</h3>
+      Minden egység <b>Kezdőként</b> születik. Ha egy egység <b>túlél egy megnyert csatát</b>, kap egy ☆ csillagot (tegyél mellé egy kis jelölőt).<br>
+      <b>☆ Jó:</b> az 1. csatakörben +1 támadás és +1 védekezés.<br>
+      <b>☆☆ Elit:</b> minden csatakörben +1 támadás (és az 1. körben +1 védekezés).<br>
+      Több csillagot nem kaphat. Az önkéntesek a spanyol polgárháborúból ☆-gal térnek haza.</div>
+    <div class="doboz"><h3>🇪🇸 Spanyol polgárháború: segítségkérés</h3>
+      A 7. körben kitör a polgárháború. A <b>Nacionalisták</b> (Franco, főváros: <b>Sevilla</b>) Berlintől és Rómától, a <b>Köztársaság</b> (főváros: <b>Madrid</b>, vele Barcelona és Bilbao) Párizstól, Londontól és Moszkvától kér segítséget. Minden megkérdezett ország választ:<br>
+      <b>a) Önkéntesek</b> (2 💰): 1 gyalogság vagy 1 repülő Spanyolországba,<br>
+      <b>b) Pénz:</b> 3 💰 a támogatott oldalnak,<br>
+      <b>c) Be nem avatkozás.</b><br>
+      A gép: Németország és Olaszország önkénteseket küld, a Szovjetunió pénzt + 1 repülőt, Franciaország és Nagy-Britannia nem avatkozik be. A 40. körben a polgárháború véget ér (a Nacionalisták nyernek, hacsak a játékos meg nem változtatja). A győztes oldal segítői +1 BP-t kapnak, az önkéntesek ☆-gal hazatérnek.</div>
+    <div class="doboz"><h3>✈️ Repülők</h3>
+      A repülő védekezése <b>2</b> lett. Szárazföldi védekezésben a repülők az <b>1. csatakör után elmenekülhetnek</b> egy szomszédos saját területre (nem kötelező).</div>
+    <div class="doboz"><h3>🏳️ Kis országok: elfoglalt fővárosok</h3>
+      Minden <b>elfoglalt ellenséges főváros</b> +1 egységet tehet le körönként (ott, a fővárosban). Ha a főváros tengerparti, <b>kikötő</b> is lesz: ott körönként legfeljebb 2 hajó tehető le.</div>
+    <div class="doboz"><h3>🤖 A gép seregei</h3>
+      Egy területen legfeljebb <b>30 gépi gyalogság</b> állhat; a többit a következő legközelebbi saját területre kell tenni.</div>
+    <div class="doboz"><h3>☭ Szovjet tisztogatás (a gépnél is!)</h3>
+      Ha a Szovjetuniót a gép irányítja, a nagy tisztogatás <b>mindig lefut</b>: a 18. körben elveszíti a gyalogsága negyedét, a 36. körig nem vehet harckocsit, és az 55. körig az 1. csatakörben −1 támadást kap.</div>
+  </div>
+  <div class="nyujt" style="margin-top:8px">{{F:repulo}}</div>
+</section>
+
+<!-- TECHNOLÓGIA -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:technologia}}</span><span class="pszam"></span></div>
+  <h2 style="margin-top:8px">🔬 Technológia: fegyverfejlesztés</h2>
+  <p>A <b>Fókusz</b> lépés után <b>körönként 1 technológiát</b> fejleszthetsz. Minden sávban <b>sorrendben</b> kell haladni (I. → II. → III.). A hatás rögtön érvényes, és összeadódik a fókuszok hatásaival. Pipáld ki a táblázatban ({{PG:techkoveto}}. oldal)!</p>
+  <table class="haboru tech"><tr><th>Sáv</th><th>Szint</th><th>Hatás</th><th>Ár</th><th>Legkorábban</th></tr><tr><td rowspan=3 class=sav><b>🪖 Gyalogság</b></td><td><b>I. Félautomata puska</b></td><td>a gyalogság az 1. csatakörben 2-vel támad</td><td>6 💰</td><td>bármikor</td></tr><tr><td><b>II. Géppuskák</b></td><td>a gyalogság az 1. csatakörben +1 védekezést kap</td><td>8 💰</td><td>1939-től (37. kör)</td></tr><tr><td><b>III. Rohampuska</b></td><td>a gyalogság mindig 2-vel támad</td><td>10 💰</td><td>1942-től (73. kör)</td></tr><tr><td rowspan=3 class=sav><b>🚜 Harckocsi</b></td><td><b>I. Közepes harckocsi</b></td><td>a harckocsi védekezése 3</td><td>6 💰</td><td>bármikor</td></tr><tr><td><b>II. Nehéz harckocsi</b></td><td>a harckocsi az 1. csatakörben 4-gyel támad</td><td>8 💰</td><td>1939-től (37. kör)</td></tr><tr><td><b>III. Modern harckocsi</b></td><td>a harckocsi mindig 4-gyel támad</td><td>10 💰</td><td>1942-től (73. kör)</td></tr><tr><td rowspan=3 class=sav><b>✈️ Repülő</b></td><td><b>I. Fém vadászgép</b></td><td>a repülő 4 mezőt léphet</td><td>6 💰</td><td>bármikor</td></tr><tr><td><b>II. Nehézbombázó</b></td><td>a repülő az 1. csatakörben 4-gyel támad</td><td>8 💰</td><td>1939-től (37. kör)</td></tr><tr><td><b>III. Sugárhajtású gép</b></td><td>a repülő mindig 4-gyel támad, védekezése 3</td><td>10 💰</td><td>1942-től (73. kör)</td></tr><tr><td rowspan=3 class=sav><b>⚓ Hajó</b></td><td><b>I. Radar</b></td><td>a hajók az 1. csatakörben +1 védekezést kapnak</td><td>6 💰</td><td>bármikor</td></tr><tr><td><b>II. Szonár</b></td><td>a romboló 3-mal támad, a tengeralattjáró nem bújhat el előle</td><td>8 💰</td><td>1939-től (37. kör)</td></tr><tr><td><b>III. Modern flotta</b></td><td>minden hajó +1 támadás</td><td>10 💰</td><td>1942-től (73. kör)</td></tr><tr><td rowspan=3 class=sav><b>🏭 Ipar</b></td><td><b>I. Futószalag</b></td><td>minden gyárad +1 egységet tehet le körönként</td><td>6 💰</td><td>bármikor</td></tr><tr><td><b>II. Szintetikus olaj</b></td><td>+2 🛢️ félévente</td><td>8 💰</td><td>1939-től (37. kör)</td></tr><tr><td><b>III. Tömeggyártás</b></td><td>a gyalogság és a harckocsi 1 💰-tal olcsóbb (legalább 1 💰)</td><td>10 💰</td><td>1942-től (73. kör)</td></tr></table>
+  <div class="ket" style="margin-top:8px">
+    <div><h3>🤖 A gép technológiái</h3><p style="font-size:11px">A gép <b>ingyen</b> kapja meg a jelzett körben (zárójelben a kör):</p>
+      <table class="haboru"><tr><td>🇩🇪 Németország</td><td>Harckocsi I. (25) · Repülő I. (37) · Ipar II. (40) · Harckocsi II. (70) · Repülő III. (100)</td></tr><tr><td>🇬🇧 Nagy-Britannia</td><td>Hajó I. (30) · Repülő I. (45) · Hajó II. (60) · Ipar I. (66)</td></tr><tr><td>☭ Szovjetunió</td><td>Harckocsi I. (60) · Ipar I. (66) · Harckocsi II. (80) · Gyalogság II. (90)</td></tr><tr><td>🇮🇹 Olaszország</td><td>Hajó I. (40) · Gyalogság I. (60)</td></tr><tr><td>🇫🇷 Franciaország</td><td>Gyalogság I. (30)</td></tr></table></div>
+    <div><div class="doboz"><h3>💡 Tippek</h3>
+      Egy <b>kis ország</b> számára az <b>Ipar I. (Futószalag)</b> a legjobb első fejlesztés: több egységet tehetsz le körönként.<br>
+      A <b>szárazföldi háborúhoz</b> a Harckocsi, a <b>szigetek ellen</b> a Hajó és a Repülő sáv a fontos.<br>
+      A <b>Háborús Laboratórium</b> házi szabályt ez váltja ki.</div>
+      <div class="doboz"><h3>🎲 Példa</h3>1940-ben Németország már a Harckocsi II.-nél tart: harckocsijai az 1. csatakörben 4-gyel (+1 fasiszta lendület = 5-tel) támadnak!</div></div>
+  </div>
+  <div class="nyujt" style="margin-top:6px">{{F:gyar}}</div>
+</section>
+
+<!-- IPARÉPÍTÉS ÉS TECHNOLÓGIA-KÖVETŐ -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:techkoveto}}</span><span class="pszam"></span></div>
+  <h2 style="margin-top:8px">🏗️ Iparépítés</h2>
+  <p>A <b>Gyártás</b> lépésben építhetsz a saját (kezdő vagy elfoglalt) területeden. <b>Körönként 1 építkezés</b>, és a <b>következő körben</b> készül el. Egy területen minden épületből legfeljebb 1 lehet. Ha az ellenség elfoglalja, az épület az övé lesz. A gép nem épít.</p>
+  <table class="haboru"><tr><th>Épület</th><th>Ár</th><th>Hová?</th><th>Hatás</th></tr><tr><td><b>🏭 Gyár</b></td><td>12 💰</td><td>bárhol</td><td>+3 💰 félévente, itt egységeket tehetsz le (max. 4/kör)</td></tr><tr><td><b>🛢️ Olajfinomító</b></td><td>8 💰</td><td>olajmezőn</td><td>+1 🛢️ félévente</td></tr><tr><td><b>🌾 Mezőgazdasági üzem</b></td><td>5 💰</td><td>farmon</td><td>+1 💰 félévente</td></tr><tr><td><b>⚓ Kikötő</b></td><td>6 💰</td><td>tengerparton</td><td>hajókat tehetsz le itt (max. 2/kör)</td></tr></table>
+  <h2 style="margin-top:10px">✅ Technológia-követő</h2>
+  <table class="haboru koveto"><tr><th>Technológia</th><th>DE</th><th>IT</th><th>UK</th><th>FR</th><th>SU</th><th>Én</th><th>2.</th><th>3.</th></tr><tr><td>🪖 I. Félautomata puska</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🪖 II. Géppuskák</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🪖 III. Rohampuska</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🚜 I. Közepes harckocsi</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🚜 II. Nehéz harckocsi</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🚜 III. Modern harckocsi</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>✈️ I. Fém vadászgép</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>✈️ II. Nehézbombázó</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>✈️ III. Sugárhajtású gép</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>⚓ I. Radar</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>⚓ II. Szonár</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>⚓ III. Modern flotta</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🏭 I. Futószalag</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🏭 II. Szintetikus olaj</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr><tr><td>🏭 III. Tömeggyártás</td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td><td><span class="pipa"></span></td></tr></table>
+  <div class="nyujt" style="margin-top:6px">{{F:olaj}}</div>
+</section>
+
+<!-- IDEOLÓGIÁK ÉS POLGÁRHÁBORÚ -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:ideologia}}</span><span class="pszam"></span></div>
+  <h2>{{I:flame}} Ideológiák és polgárháború</h2>
+  <p>Minden országnak van egy <b>ideológiája</b>: ez mondja meg, ki vezeti, és mit akar. Az ideológia a fókuszfa <b>politikai útjával</b> változik meg. A fákon jel mutatja, melyik út melyik ideológiához vezet.</p>
+  <div class="ideok">
+    <div class="ideo" style="--c:#2f63b0"><h3>🗽 Demokrácia</h3><p>A népet választások útján kérdezik meg.</p><p class="hat"><b>Hatás:</b> +2 💰 bevételkor. Csak akkor üzenhet hadat, ha őt, a szövetségesét vagy a garantált országát megtámadták.</p><p class="kezd">Kezdetben: Nagy-Britannia, Franciaország</p></div>
+    <div class="ideo" style="--c:#5f6670"><h3>⚡ Fasizmus</h3><p>Egy vezér irányít, és erővel akar terjeszkedni.</p><p class="hat"><b>Hatás:</b> bárkinek hadat üzenhet. A fókuszok 1 💰-tal olcsóbbak. A harckocsik az első csatakörben +1-gyel támadnak (villámháborús lendület). Bevételkor +1 🛢️ (hadigazdaság).</p><p class="kezd">Kezdetben: Németország, Olaszország</p></div>
+    <div class="ideo" style="--c:#b0302f"><h3>☭ Kommunizmus</h3><p>A párt irányít mindent, a gyárak az államé.</p><p class="hat"><b>Hatás:</b> a gyalogság 1 💰-tal olcsóbb (legalább 1 💰).</p><p class="kezd">Kezdetben: Szovjetunió</p></div>
+    <div class="ideo" style="--c:#8a5fb0"><h3>👑 Monarchia</h3><p>Király vagy császár uralkodik.</p><p class="hat"><b>Hatás:</b> a fővárosodban a védők +1 védekezést kapnak.</p><p class="kezd">Kezdetben: például Bulgária, Jugoszlávia</p></div>
+    <div class="ideo" style="--c:#4f9a7a"><h3>🕊️ Semlegesség</h3><p>Kimarad a háborúkból, és mindenkivel kereskedik.</p><p class="hat"><b>Hatás:</b> +1 💰 bevételkor. Amíg nem üzen hadat senkinek, a gép országai sem támadják meg (csak a történelmi útjuk szerint).</p><p class="kezd">Kezdetben: Svédország, Törökország, Belgium</p></div>
+  </div>
+  <h2 style="margin-top:8px">🔥 Polgárháború</h2>
+  <div class="ket">
+    <ol class="lepesek">
+      <li><b>Kitörés:</b> egy fókusz vagy egy dobás indítja el. A fókusz megmondja, <b>melyik város a felkelők fővárosa</b>, és milyen az ideológiájuk.</li>
+      <li><b>Kettészakadás:</b> mindkét főváros és a szomszédos területeik az adott oldalé lesznek. A többi saját területeden dobj: <b>1–3</b> = a felkelőké, <b>4–6</b> = a kormányé. Az egységek azé az oldalé lesznek, akié a terület.</li>
+      <li><b>Bábuk:</b> a gép oldal egységeire tegyél egy <b>🔥 lázadó-jelzőt</b> (bábuk: {{PG:babu3}}. oldal). A pénzt felezzétek el.</li>
+      <li><b>Szerveződés:</b> az első <b>3 körben</b> a felkelők fővárosát nem lehet megtámadni. Ha a felkelők fővárosa a kormány fővárosának szomszédja, akkor <b>6 körig</b> védett.</li>
+      <li><b>Harc:</b> a két oldal háborúban áll. A gép oldal a <b>Lázadó</b> személyiség szerint játszik: ×1 erővel támad, és csak gyalogságot vesz.</li>
+      <li><b>Vége:</b> aki elfoglalja a másik fővárosát, megnyeri a polgárháborút. Minden terület és egység az övé lesz, és az ő ideológiája marad.</li>
+    </ol>
+    <div>
+      <div class="doboz"><h3>{{I:user}} Melyik oldal vagy te?</h3>Mindig az az oldal, amelyiket a <b>fókuszaiddal választottál</b>. Ha például a „Vörös Front” fókuszt vetted fel, te vagy a kommunista felkelő Hamburgban, a régi kormányt pedig a gép irányítja Berlinben.</div>
+      <div class="doboz"><h3>{{I:users}} Külföldi segítség</h3>Az azonos ideológiájú országok segíthetnek. Ezt a fókuszok mondják meg (például „Külföldi önkéntesek”). A polgárháború alatt a többi ország nem támadhat meg, kivéve, ha már előtte is háborúban álltatok.</div>
+      <div class="tipp"><b>Hol lehet polgárháború?</b> Németország (a milíciák, a tábornokok vagy a császár útján), a Szovjetunió (a második orosz forradalom vagy Trockij útján) és Nagy-Britannia (a király, a Brit Unió vagy az általános sztrájk útján).</div>
+    </div>
+  </div>
+</section>
+
+<!-- BÉKE-KONFERENCIA -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Szabálykönyv{{J:beke}}</span><span class="pszam"></span></div>
+  <h2>{{I:file-certificate}} Béke-konferencia</h2>
+  <p>A háborúk nem tartanak örökké. Ha egy ország <b>kapitulál</b> (feladja), a győztesek leülnek egy asztalhoz, és eldöntik, mi legyen vele. Ezt hívják béke-konferenciának.</p>
+  <div class="ket">
+    <div class="doboz"><h3>{{I:flag}} 1. Mikor kapitulál egy ország?</h3>
+      <ul>
+        <li><b>Kis ország:</b> amikor elesik a fővárosa.</li>
+        <li><b>Nagyhatalom:</b> amikor a fővárosa ellenséges kézen van, <b>és</b> a kezdő területeinek több mint a felét elvesztette.</li>
+        <li>Ha egy egész csapat (például a Tengely) minden nagyhatalma kapitulált, a háború véget ér.</li>
+      </ul>
+      A kapituláló ország egységei azonnal lekerülnek a térképről.</div>
+    <div class="doboz"><h3>{{I:coin}} 2. Béke-pontok (BP)</h3>
+      Minden győztes, aki háborúban állt a vesztessel, béke-pontot kap:
+      <ul>
+        <li><b>+1 BP</b> minden vesztes területért, ahol az ő egysége áll,</li>
+        <li><b>+3 BP</b>, ha ő foglalta el a vesztes fővárosát,</li>
+        <li><b>+1 BP</b>, ha végig a háborúban volt (részvétel).</li>
+      </ul>
+      Írd fel mindenki pontjait egy papírra!</div>
+  </div>
+  <h3>{{I:list-numbers}} 3. A konferencia menete</h3>
+  <p>A győztesek <b>felváltva</b> lépnek, mindig az kezd, akinek a legtöbb BP-je van. Egy lépésben <b>egy dolgot</b> csinálhatsz a listából, vagy passzolhatsz. Addig tart, amíg mindenki el nem költötte a pontjait, vagy mindenki passzolt. A megmaradt pontok elvesznek.</p>
+  <table class="beke">
+    <tr><th>Mit kérsz?</th><th>Ár</th><th>Mi történik?</th></tr>
+    <tr><td>{{I:flag}} <b>Terület csatolása</b></td><td>2 BP<br><small>(3 BP, ha nem ott állsz)</small></td><td>A terület a tiéd lesz. Csak olyat kérhetsz, ami a saját területed vagy egy csatolt területed mellett van, vagy ahol az egységed áll.</td></tr>
+    <tr><td>{{I:link}} <b>Bábállam</b></td><td>5 BP</td><td>A vesztes megmaradt területei a <b>bábállamod</b> lesznek: tegyél rájuk lánc-jelzőt. Melletted harcol, és a bevétele felét neked adja.</td></tr>
+    <tr><td>{{I:heart-handshake}} <b>Ország felszabadítása</b></td><td>2 BP</td><td>Egy régi kis ország (például Lengyelország) újra szabad lesz a régi területein. A szövetségesed lesz.</td></tr>
+    <tr><td>{{I:flame}} <b>Ideológia megváltoztatása</b></td><td>3 BP</td><td>A vesztes (vagy bábállamod) a te ideológiádat veszi fel.</td></tr>
+    <tr><td>{{I:coin}} <b>Jóvátétel</b></td><td>1 BP</td><td>A vesztes következő bevételéből 3 💰 téged illet (többször is kérheted).</td></tr>
+    <tr><td>{{I:swords}} <b>Leszerelés</b></td><td>2 BP</td><td>A vesztes 12 körig nem vehet harckocsit, repülőt és csatahajót.</td></tr>
+    <tr><td>{{I:anchor}} <b>Flotta átadása</b></td><td>2 BP</td><td>A vesztes egy hajója (ha még megvan) a tiéd lesz.</td></tr>
+  </table>
+  <p><b>Vita:</b> ha ketten ugyanazt a területet kérnék, azé lesz, akinek az egysége ott áll. Ha senkié, akkor azé, akinek több BP-je maradt. Ha egyenlő, dobjatok kockával.</p>
+  <div class="ket">
+    <div class="doboz"><h3>{{I:cpu}} Hogyan dönt a gép?</h3>
+      <ul class="kis">
+        <li><b>A Hódító (DE):</b> mindig területet csatol, amíg tud.</li>
+        <li><b>A Szerencsevadász (IT):</b> jóvátételt kér, és csak a szomszédos területeket csatolja.</li>
+        <li><b>A Kitartó Oroszlán (UK):</b> felszabadítja az elfoglalt kis országokat, a maradékból jóvátételt kér.</li>
+        <li><b>A Maginot-vonal (FR):</b> leszerelést kér, aztán jóvátételt.</li>
+        <li><b>Az Ébredő Medve (SU):</b> bábállamot csinál, és megváltoztatja az ideológiáját.</li>
+        <li><b>Kis országok:</b> a szomszédos elfoglalt területeiket csatolják.</li>
+      </ul></div>
+    <div class="doboz"><h3>{{I:heart-handshake}} Fehér béke és különbéke</h3>
+      Két háborúzó ország bármelyik köre végén <b>fehér békét</b> köthet: mindenki visszakapja a saját területeit, és a háború véget ér. A gép akkor fogadja el, ha már legalább 2 kezdő területét elvesztette, te pedig egyet sem.<br>
+      <b>Történelmi békék:</b> az idővonal béketervei (például a moszkvai béke 1940-ben, vagy Compiègne) béke-konferencia nélkül, a fókusz szövege szerint történnek.</div>
+  </div>
+  <div class="tipp"><b>Példa:</b> Németország és a Szovjetunió közösen legyőzi Lengyelországot. A németeknél van Varsó (+3) és Krakkó (+1), és végig harcoltak (+1), ez 5 BP. A szovjeteknek 1 BP-jük van (részvétel). A németek kezdenek: Varsót csatolják (2 BP), aztán a szovjetek jóvátételt kérnek (1 BP), végül a németek Krakkót is csatolják (2 BP).</div>
+</section>
+
+<!-- 8. SOLO: A GÉP KÖRE -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Solo mód{{J:solo}}</span><span class="pszam"></span></div>
+  <h2>{{I:cpu}} SOLO mód: így játszik a gép</h2>
+  <p>Solo módban te irányítod a saját országodat, a többit pedig a <b>gép</b>. A gép nem okos számítógép: <b>te mozgatod helyette</b> a bábukat, de mindig ezt a szabálylistát kell követned. Ha valamit nem tudsz eldönteni, <b>dobj kockával</b>!</p>
+  <div class="ket">
+    <div>
+      <h3>{{I:list-numbers}} A gép köre lépésről lépésre</h3>
+      <ol class="lepesek">
+        <li><b>Bevétel:</b> ugyanúgy, mint neked.</li>
+        <li><b>Történelmi út:</b> nézd meg az országlapon, van-e eseménye ebben a körben. Ha van, <b>megcsinálja</b>. Ha támadás, akkor minden szomszédos egységével megtámadja a célpontot, de 1 gyalogság mindig hátramarad.</li>
+        <li><b>Fókusz:</b> a gép mindig a ⭐ <b>történelmi utat</b> választja, és körönként 1 fókuszt vesz fel. Ha az aktuális hónapra van ⭐ fókusz, azt veszi fel ingyen. Ha nincs, a következő Ipar- vagy Haderő-fókuszt (felváltva), ha van rá pénze.</li>
+        <li><b>Vásárlás:</b> az összes pénzét elkölti a <b>vásárlási sora</b> szerint, balról jobbra. Ha a végére ért, előről kezdi. Ha a következőre nincs elég pénze, megáll.</li>
+        <li><b>Támadás a személyiség szerint:</b> megnézi az összes ellenséges szomszédját. Ha az erőpróba sikerül (lásd jobbra), támad.</li>
+        <li><b>Mozgás:</b> a többi egysége egy lépést tesz a <b>legveszélyesebb front</b> felé, vagyis oda, ahol a szomszédban a legtöbb ellenséges egység áll.</li>
+        <li><b>Új egységek:</b> mindig a fronthoz legközelebbi gyárba kerülnek.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>{{I:scale}} Az erőpróba</h3>
+      <div class="doboz">
+        Add össze a támadó egységek <b>támadás</b> számait, és a védők <b>védekezés</b> számait (erőd is!).<br>
+        <b>Példa:</b> 2 harckocsi + 1 gyalogság = 3 + 3 + 1 = <b>7</b>. A védő 3 gyalogság = 2 + 2 + 2 = <b>6</b>.<br>
+        A gép akkor támad, ha a támadók összege legalább <b>szorzó × védők összege</b>.
+      </div>
+      <h3>{{I:robot}} A személyiségek szorzója</h3>
+      <table class="haboru">
+        <tr><th>Személyiség</th><th>Mikor támad?</th></tr>
+        <tr><td>A Hódító (DE)</td><td>×1 · ha legalább akkora</td></tr>
+        <tr><td>A Szerencsevadász (IT)</td><td>×2 · ha kétszer erősebb</td></tr>
+        <tr><td>A Kitartó Oroszlán (UK)</td><td>×1,5 · csak 1942-től</td></tr>
+        <tr><td>A Maginot-vonal (FR)</td><td>soha</td></tr>
+        <tr><td>Az Ébredő Medve (SU)</td><td>×1,5 ha megtámadták · ×1 1942 novemberétől</td></tr>
+        <tr><td>Kis országok</td><td>soha, csak védekeznek</td></tr>
+      </table>
+      <h3 style="margin-top:8px">{{I:target}} Melyik célpontot választja?</h3>
+      <ol><li>Ahol ⭐ győzelmi város van,</li><li>aztán ahol 🏭 gyár vagy 🛢️ olaj,</li><li>aztán ahol a legkevesebb a védő.</li><li>Ha még mindig egyenlő: dobj kockát.</li></ol>
+    </div>
+  </div>
+  <div class="tipp"><b>Kezdő tipp:</b> elsőnek válaszd <b>Nagy-Britanniát</b> (★☆☆). Sziget vagy, nehéz megtámadni, így van időd megtanulni a szabályokat. A legnehezebb Olaszország és Franciaország (★★★).</div>
+  <div class="nyujt">{{F:rombolo}}</div>
+</section>
+
+<!-- NAPTÁR -->
+<section class="lap fekvo naptarlap">
+  <div class="fej"><span>Dawn of Spirits · Historical mód{{J:idovonal}}</span><span class="pszam"></span></div>
+  <h2>{{I:calendar-event}} Történelmi naptár · 1936–1940 · 1 kör = 1 hónap</h2>
+  <p class="nbev">Minden hónap végén nézd meg a hónap mezőjét. A <b>gép</b> országai megcsinálják a saját eseményeiket, a <b>te</b> országod eseményei csak javaslatok.
+  <span class="nj beke">zöld = békeidő</span> <span class="nj hab">piros = háború</span> <span class="nj tel">kék keret = tél</span> Tegyél egy érmét az aktuális hónapra, és léptesd minden kör végén!</p>
+  {{NAPTAR1}}
+</section>
+<!-- NAPTÁR 2 -->
+<section class="lap fekvo naptarlap">
+  <div class="fej"><span>Dawn of Spirits · Historical mód{{J:idovonal2}}</span><span class="pszam"></span></div>
+  <h2>{{I:calendar-event}} Történelmi naptár · 1941–1945</h2>
+  <p class="nbev">Minden hónap végén nézd meg a hónap mezőjét. A <b>gép</b> országai megcsinálják a saját eseményeiket, a <b>te</b> országod eseményei csak javaslatok.
+  <span class="nj beke">zöld = békeidő</span> <span class="nj hab">piros = háború</span> <span class="nj tel">kék keret = tél</span> Tegyél egy érmét az aktuális hónapra, és léptesd minden kör végén!</p>
+  {{NAPTAR2}}
+</section>
+
+<!-- 10–12. NAGYHATALMAK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Országlapok{{J:nagy1}}</span><span class="pszam"></span></div>
+  <div class="orszagok">{{NAGY_DE_IT}}</div>
+</section>
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Országlapok{{J:nagy2}}</span><span class="pszam"></span></div>
+  <div class="orszagok">{{NAGY_UK_FR}}</div>
+</section>
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Országlapok{{J:nagy3}}</span><span class="pszam"></span></div>
+  <div class="orszagok">{{NAGY_SU}}
+    <div class="doboz" style="flex:1;display:flex;gap:12px;margin:0">
+      <div style="flex:1">
+        <h3>{{I:help-circle}} Hogyan olvasd az országlapot?</h3>
+        <ul>
+          <li><b>Személyiség:</b> ez mondja meg, hogyan viselkedik az ország, ha a gép irányítja.</li>
+          <li><b>Vásárlási sor:</b> ezeket veszi a gép, ebben a sorrendben.</li>
+          <li><b>Történelmi út:</b> a fekete szám a kör. Ha te irányítod az országot, ez csak javaslat.</li>
+          <li><b>Fókuszfa:</b> a {{PG:fa_DE}}–{{PG:fa_SU}}. oldalon van. Ceruzával pipáld ki, amit már megcsináltál.</li>
+          <li><b>Solo győzelem:</b> ha ezzel az országgal játszol egyedül, így derül ki, hogy nyertél-e.</li>
+        </ul>
+      </div>
+      <div style="flex:1;display:flex;flex-direction:column">{{F:repulo:foto nyujt}}<div class="felirat">Szovjet Il–2 csatarepülőgép (Fortepan).</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FÓKUSZFÁK -->
+{{FOKUSZFAK}}
+
+<!-- KIS ORSZÁGOK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Országlapok{{J:kicsi1}}</span><span class="pszam"></span></div>
+  <h2>{{I:flag}} Kis országok · személyiségek és történelmi utak</h2>
+  <div class="kicsik">{{KICSI1}}</div>
+</section>
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Országlapok{{J:kicsi2}}</span><span class="pszam"></span></div>
+  <h2>{{I:flag}} Kis országok (folytatás)</h2>
+  <div class="kicsik" style="grid-template-rows:repeat(4,1fr) 1.6fr">{{KICSI2}}
+    <div style="grid-column:1/3;display:flex;flex-direction:column;min-height:0">{{F:erod:foto nyujt}}<div class="felirat">Második világháborús parti erőd (bunker) Dániában.</div></div>
+  </div>
+</section>
+
+<!-- 15. ÁTTEKINTŐ TÉRKÉP -->
+<section class="lap fekvo">
+  {{TERKEP}}
+  <div class="jelmagy">
+    <h2>{{I:map-2}} Térkép · 1936{{J:terkep}}</h2>
+    <div class="jm"><span class="pont" style="--c:#5f6670"></span>Németország</div>
+    <div class="jm"><span class="pont" style="--c:#6f8a2e"></span>Olaszország</div>
+    <div class="jm"><span class="pont" style="--c:#b8862f"></span>Nagy-Britannia</div>
+    <div class="jm"><span class="pont" style="--c:#2f63b0"></span>Franciaország</div>
+    <div class="jm"><span class="pont" style="--c:#b0302f"></span>Szovjetunió</div>
+    <div class="jm"><span class="pont" style="--c:#e9e4d4"></span>Kis ország (dőlt betűvel a neve)</div>
+    <div class="jm"><span class="pont" style="--c:#fff;border-style:dashed"></span>Tilos belépni</div>
+    <div class="jm"><svg width="34" height="10"><line x1="2" y1="5" x2="32" y2="5" class="ef"/></svg>Szárazföldi út</div>
+    <div class="jm"><svg width="34" height="10"><line x1="2" y1="5" x2="32" y2="5" class="et"/></svg>Tengeri út</div>
+    <div class="jm">{{R:gyar}} Gyár: +3 💰, itt építhetsz</div>
+    <div class="jm">{{R:olaj}} Olajmező: +1 🛢️</div>
+    <div class="jm">{{R:banya}} Bánya: +2 💰</div>
+    <div class="jm">{{R:farm}} Farm: +1 💰</div>
+    <div class="jm">{{R:kikoto}} Kikötő: itt hajót építhetsz</div>
+    <div class="jm">{{R:csillag}} Győzelmi város (9 db)</div>
+    <div class="jm"><svg width="18" height="18"><circle cx="9" cy="9" r="7" fill="#fff" stroke="#1d1d1b" stroke-width="3"/></svg>Vastag szél: főváros</div>
+    <div class="doboz" style="font-size:11px;margin-top:4px">Ez az áttekintő térkép. Játszani a {{PG:poszterA1}}–{{PG:poszterC2}}. oldali nagy poszterrel érdemes!</div>
+    <div class="nyujt">{{F:csatahajo}}</div>
+  </div>
+</section>
+
+<!-- 16–21. POSZTER -->
+{{POSZTER}}
+
+<!-- 22–24. BÁBUK -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Kivágható bábuk{{J:babu1}}</span><span class="pszam"></span></div>
+  <h2>{{I:scissors}} Bábuk · Tengely (Németország, Olaszország)</h2>
+  <p>{{I:users}} gyalogság · {{I:tank}} harckocsi · {{I:plane}} repülő · {{I:building-castle}} erőd · {{I:ship}} szállító · {{I:anchor}} romboló · {{I:radar}} tengeralattjáró · {{I:target}} csatahajó · {{I:flag}} zászló</p>
+  <div class="babuk">{{BABU1}}</div>
+  <div class="nyujt" style="margin-top:6px">{{F:tengeralattjaro}}</div>
+</section>
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Kivágható bábuk{{J:babu2}}</span><span class="pszam"></span></div>
+  <h2>{{I:scissors}} Bábuk · Szövetségesek (Nagy-Britannia, Franciaország, Szovjetunió)</h2>
+  <div class="babuk">{{BABU2}}</div>
+  <div class="nyujt" style="margin-top:6px">{{F:szallito}}</div>
+  <div class="felirat">Tipp: a hajóbábukat tedd a tengerek kék oválisa mellé.</div>
+</section>
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Kivágható bábuk{{J:babu3}}</span><span class="pszam"></span></div>
+  <h2>{{I:scissors}} Bábuk · Kis országok és jelzők</h2>
+  <p>Bézs: a kis országok egységei · sárga {{I:hourglass}}: „ki van szakadva” jelző · barna 🔥: lázadó-jelző (polgárháború) · fehér lánc: bábállam-jelző (béke-konferencia)</p>
+  <div class="babuk">{{BABU3}}</div>
+  <h2 style="margin-top:12px">{{I:swords}} Ki kivel áll háborúban?</h2>
+  <p>Ha két ország között kitör a háború, satírozd be a négyzetet. (A kis országokat a nevükkel írd a szélére.)</p>
+  <table class="haboru" style="flex:1">
+    <tr><th></th><th>Németo.</th><th>Olaszo.</th><th>Nagy-Brit.</th><th>Franciao.</th><th>Szovjetunió</th></tr>
+    <tr><th>Németország</th><td style="background:#ddd"></td><td></td><td></td><td></td><td></td></tr>
+    <tr><th>Olaszország</th><td></td><td style="background:#ddd"></td><td></td><td></td><td></td></tr>
+    <tr><th>Nagy-Britannia</th><td></td><td></td><td style="background:#ddd"></td><td></td><td></td></tr>
+    <tr><th>Franciaország</th><td></td><td></td><td></td><td style="background:#ddd"></td><td></td></tr>
+    <tr><th>Szovjetunió</th><td></td><td></td><td></td><td></td><td style="background:#ddd"></td></tr>
+    <tr><th>……………</th><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><th>……………</th><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><th>……………</th><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+</section>
+
+<!-- 25. KINCSTÁR -->
+<section class="lap">
+  <div class="fej"><span>Dawn of Spirits · Játékoslap{{J:kincstar}}</span><span class="pszam"></span></div>
+  <h2>{{I:coin}} Kincstár</h2>
+  <p>Ceruzával írd be minden körben, mennyi pénzt és olajat kaptál, mit vettél, és mennyi maradt. A gép országainak kincstárát is itt vezesd.</p>
+  <div class="kincstar">{{KINCSTAR}}
+    <div style="display:flex;flex-direction:column;gap:6px;min-height:0">{{F:borito:foto nyujt}}
+      <div class="doboz" style="font-size:10.5px;margin:0"><b>Gyártósor:</b> amit megvettél, tedd a kincstárad mellé. A következő köröd elején kerül a térképre.</div></div>
+  </div>
+  <h3 style="margin-top:6px">Képek forrása (Wikimedia Commons)</h3>
+  <ul class="forras">{{FORRASOK}}<li><b>Térkép háttere:</b> Natural Earth (közkincs) · <b>Ikonok:</b> Tabler Icons (MIT-licenc)</li></ul>
+</section>
+
+<!-- FÜGGELÉK: HOSSZÚ FÓKUSZFÁK -->
+{{HOSSZU_FAK}}
+{{KIS_FAK}}
+</body>
+</html>

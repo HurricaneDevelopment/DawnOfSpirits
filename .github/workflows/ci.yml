@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  lint-and-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Függőségek telepítése
+        run: |
+          sudo apt-get update && sudo apt-get install -y python3-tk
+          pip install -r requirements.txt ruff
+      - name: Lint (ruff)
+        run: ruff check app tools rulebook --exit-zero
+      - name: Szintaxis- és import-ellenőrzés
+        run: |
+          python -m py_compile app/jatek/*.py app/*.py tools/*.py
+          xvfb-run -a python -c "
+          import sys; sys.path.insert(0, 'app/jatek')
+          import adat, motor, gep, hatasok, ablak
+          print('import OK')
+          "
+
+  build-smoke:
+    needs: lint-and-smoke
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Függőségek telepítése
+        run: pip install -r requirements.txt pyinstaller
+      - name: PyInstaller próba-build
+        run: pyinstaller packaging/dawn_of_spirits.spec --distpath packaging/dist --workpath packaging/build --noconfirm

@@ -1,0 +1,160 @@
+## Politika | flag | Mindig elérhető. Itt dől el, merre megy a Szovjetunió.
+A párt kongresszusa | – | Egyszer +3 💰. | 1
+VAGY
+  Sztálin útja | – | ☭ Kommunizmus (marad). Megnyílik a „Sztálin útja” ág. | 1
+  Kollektív biztonság | 4 💰 | ☭ Kommunizmus. Megnyílik a „Kollektív biztonság” ág. |
+  Trockij visszatér | 6 💰 | ☭ Kommunizmus, polgárháborúval. Megnyílik a „Világforradalom” ág. |
+  Bucharin útja | 4 💰 | 🕊️ Semlegesség. Megnyílik a „Békés építés” ág. |
+  Második orosz forradalom | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Második orosz forradalom” ág. |
+VÉGE
+
+## Sztálin útja | swords | Csak a „Sztálin útja” után. Ez történt a valóságban.
+Új alkotmány | – | +1 💰 félévente. | 12
+Nagy tisztogatás | – | 1937 júniusától 1938 végéig (18–36. kör) nem vehetsz harckocsit, de +2 💰 félévente. | 18
+A hadsereg tisztogatása | – | 1937 júniusától 1940 júliusáig (18–55. kör) a támadásod −1 az első csatakörben. | 18
+Halhin-gol | – | A keleti csapatok tapasztalata: 2 ingyen gyalogság Moszkvába. | 44
+Paktum Berlinnel | – | 1939 augusztusától 1941 júniusáig (44–66. kör) nincs háború Németországgal. | 44
+Téli háború | – | Hadüzenet Finnországnak. | 47
+Balti államok | – | Riga a tiéd harc nélkül. | 54
+Besszarábia | – | 1 ingyen gyalogság Odesszába. | 54
+Hadseregreform | – | Megszűnik a tisztogatás minden hátránya. | 55
+Nagy Honvédő Háború | – | Ha megtámadnak: 4 ingyen gyalogság Moszkvába. | 66
+Egy lépést se hátra! | – | Moszkvában, Leningrádban és Sztálingrádban a gyalogság védekezése 3. | 79
+Uránusz-hadművelet | – | Sztálingrád körül az első csatakörben +1 támadás. | 83
+Teheráni konferencia | – | Egyszer +6 💰. | 95
+Bagration | – | Ebben a körben a harckocsik 3-at léphetnek, és +1 a támadásuk. | 102
+Berlin felé | – | Berlin ellen +1 támadás. | 112
+
+## Kollektív biztonság | shield | Csak a „Kollektív biztonság” után. Összefogás a Nyugattal.
+Litvinov diplomáciája | 4 💰 | +2 💰 félévente. | 
+Nincs tisztogatás | 6 💰 | Nincs harckocsitilalom, és nincs tisztogatás. | 
+Népszövetség | 4 💰 | Ha valaki megtámad egy kis országot, hadat üzenhetsz neki. | 
+Francia–szovjet paktum | 4 💰 | Franciaország a szövetségesed. | 
+Csehszlovák szerződés | 4 💰 | Ha Németország megtámadja Csehszlovákiát, a te csapatodhoz áll. | 
+Prága védelme | 6 💰 | 2 ingyen gyalogság Prágába, ha ott háború van. | 
+VAGY
+  Lengyel átvonulás | 6 💰 | Dobj: 4–6 esetén átvonulhatsz Lengyelországon harc nélkül. | 
+  Román átvonulás | 6 💰 | Dobj: 4–6 esetén átvonulhatsz Románián harc nélkül. | 
+VÉGE
+Közös front | 6 💰 | A Szövetségesekhez tartozol már békeidőben. | 
+Közös hadvezetés | 6 💰 | A brit és francia egységekkel közös csatában mindenki támadása +1 az első körben. | 
+Béke Európában | 8 💰 | Solo győzelem: ha a játék végén (1945. május) Moszkva és Párizs is szövetséges. | 
+
+## Világforradalom | target | Csak a „Trockij visszatér” után. A kommunizmus terjesztése.
+Trockij hazatér | – | Dobj: 1–3 esetén 🔥 polgárháború: Sztálin hívei (☭, gép) Sztálingrádban fellázadnak. |
+Komintern | 4 💰 | Félévente dobj: 6-osra egy szomszédos kis ország a tiéd lesz. | 
+Spanyol önkéntesek | 4 💰 | 2 ingyen gyalogság Moszkvába. | 
+Északi követelések | – | 1939 szeptemberétől (45. kör) hadat üzenhetsz Finnországnak és a Balti államoknak. | 
+Vörös Hadsereg nyugatra | 6 💰 | 4 ingyen gyalogság a nyugati határra. | 
+VAGY
+  Forradalom Lengyelországban | 6 💰 | Dobj: 5–6 esetén Lengyelország a tiéd harc nélkül. | 
+  Forradalom Romániában | 6 💰 | Dobj: 5–6 esetén Románia a tiéd harc nélkül. | 
+VÉGE
+Balkáni testvérek | 6 💰 | Dobj Bulgáriáért és Jugoszláviáért: 6-os esetén csatlakozik. | 
+Európai forradalom | 8 💰 | Ha elfoglalsz egy fővárost, 2 ingyen gyalogság kerül oda. | 
+Ipari munkások | 4 💰 | Minden elfoglalt gyár +1 💰-t ad pluszban. | 
+Világ proletárjai | 8 💰 | Solo győzelem: ha a játék végén (1945. május) legalább 3 nagyhatalmi főváros a tiéd. | 
+
+## Békés építés | feather | Csak a „Bucharin útja” után. Lassabb ipar, de boldogabb ország.
+Új gazdaságpolitika | 4 💰 | +3 💰 félévente. | 
+Parasztok szabadsága | 4 💰 | Minden farmod +1 💰-t ad pluszban. | 
+Nincs tisztogatás | 4 💰 | Nincs harckocsitilalom. | 
+Kereskedelem nyugattal | 6 💰 | +2 💰 és +1 🛢️ félévente. | 
+Semlegesség | – | 1942 elejéig (73. kör) senki sem üzenhet hadat neked, és te sem. | 
+Önkéntes hadsereg | 6 💰 | 4 ingyen gyalogság Moszkvába. | 
+Erős védelem | 6 💰 | Ingyen erőd Minszkbe, Kijevbe és Leningrádba. | 
+Népi béke | 6 💰 | Solo győzelem: ha a játék végén (1945. május) minden kezdő területed a tiéd. | 
+
+## Második orosz forradalom | flame | Csak a „Második orosz forradalom” után. Felkelés a kommunista kormány ellen.
+Elégedetlenség a falvakban | 4 💰 | A kormány (gép) elveszít 3 💰-t. |
+Tisztek összeesküvése | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Leningrádban. |
+VAGY
+  Demokratikus Oroszország | – | A felkelők demokraták. 🗽 Demokrácia. |
+  A Romanovok visszatérése | – | A felkelők monarchisták (fehérek). 👑 Monarchia. |
+  Orosz Nemzeti Front | – | A felkelők fasiszták. ⚡ Fasizmus. |
+VÉGE
+Orosz polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Leningrád. A kormány (☭ kommunista, gép) fővárosa: Moszkva. |
+ÉS
+  Kozák lovasság | 4 💰 | 2 ingyen gyalogság Majkopba, saját területen 2-t léphetnek. |
+  Külföldi segítség | 4 💰 | Demokrataként vagy monarchistaként: a britek 2 gyalogságot küldenek Arhangelszkbe. Fasisztaként: Németország 2 harckocsit. |
+VÉGE
+Moszkva felé | 5 💰 | Moszkva ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Moszkva a tiéd: vége a polgárháborúnak, minden terület a tiéd, Moszkva újra a fővárosod. |
+VAGY
+  Orosz Köztársaság | 6 💰 | Csak demokrataként: +3 💰 bevételkor, a britek a szövetségeseid. |
+  Orosz Birodalom | 6 💰 | Csak monarchistaként: a fővárosodban +1 védekezés, és 4 ingyen gyalogság. |
+  Orosz Állam | 6 💰 | Csak fasisztaként: a fókuszok 1 💰-tal olcsóbbak, Németország a szövetségesed. |
+VÉGE
+Föld a parasztoknak | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+Új Oroszország | 6 💰 | Solo győzelem: a játék végén Moszkva és Leningrád a tiéd. |
+
+## Ipar · Ötéves tervek | building-factory-2 | Mindig elérhető.
+Második ötéves terv | 6 💰 | +3 💰 félévente. | 13
+Magnyitogorszki acél | 5 💰 | +2 💰 félévente. | 
+ÉS
+  Sztahanov-mozgalom | 4 💰 | +2 💰 félévente. | 
+  Villamosítás | 4 💰 | Minden gyárad 5 egységet tud letenni. | 
+VÉGE
+Kolhozok | 4 💰 | Minden farmod +1 💰-t ad pluszban. | 
+Kaukázusi olaj | 5 💰 | Baku +1 🛢️-t ad pluszban. | 
+Majkopi fúrótornyok | 4 💰 | Majkop +1 🛢️-t ad pluszban. | 
+Harmadik ötéves terv | 6 💰 | +3 💰 félévente. | 25
+VAGY
+  Nehézipar | 6 💰 | A harckocsi és a repülő 1 💰-tal olcsóbb. | 
+  Könnyűipar | 4 💰 | +3 💰 félévente. | 
+VÉGE
+Vasútépítés | 5 💰 | A gyalogság saját területen 2-t léphet. | 
+Urali gyárak | 6 💰 | Arhangelszk gyár lesz. | 
+Gyárak keletre | 4 💰 | Ha Harkovot elfoglalják, a gyára Sztálingrádba költözik. | 67
+Szibériai kincsek | 6 💰 | +3 💰 félévente. | 
+Sztálingrádi traktorgyár | 4 💰 | Sztálingrádban a harckocsi ára 3 💰 + 1 🛢️. | 
+Kölcsönbérlet északon | – | Ha Arhangelszk a tiéd: +2 💰 félévente. | 70
+Kölcsönbérlet Perzsián át | – | Ha Baku a tiéd: +2 💰 és +1 🛢️ félévente. | 70
+
+## Vörös Hadsereg | tank | Mindig elérhető.
+A hadsereg bővítése | 4 💰 | 4 ingyen gyalogság. | 
+VAGY
+  Mélységi hadművelet | 6 💰 | A harckocsik támadása 4 az első csatakörben. | 
+  Tömeges támadás | 6 💰 | Ha legalább 5 egységgel támadsz, a gyalogság támadása 2. | 
+VÉGE
+T-34 | 6 💰 | A harckocsi ára 3 💰 + 1 🛢️. | 
+KV-1 | 5 💰 | A harckocsik védekezése 3. | 
+Katyusa | 5 💰 | A gyalogság támadása 2 minden csata első körében. | 
+Gárdaegységek | 6 💰 | 2 ingyen gyalogság, amelyek támadása 2 (jelöld meg őket). | 
+ÉS
+  Partizánok | 4 💰 | A megszállt szovjet területeken félévente dobj: 6-osra az ellenség veszít ott 1 egységet. | 
+  Szibériai hadosztályok | 6 💰 | 4 ingyen gyalogság Moszkvába. | 71
+VÉGE
+Téli harc | 4 💰 | Télen a támadásod +1 (ha nincs rajtad téli büntetés). | 
+Városi harc | 5 💰 | Városokban (⭐) az első csatakörben a gyalogság védekezése 4. | 
+IS-2 harckocsi | 6 💰 | A harckocsik támadása 4, ha erőd ellen támadnak. | 
+Hatalmas tartalékok | 6 💰 | Félévente 1 ingyen gyalogság Moszkvába. | 
+Berlini offenzíva | 8 💰 | 1944 júniusa (102. kör) után a támadásod +1 az első csatakörben. | 
+
+## Vörös légierő | plane | Mindig elérhető.
+Légierő bővítése | 4 💰 | 1 ingyen repülő. | 
+Il-2 csatarepülő | 5 💰 | A repülők támadása 4 harckocsi ellen. | 
+VAGY
+  Jak vadászok | 5 💰 | A repülők védekezése 3. | 
+  Pe-2 bombázók | 5 💰 | A repülők támadása 4 minden csata első körében. | 
+VÉGE
+Éjszakai boszorkányok | 4 💰 | Női pilóták éjszakai bevetései: a repülőd után dobj, 6-osra az ellenség még 1 egységet veszít. | 
+La-5 vadászok | 6 💰 | Saját területen a repülőid védekezése 3. | 
+Légi fölény | 8 💰 | 1943 januárja (85. kör) után az ellenséges repülők támadása 2 ellened. | 
+
+## Vörös flotta | anchor | Mindig elérhető.
+Flottabővítés | 4 💰 | 1 ingyen romboló. | 
+VAGY
+  Nagy flotta | 8 💰 | 1 ingyen csatahajó a Balti-tengerre. | 
+  Partvédelem | 4 💰 | Ingyen erőd Leningrádba és Szevasztopolba. | 
+VÉGE
+Balti flotta | 4 💰 | A Balti-tengeren a hajóid védekezése +1. | 
+Fekete-tengeri flotta | 4 💰 | A Fekete-tengeren a hajóid védekezése +1. | 
+Északi flotta | 5 💰 | A Barents-tengeren a konvojok védelme: +1 💰 félévente. | 
+Tengeralattjárók | 5 💰 | A tengeralattjáró ára 3 💰. | 
+
+## Diplomácia | users | Mindig elérhető.
+Mongol barátság | 4 💰 | 1 ingyen gyalogság Bakuba. | 
+Japán semlegesség | – | A keleten nincs háború: 4 ingyen gyalogság Moszkvába. | 64
+Atlanti charta | – | Nagy-Britannia a szövetségesed. | 68
+Jaltai konferencia | – | Egyszer +8 💰. | 110

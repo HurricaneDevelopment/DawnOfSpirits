@@ -1,0 +1,175 @@
+## Politika | flag | Mindig elérhető. Itt dől el, hogyan felel Nagy-Britannia.
+Királyi koronázás | – | Egyszer +3 💰. | 17
+VAGY
+  Megbékéléstől a harcig | – | 🗽 Demokrácia (marad). Megnyílik a „Chamberlaintől Churchillig” ág. | 17
+  Korai fegyverkezés | 4 💰 | 🗽 Demokrácia. Megnyílik a „Korai fegyverkezés” ág. |
+  Birodalom mindenekelőtt | 4 💰 | 🕊️ Semlegesség. Megnyílik a „Birodalom mindenekelőtt” ág. |
+  A király marad | 6 💰 | 👑 Monarchia. Megnyílik „A király marad” ág. |
+  Brit Unió | 6 💰 | ⚡ Fasizmus. Megnyílik a „Brit Unió” ág. |
+  Általános sztrájk | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Brit forradalom” ág. |
+VÉGE
+
+## Chamberlaintől Churchillig | swords | Csak a „Megbékéléstől a harcig” után. Ez történt a valóságban.
+Megbékélés | – | Ha Németország terjeszkedik, nem teszel semmit. +2 💰 félévente a békéért. | 18
+Müncheni egyezmény | – | Egyszer +4 💰. | 33
+Garancia Lengyelországnak | – | Ha valaki megtámadja Lengyelországot, hadat üzensz neki. | 39
+Hadüzenet | – | Háború Németországgal. A „megbékélés” bónusza megszűnik. | 45
+Expedíciós haderő | – | 2 ingyen gyalogság Párizsba. | 45
+Dunkerque | – | Ha Párizs elesik: a Franciaországban lévő brit egységeid hazatérnek Londonba. | 54
+Churchill | – | London védői +1 védekezést kapnak az első csatakörben. | 53
+Angliai csata | – | Londonban és Skóciában a repülők védekezése 3. | 55
+Rombolók bázisokért | – | 2 ingyen romboló az Észak-Atlantira (Amerikától). | 57
+Atlanti charta | – | A Szovjetunió a szövetségesed. | 68
+El Alamein | – | 2 ingyen harckocsi Egyiptomba. Egyiptomból +1 támadás. | 82
+Fáklya-hadművelet | – | 3 ingyen gyalogság és 1 szállító a Nyugat-Mediterránra. | 83
+Husky-hadművelet | – | Szicília ellen +1 támadás az első csatakörben. | 91
+Overlord · D-nap | – | 4 ingyen gyalogság, 2 harckocsi és 2 szállító a La Manche-ra. | 102
+Market Garden | – | Amszterdam és a Ruhr ellen +1 támadás. | 105
+
+## Korai fegyverkezés | shield | Csak a „Korai fegyverkezés” után. Mi lett volna, ha nem engednek Hitlernek?
+Szigorú vezetés | 5 💰 | 2 ingyen repülő Londonba. | 
+Ultimátum | – | Ha Németország elfoglal egy kis országot, azonnal hadat üzenhetsz neki. | 
+Gyors újrafegyverkezés | 6 💰 | +3 💰 félévente. | 
+Szövetség Moszkvával | 6 💰 | A Szovjetunió a szövetségesed, nincs német–szovjet paktum. | 
+VAGY
+  Csehszlovákia védelme | 6 💰 | Ha Németország megtámadja Csehszlovákiát, a te csapatodhoz áll. | 
+  Lengyelország felfegyverzése | 6 💰 | 2 ingyen gyalogság Varsóba (lengyel egység). | 
+VÉGE
+Korai partraszállás | 6 💰 | 1 ingyen szállítóhajó és 2 gyalogság a La Manche-ra. | 
+Rajnai offenzíva | 6 💰 | A Ruhr ellen +1 támadás az első csatakörben. | 
+Gyors győzelem | 8 💰 | Solo győzelem: ha Berlin 1943 végéig (96. kör) elesik. | 
+
+## Birodalom mindenekelőtt | feather | Csak a „Birodalom mindenekelőtt” után. A gyarmatok fontosabbak Európánál.
+Birodalmi védelem | 4 💰 | Ingyen erőd Egyiptomba és Gibraltárba. | 
+Elszigetelődés | – | Csak akkor harcolsz, ha megtámadnak. | 
+Közel-keleti olaj | 6 💰 | A Közel-Kelet +1 🛢️-t ad pluszban. | 
+Indiai hadsereg | 6 💰 | 3 ingyen gyalogság Egyiptomba. | 
+VAGY
+  Szuezi erőd | 6 💰 | Egyiptomban a gyalogság védekezése 3. | 
+  Máltai bázis | 6 💰 | A Közép-Mediterránon a hajóid védekezése +1. | 
+VÉGE
+Birodalmi vámunió | 6 💰 | +3 💰 félévente. | 
+Afrikai hadsereg | 6 💰 | 2 ingyen gyalogság Egyiptomba. | 
+Birodalmi béke | 6 💰 | Solo győzelem: ha a játék végén (1945. május) London, Egyiptom és Gibraltár a tiéd. | 
+
+## A király marad | crown | Csak „A király marad” után. Mi lett volna, ha VIII. Edward 1936-ban nem mond le?
+Alkotmányos válság | – | Dobj: 1–2 esetén 🔥 polgárháború: a parlament hívei (🗽, gép) Skóciában fellázadnak. |
+Királyi kormány | 6 💰 | +2 💰 bevételkor. |
+Királyi gárda | 5 💰 | 3 ingyen gyalogság Londonba, védekezésük 3 (jelöld meg őket). |
+VAGY
+  Barátság Berlinnel | 4 💰 | Németország nem támad meg, amíg te sem őt. |
+  Birodalmi szövetség | 4 💰 | Franciaország a szövetségesed. |
+VÉGE
+Birodalmi flotta | 8 💰 | 1 ingyen csatahajó az Északi-tengerre. |
+Korona és birodalom | 6 💰 | Solo győzelem: a játék végén London, Egyiptom és Gibraltár a tiéd. |
+
+## Brit Unió | flame | Csak a „Brit Unió” után. Mosley feketeingesei átveszik a hatalmat.
+Feketeingesek | 4 💰 | Dobj: 1–3 esetén 🔥 polgárháború: a demokraták (🗽, gép) Skóciában fellázadnak. |
+Cable Street | – | Ha nincs polgárháború: egyszer +1 💰 (a rend helyreáll, nő a bizalom). |
+Új kormány | 6 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+VAGY
+  Tengely-barátság | 4 💰 | Németország és Olaszország sosem támad meg. |
+  Birodalmi hadsereg | 6 💰 | 3 ingyen gyalogság Egyiptomba. |
+VÉGE
+Európai rend | 6 💰 | Hadat üzenhetsz Franciaországnak, és Párizs ellen +1 a támadásod. |
+Új Britannia | 6 💰 | Solo győzelem: a játék végén London és Párizs a tiéd. |
+
+## Brit forradalom | flame | Csak az „Általános sztrájk” után. A munkások fellázadnak a kormány ellen.
+Sztrájk a dokkokban | 4 💰 | A kormány (gép) elveszít 3 💰-t. |
+Vörös Clydeside | – | 🔥 Kitör a polgárháború. A te fővárosod: Skócia. A kormány (🗽 demokrata, gép) fővárosa: London. ☭ Kommunizmus. |
+ÉS
+  Dokkmunkások | 4 💰 | 1 ingyen szállítóhajó Skócia mellé. |
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 3 gyalogságot küld Skóciába. |
+VÉGE
+London felé | 5 💰 | London ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha London a tiéd: vége a polgárháborúnak, minden terület a tiéd, London újra a fővárosod. |
+Brit Szocialista Köztársaság | 6 💰 | A gyalogság ára 1 💰. A Szovjetunió a szövetségesed. |
+Vörös flotta | 6 💰 | 2 ingyen romboló. |
+Munkások Britanniája | 6 💰 | Solo győzelem: a játék végén London a tiéd, és megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Újrafegyverkezés | 6 💰 | +3 💰 félévente. | 14
+Árnyékgyárak | 6 💰 | Skócia gyár lesz. | 
+ÉS
+  Skót hajógyárak | 5 💰 | Minden hajó 1 💰-tal olcsóbb. | 
+  Birodalmi kereskedelem | 5 💰 | +2 💰 és +1 🛢️ félévente. | 
+VÉGE
+Perzsa olaj | 5 💰 | A Közel-Kelet +1 🛢️-t ad pluszban. | 
+VAGY
+  Háborús költségvetés | 4 💰 | +3 💰 félévente. | 
+  Nemzeti kölcsön | – | Egyszer +12 💰, de utána −1 💰 félévente. | 
+VÉGE
+Hadiipari minisztérium | 6 💰 | Minden gyárad 5 egységet tud letenni. | 
+Nők a gyárakban | 4 💰 | +2 💰 félévente. | 
+Jegyrendszer | 4 💰 | A konvojvadászat ellened csak 1 💰-t visz el tengeralattjárónként. | 
+Kanadai segítség | 5 💰 | +2 💰 félévente. | 
+Ausztrál gabona | 4 💰 | +1 💰 félévente. | 
+Indiai ipar | 6 💰 | +2 💰 és 1 ingyen gyalogság Egyiptomba. | 
+Kölcsönbérlet | – | +4 💰 félévente, a szovjetek +3 💰 +1 🛢️. | 63
+Amerikai hadiipar | – | +4 💰 félévente. | 73
+
+## Hadsereg | tank | Mindig elérhető.
+Területi hadsereg | 4 💰 | 3 ingyen gyalogság Londonba. | 
+Matilda harckocsi | 5 💰 | A harckocsik védekezése 3. | 
+VAGY
+  Gépesítés | 6 💰 | A gyalogság saját területen 2-t léphet. | 
+  Kommandósok | 5 💰 | Partraszálláskor a gyalogság támadása 2 az első körben. | 
+VÉGE
+Sivatagi patkányok | 5 💰 | Afrikában a harckocsik 3-at léphetnek. | 
+SAS különleges egység | 4 💰 | Egyszer egy ellenséges afrikai területen dobj: 4–6 esetén ott 1 egység elpusztul. | 
+Gurkha ezredek | 5 💰 | 2 ingyen gyalogság, amelyek támadása 2 (jelöld meg őket). | 
+Lengyel menekült hadsereg | 4 💰 | Ha Varsó elesett: 2 ingyen gyalogság Londonba. | 
+Partraszállási doktrína | 6 💰 | Partraszálláskor a csatahajók kétszer lőhetnek a partra. | 
+Cromwell harckocsi | 6 💰 | A harckocsi ára 3 💰 + 1 🛢️. | 
+
+## Királyi Légierő | plane | Mindig elérhető.
+A RAF bővítése | 4 💰 | 1 ingyen repülő Londonba. | 
+Hurricane | 5 💰 | A repülők védekezése 3. | 
+VAGY
+  Spitfire | 6 💰 | Londonban és Skóciában a repülők védekezése 3. | 
+  Bombázóparancsnokság | 6 💰 | Ha a repülőd a köröd végén ellenséges gyár mellett van, a gazdája 1 💰-t veszít. | 
+VÉGE
+Radarlánc | 4 💰 | Saját területen ellened az első csatakörben a repülők támadása 2. | 
+Partvédelmi parancsnokság | 5 💰 | A repülőid tengeren a tengeralattjárók ellen 4-gyel támadnak. | 
+Lancaster | 6 💰 | A bombázás 2 💰-t visz el gyáranként. | 
+Éjszakai vadászok | 4 💰 | A bombázás ellened nem vesz el pénzt. | 
+Mosquito | 6 💰 | A repülők 4-et léphetnek. | 
+Légi fölény | 8 💰 | 1943 januárja (85. kör) után az ellenséges repülők támadása 2 ellened. | 
+
+## Királyi Haditengerészet | anchor | Mindig elérhető.
+Flottaprogram | 4 💰 | 1 ingyen romboló. | 
+VAGY
+  Új csatahajók | 8 💰 | 1 ingyen csatahajó az Északi-tengerre. | 
+  Repülőgép-hordozók | 8 💰 | 1 repülőd tengeren is landolhat egy saját hajó mellett. | 
+VÉGE
+Konvojrendszer | 4 💰 | A konvojvadászat ellened csak 1 💰-t visz el, ha van romboló az adott tengeren. | 
+ASDIC szonár | 5 💰 | A rombolóid támadása 3 tengeralattjárók ellen. | 
+Az Enigma feltörése | 6 💰 | Az ellenséges tengeralattjárók nem bújhatnak el sehol. | 
+Tarantói támadás | 5 💰 | Egyszer: az olasz flotta elveszít 1 hajót (te választod). | 
+A Bismarck üldözése | 5 💰 | Az Észak-Atlantin a hajóid támadása +1. | 
+Sarkvidéki konvojok | 4 💰 | Ha Arhangelszk szovjet: a szovjetek +2 💰-t kapnak félévente. | 
+Mulberry kikötők | 6 💰 | Partraszálláskor a szállítóhajó 3 egységet vihet. | 
+
+## Diplomácia | users | Mindig elérhető.
+Portugál szövetség | 4 💰 | Az Azori-szigetek: a konvojvadászat ellened 1 💰-tal kevesebbet visz el. | 
+Görög garancia | 4 💰 | 1 ingyen gyalogság Athénba, ha Görögországot megtámadják. | 
+Török barátság | 4 💰 | Törökország sosem csatlakozik a Tengelyhez. | 
+ÉS
+  Szabad Franciaország | – | Ha Párizs elesik: 2 ingyen francia gyalogság Londonba (a te irányításod alatt). | 
+  Lengyel kormány Londonban | – | Ha Varsó elesik: egyszer +3 💰. | 
+VÉGE
+Norvég király Londonban | 4 💰 | Ha Oslo elesik: 1 ingyen romboló (a norvég flotta). | 
+Holland királynő | 4 💰 | Ha Amszterdam elesik: +1 🛢️ félévente (holland gyarmati olaj). | 
+Közeledés Amerikához | – | +2 💰 félévente. | 57
+Casablancai konferencia | – | Egyszer +6 💰. | 85
+Potsdami konferencia | – | Egyszer +6 💰. | 113
+
+## Hírszerzés | radar | Mindig elérhető.
+Bletchley Park | 5 💰 | Minden kör elején megnézheted, mit vett a Tengely. | 
+Kettős ügynökök | 5 💰 | Egyszer: egy kör erejéig az ellenség nem mozgathat egységet a La Manche melletti területekre. | 
+VAGY
+  Ellenállás támogatása | 5 💰 | A megszállt francia, belga és holland területeken félévente dobj: 6-osra az ellenség veszít ott 1 egységet. | 
+  Szabotázs Norvégiában | 5 💰 | Ha Narvik német: Németország 2 💰-t veszít félévente (nehézvíz és vasérc). | 
+VÉGE
+Fantomhadsereg | 6 💰 | A D-nap előtti hónapban az ellenség nem erősítheti meg Brestet és Amszterdamot. | 
+Rádiófelderítés | 4 💰 | Az ellenséges tengeralattjárók nem bújhatnak el az Észak-Atlantin. | 

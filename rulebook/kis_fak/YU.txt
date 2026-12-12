@@ -1,0 +1,150 @@
+## Politika | flag | Mindig elérhető. Jugoszlávia döntése.
+Pál régens | – | Egyszer +2 💰. | 1
+VAGY
+  A puccs útja | – | Megnyílik a „Dac” ág. | 1
+  Tengely-barátság | 4 💰 | Megnyílik a „Megegyezés” ág. |
+  Balkáni szövetség | 4 💰 | Megnyílik a „Balkán” ág. |
+  Kommunista felkelés | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Jugoszláv polgárháború” ág. |
+VÉGE
+
+## Dac | swords | Csak „A puccs útja” után. Ez történt a valóságban.
+Háromhatalmi egyezmény aláírása | – | Egyszer +2 💰. | 63
+Belgrádi puccs | – | Kilépsz a Tengelyből. Németország megtámad. | 63
+Hadsereg a hegyekben | – | 2 ingyen gyalogság Belgrádba. | 64
+ÉS
+  Dinári erődök | 4 💰 | Ingyen erőd Belgrádba. |
+  Hegyi hadviselés | 4 💰 | A gyalogság védekezése 3. |
+VÉGE
+Partizánok | – | Ha Belgrád elesik: félévente dobj, 5–6 esetén 1 partizán (semleges gyalogság) megjelenik Belgrádban. | 64
+Csetnik ellenállás | 4 💰 | Ha megszállnak: félévente dobj, 6-osra az ellenség veszít 1 egységet. |
+Tito felszabadító hadserege | – | Ha szovjet egység áll Belgrád mellett: Belgrád ellen +1 támadás. | 105
+Montenegrói felkelés | 4 💰 | 2 ingyen gyalogság. |
+Horvát usztasa-ellenállás | 4 💰 | Félévente dobj: 6-osra az ellenség veszít 1 egységet a megszállt területeken. |
+Angol-amerikai segélyek | 4 💰 | +2 💰 félévente. |
+Partizán-légió | 5 💰 | 2 ingyen gyalogság, támadásuk 2 (jelöld meg őket). |
+Felszabadulás | 6 💰 | Solo győzelem: a játék végén Belgrád felszabadult vagy a tiéd. |
+
+## Megegyezés | users | Csak a „Tengely-barátság” után. Mi lett volna, ha nincs puccs?
+Paktum Berlinnel | – | Németország nem támad meg. |
+Szalonikiig | 6 💰 | Athén ellen +1 támadás. |
+Kereskedelem | 4 💰 | +2 💰 félévente. |
+VAGY
+  Magyar barátság | 4 💰 | Magyarország sosem támad meg. |
+  Bolgár barátság | 4 💰 | Bulgária sosem támad meg. |
+VÉGE
+Rézbánya-szerződés | 4 💰 | +2 💰 félévente Németországnak eladott rézért. |
+Semleges kereskedelem | 4 💰 | +1 💰 félévente. |
+Vasúti egyezmény | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Királyi béke | 6 💰 | Solo győzelem: a játék végén Belgrád a tiéd. |
+
+## Balkán | shield | Csak a „Balkáni szövetség” után.
+Balkáni antant | 4 💰 | Görögország és Törökország a szövetségesed. |
+Brit segítség | 4 💰 | Ha megtámadnak, a britek 2 gyalogságot küldhetnek Athénba ingyen. |
+Közös front | 6 💰 | Görögország és Bulgária egységei melletted védekeznek. |
+VAGY
+  Horvát egység | 4 💰 | A fővárosodban a gyalogság védekezése 3. |
+  Szerb hadsereg | 4 💰 | 2 ingyen gyalogság. |
+VÉGE
+Macedón hadosztály | 4 💰 | 2 ingyen gyalogság. |
+Balkáni légierő-egyezmény | 5 💰 | 1 ingyen repülő. |
+Balkáni béke | 6 💰 | Solo győzelem: a játék végén Belgrád és Athén szövetséges. |
+
+## Jugoszláv polgárháború | flame | Csak a „Kommunista felkelés” után. Tito partizánjai fegyvert fognak a monarchia ellen.
+Partizán-toborzás | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz. |
+Hegyi gerillák | – | A kormány (gép) elveszít 3 💰-t. |
+Jugoszláv polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Belgrád (partizán zóna). A kormány (👑 monarchia, gép) fővárosa marad a régi. ☭ Kommunizmus. |
+ÉS
+  Szovjet önkéntesek | 4 💰 | A Szovjetunió 2 gyalogságot küld. |
+  Hegyvidéki hadviselés | 4 💰 | A gyalogság védekezése 3. |
+VÉGE
+Győzelem a polgárháborúban | – | Ha a kormány fővárosa a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+AVNOJ-gyűlés | 4 💰 | +2 💰 félévente. |
+Negyedik offenzíva túlélése | 4 💰 | A gyalogság védekezése 3 a hegyekben. |
+Jugoszláv Népköztársaság | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Bori rézbánya | 5 💰 | +2 💰 félévente. |
+Szlavón gabona | 4 💰 | Belgrád farmja +1 💰-t ad pluszban. |
+ÉS
+  Boszniai vasérc | 4 💰 | A harckocsi 1 💰-tal olcsóbb. |
+  Montenegrói bauxit | 4 💰 | +1 💰 félévente. |
+VÉGE
+Belgrádi hadiipar | 5 💰 | A gyárad 1 egységgel többet tud letenni. |
+Adriai hajógyár | 4 💰 | A fővárosod kikötő lesz. |
+VAGY
+  Zastava fegyvergyár | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+  Szlovén textilipar | 4 💰 | +1 💰 félévente. |
+VÉGE
+Krajinai erdészet | 4 💰 | +1 💰 félévente. |
+Vajdasági gabona | 4 💰 | +1 💰 félévente. |
+Zenicai acélművek | 5 💰 | A harckocsi 1 💰-tal olcsóbb. |
+Niši lőszergyár | 4 💰 | Az erőd ára 2 💰. |
+Skopjei bányászat | 4 💰 | +1 💰 félévente. |
+Közlekedési reform | 4 💰 | A gyalogság saját területen 2-t léphet. |
+
+## Hadsereg | tank | Mindig elérhető.
+Királyi hadsereg | 4 💰 | 2 ingyen gyalogság. |
+Hegyi harc | 4 💰 | Belgrádban a gyalogság védekezése 3. |
+VAGY
+  Páncélos iskola | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Határőrség | 4 💰 | 2 ingyen gyalogság. |
+Gerilla-kiképzés | 4 💰 | A megszállt saját területeken félévente dobj: 6-osra az ellenség veszít 1 egységet. |
+Kiképzőtáborok | 4 💰 | 2 ingyen gyalogság. |
+ÉS
+  Dinári hadosztály | 4 💰 | 2 ingyen gyalogság. |
+  Hegyi tüzérség | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Páncéltörő egységek | 4 💰 | A harckocsik elleni védekezésed 3. |
+Tartalékos zászlóaljak | 4 💰 | 2 ingyen gyalogság. |
+Belgrádi erőd | 4 💰 | Ingyen erőd a fővárosodba. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Felderítő osztag | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Belgrádi helyőrség | 4 💰 | 2 ingyen gyalogság. |
+Hegyi lövészezred | 4 💰 | A gyalogság védekezése 3 saját területen. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Vadászgépek | 5 💰 | A repülők védekezése 3. |
+  Bombázók | 5 💰 | A repülők támadása 4 az első csatakörben. |
+VÉGE
+Légvédelem | 4 💰 | A fővárosod ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+VAGY
+  Messerschmitt-licenc | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+  Felderítő század | 4 💰 | A repülők 4-et léphetnek. |
+VÉGE
+Zagrebi repülőgépgyár | 4 💰 | 1 ingyen repülő. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Adriai flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+  Partvédő flotta | 5 💰 | A romboló ára 3 💰. |
+VÉGE
+Dalmát flottatámaszpont | 4 💰 | Az Adrián (Közép-Mediterrán) a hajóid védekezése +1. |
+VAGY
+  Tengeralattjáró-flottilla | 5 💰 | 1 ingyen tengeralattjáró. |
+  Torpedónaszádok | 4 💰 | A romboló ára 3 💰. |
+VÉGE
+Kotori flottabázis | 4 💰 | Minden hajó 1 💰-tal olcsóbb. |
+Partvédelmi tüzérség | 4 💰 | A fővárosod melletti tengeren a hajóid védekezése +1. |
+
+## Diplomácia | users | Mindig elérhető.
+Horvát–szerb feszültség | – | Egyszer +1 💰 (megegyezés, nyugalom). |
+Olasz határviták | – | Egyszer +1 💰. |
+ÉS
+  Brit kölcsön | 4 💰 | Egyszer +3 💰. |
+  Francia kapcsolatok | 4 💰 | Franciaország a szövetségesed. |
+VÉGE
+Balkáni egység | 4 💰 | +2 💰 félévente. |
+VAGY
+  Szovjet kapcsolatok | 4 💰 | A Szovjetunió sosem támad meg. |
+  Amerikai diaszpóra | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Magyar–jugoszláv barátsági szerződés | 4 💰 | Magyarország sosem támad meg. |
+Vatikáni közvetítés | 4 💰 | Egyszer +2 💰. |
+Török szerződés | 4 💰 | Törökország sosem támad meg. |
+Olasz megnemtámadási egyezmény | 4 💰 | Olaszország nem támad meg, amíg te sem őt. |

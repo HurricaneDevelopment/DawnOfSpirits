@@ -1,0 +1,148 @@
+## Politika | flag | Mindig elérhető. Dánia útja.
+X. Keresztély király | – | Egyszer +2 💰. | 1
+VAGY
+  Csendes semlegesség | – | Megnyílik a „Csend” ág. | 1
+  Skandináv védelem | 4 💰 | Megnyílik az „Észak” ág. |
+  Brit barátság | 4 💰 | Megnyílik a „Szövetség” ág. |
+  DNSAP-puccs | 6 💰 | 🔥 Polgárháború lesz! Megnyílik a „Dán polgárháború” ág. |
+VÉGE
+
+## Csend | swords | Csak a „Csendes semlegesség” után. Ez történt a valóságban.
+Stauning-kormány | – | +1 💰 félévente. | 1
+Leszerelési politika | – | Egyszer +2 💰. | 5
+Megnemtámadási szerződés | – | Egyszer +1 💰. | 42
+Megszállás egy nap alatt | – | Németország harc nélkül megszáll. | 52
+Mintaprotektorátus | – | Ha megszálltak: Németország +1 💰-t kap félévente (dán élelem). | 53
+Izland és Feröer | – | Ha megszálltak: a britek egyszer +2 💰-t kapnak (az északi bázisok). | 53
+VAGY
+  Együttműködés | – | Ha megszálltak: egyszer +2 💰. | 60
+  Augusztusi lázadás | – | Ha megszálltak: Németország veszít 1 egységet Koppenhágában. | 92
+VÉGE
+Zsidók menekítése | – | Egyszer +2 💰 (nemzetközi elismerés). | 93
+Dán ellenállás | – | Ha megszálltak: félévente dobj, 6-os esetén ott 1 ellenséges egység elpusztul. | 93
+Felszabadulás | – | Ha Németország kapitulál: újra független leszel. | 113
+
+## Észak | users | Csak a „Skandináv védelem” után.
+Svéd–norvég szövetség | 4 💰 | Svédország és Norvégia a szövetségesed. |
+Jütlandi erőd | 6 💰 | Ingyen erőd Koppenhágába. |
+Mozgósítás | 4 💰 | 2 ingyen gyalogság Koppenhágába. |
+VAGY
+  Közös északi flotta | 5 💰 | 1 ingyen romboló az Északi-tengerre. |
+  Finn barátság | 4 💰 | Finnország a szövetségesed. |
+VÉGE
+Északi kereskedelem | 4 💰 | +2 💰 félévente. |
+Dán béke | 6 💰 | Solo győzelem: a játék végén Koppenhága a tiéd. |
+
+## Szövetség | users | Csak a „Brit barátság” után.
+Brit garancia | 4 💰 | Nagy-Britannia hadat üzen annak, aki megtámad. |
+Brit flotta Koppenhágában | 5 💰 | Brit hajók békeidőben is állhatnak az Északi-tengeren melletted. |
+Dán bacon Angliának | 4 💰 | +2 💰 félévente, a britek +1 💰-t kapnak. |
+Feröeri bázis | 4 💰 | A britek 1 ingyen rombolót kapnak az Észak-Atlantin. |
+Szövetséges béke | 6 💰 | Solo győzelem: a játék végén Koppenhága a tiéd, és szövetséges vagy. |
+
+## Dán polgárháború | flame | Csak a „DNSAP-puccs” után. A dán nácik fellázadnak Jütlandban.
+DNSAP-rohamosztagok | 4 💰 | A polgárháború kezdetén 3 ingyen gyalogságod lesz Jütlandban. |
+Parasztmozgalom | – | A kormány (gép) elveszít 2 💰-t. |
+Dán polgárháború | – | 🔥 Kitör a polgárháború. A te fővárosod: Jütland (Aarhus). A kormány (👑 alkotmányos, gép) fővárosa: Koppenhága. ⚡ Fasizmus. |
+ÉS
+  Német fegyverek | 4 💰 | Németország 1 harckocsit küld Jütlandba. |
+  Schalburg-hadtest | 4 💰 | A gyalogság ára 1 💰. |
+VÉGE
+Koppenhága felé | 5 💰 | Koppenhága ellen +1 támadás az első csatakörben. |
+Győzelem a polgárháborúban | – | Ha Koppenhága a tiéd: vége a polgárháborúnak, minden terület a tiéd. |
+Nemzeti Dánia | 6 💰 | Solo győzelem: a játék végén megnyerted a polgárháborút. |
+
+## Ipar | building-factory-2 | Mindig elérhető.
+Dán mezőgazdaság | 4 💰 | +2 💰 félévente. |
+Koppenhágai kikötő | 4 💰 | Koppenhága kikötő lesz. |
+ÉS
+  Burmeister & Wain hajógyár | 5 💰 | Minden hajó 1 💰-tal olcsóbb. |
+  Vajexport | 4 💰 | +1 💰 félévente. |
+VÉGE
+Madsen-fegyvergyár | 5 💰 | A gyalogság 1 💰-tal olcsóbb (legalább 1 💰). |
+VAGY
+  Hadigazdaság | 5 💰 | A fővárosod 1 egységgel többet tud letenni. |
+  Szövetkezetek | 4 💰 | Minden farmod +1 💰-t ad pluszban. |
+VÉGE
+Halászflotta | 4 💰 | +1 💰 félévente. |
+Cementgyárak | 4 💰 | +1 💰 félévente. |
+Dán vasút | 4 💰 | A gyalogság saját területen 2-t léphet. |
+Grönlandi kriolit | 4 💰 | +1 💰 félévente. |
+Sörfőzdék | 4 💰 | +1 💰 félévente. |
+Gépgyárak | 4 💰 | +1 💰 félévente. |
+
+## Hadsereg | tank | Mindig elérhető.
+Királyi testőrség | 4 💰 | 2 ingyen gyalogság. |
+Jütlandi védelem | 4 💰 | A gyalogság védekezése 3 Koppenhágában. |
+VAGY
+  Páncélautók | 5 💰 | 1 ingyen harckocsi. |
+  Tüzérségi reform | 4 💰 | A gyalogság támadása 2 az első csatakörben. |
+VÉGE
+Határőrség | 4 💰 | 2 ingyen gyalogság. |
+Kerékpáros zászlóaljak | 4 💰 | A gyalogság saját területen 2-t léphet. |
+ÉS
+  Páncéltörő ágyúk | 4 💰 | A harckocsik elleni védekezésed 3. |
+  Partvédelem | 5 💰 | Ingyen erőd Koppenhágába. |
+VÉGE
+Tartalékosok | 4 💰 | 2 ingyen gyalogság. |
+Katonai akadémia | 4 💰 | 2 ingyen gyalogság. |
+Gerilla-kiképzés | 4 💰 | Megszálláskor félévente dobj: 6-osra az ellenség veszít 1 egységet. |
+
+## Légierő | plane | Mindig elérhető.
+Légierő megalapítása | 4 💰 | 1 ingyen repülő. |
+Légvédelem | 4 💰 | Koppenhága ellen az ellenséges repülők támadása 2. |
+Pilótaképzés | 4 💰 | 1 ingyen repülő. |
+Fokker-licenc | 5 💰 | A repülő 1 💰-tal olcsóbb. |
+
+## Haditengerészet | anchor | Mindig elérhető.
+Dán flotta | 4 💰 | 1 ingyen romboló. |
+VAGY
+  Tengeralattjárók | 5 💰 | 1 ingyen tengeralattjáró. |
+  Partvédő hajók | 5 💰 | A romboló ára 3 💰. |
+VÉGE
+Öresund-aknazár | 4 💰 | Az Északi- és a Balti-tenger között ellenséges hajó nem haladhat át, amíg Koppenhága a tiéd. |
+Flottaelsüllyesztés | – | Ha Koppenhága elesik: a hajóid elsüllyednek, nem kerülnek az ellenséghez. |
+
+## Diplomácia | users | Mindig elérhető.
+Svéd kereskedelem | 4 💰 | +1 💰 félévente. |
+Brit kereskedelem | 4 💰 | +1 💰 félévente. |
+ÉS
+  Izlandi unió | 4 💰 | Egyszer +2 💰. |
+  Amerikai dánok | 4 💰 | Egyszer +3 💰. |
+VÉGE
+Schleswigi kérdés | – | Egyszer +1 💰. |
+Norvég barátság | 4 💰 | Norvégia sosem támad meg. |
+Népszövetségi tagság | 4 💰 | Egyszer +2 💰. |
+Vatikáni kapcsolatok | 4 💰 | Egyszer +2 💰. |
+
+## Belpolitika | building-bank | Mindig elérhető. Rend és összefogás otthon.
+Nemzeti egység | 4 💰 | A fókuszok 1 💰-tal olcsóbbak. |
+Iskolareform | 4 💰 | +1 💰 félévente. |
+ÉS
+  Rádióadások | 4 💰 | Egyszer +2 💰. |
+  Népjóléti program | 4 💰 | +1 💰 félévente. |
+VÉGE
+Választási reform | 4 💰 | Egyszer +2 💰. |
+VAGY
+  Erős rendőrség | 4 💰 | A polgárháborús és felkelési dobások ellened −1-et kapnak. |
+  Sajtószabadság | 4 💰 | +1 💰 félévente. |
+VÉGE
+Polgári védelem | 4 💰 | Koppenhága ellen az ellenséges repülők támadása 2. |
+Hadikölcsön-kötvények | 4 💰 | Egyszer +3 💰. |
+Élelmiszerjegyek | 4 💰 | Ha háborúban állsz: +1 💰 félévente. |
+Nemzeti ünnep | – | Egyszer +1 💰. |
+Önkéntes mozgalom | 4 💰 | 1 ingyen gyalogság Koppenhágába. |
+
+## Hírszerzés | radar | Mindig elérhető. Kémek, kódok és titkok.
+Dán titkosszolgálat | 4 💰 | Minden kör elején megnézheted egy szomszédod egységeit. |
+Rejtjelező iroda | 4 💰 | Egyszer: egy ellenséges támadás előtt megtudod, hova támad. |
+VAGY
+  Kémhálózat Berlinben | 5 💰 | Minden bevételkor megtudod, mennyi pénze van Németországnak. |
+  Kémhálózat Moszkvában | 5 💰 | Minden bevételkor megtudod, mennyi pénze van a Szovjetuniónak. |
+VÉGE
+Elhárítás | 4 💰 | Az ellenség kémfókuszai nem hatnak rád. |
+Brit kapcsolattartók | 4 💰 | Egyszer +2 💰 a britektől. |
+Szabotázsosztag | 5 💰 | Egyszer: egy szomszédos ellenséges gyár 2 💰-t veszít. |
+Rádiós ellenállás | 4 💰 | Megszálláskor a felkelési dobásaid +1-et kapnak. |
+Térképészeti szolgálat | 4 💰 | Az első csatakörben a védőid +1-et kapnak a fővárosodban. |
+Emigráns hálózat | 4 💰 | Ha Koppenhága elesik: egyszer +3 💰 a külföldi hívektől. |
